@@ -1,0 +1,72 @@
+{
+ "description": "Class-conditional MaskGIT, ImageNet 256, 4 steps, guidance ramp to 3. Calibrated ranking (s=0.65, alpha=12.0) against random positions at the calibrated temperature s*=0.575 (calibration-table row and the calibrated factorial), and the shared-temperature factorial (factorial table).",
+ "model": "maskgit",
+ "panel": "data/panels/maskgit_imagenet_50000.json",
+ "reference": "data/reference/imagenet256_train.npz",
+ "alignment": [],
+ "cells": {
+  "C": {
+   "arm": "C",
+   "T": 4,
+   "s": 0.65,
+   "alpha": 12.0
+  },
+  "V": {
+   "arm": "V",
+   "T": 4,
+   "s": 0.65,
+   "alpha": 12.0
+  },
+  "P_hot": {
+   "arm": "P",
+   "T": 4,
+   "s": 0.65,
+   "alpha": 12.0,
+   "value_s": 0.65
+  },
+  "U_hot": {
+   "arm": "U",
+   "T": 4,
+   "s": 0.65,
+   "alpha": 0.0
+  },
+  "P_cal": {
+   "arm": "P",
+   "T": 4,
+   "s": 0.65,
+   "alpha": 12.0,
+   "value_s": 0.575
+  },
+  "U_cal": {
+   "arm": "U",
+   "T": 4,
+   "s": 0.575,
+   "alpha": 0.0
+  }
+ },
+ "tables": [
+  {
+   "name": "same_temperature",
+   "C": "C",
+   "V": "V",
+   "P": "P_hot",
+   "U": "U_hot",
+   "shares": true
+  },
+  {
+   "name": "calibrated",
+   "C": "C",
+   "V": "V",
+   "P": "P_cal",
+   "U": "U_cal"
+  }
+ ],
+ "contrasts": [
+  "C-U_cal"
+ ],
+ "bootstrap": {
+  "nboot": 1000,
+  "seed": 2026101325,
+  "q_draws": 20000
+ }
+}

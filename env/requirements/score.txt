@@ -1,0 +1,13 @@
+# Inception features and CLIP scores for generated PNGs; analysis. Python 3.10. Torch from the cu128 index.
+torch==2.7.0
+torchvision==0.22.0
+numpy==2.2.6
+scipy==1.15.3
+pillow==9.5.0
+transformers==4.51.3
+torch-fidelity==0.4.0
+clean-fid==0.1.35
+open_clip_torch==3.3.0
+pyarrow
+huggingface_hub
+pytest

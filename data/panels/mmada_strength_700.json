@@ -1,0 +1,5608 @@
+{
+ "panel": "mmada_strength_700",
+ "model": "MMaDA-8B-MixCoT",
+ "images_per_row": 1,
+ "rows": [
+  {
+   "row": 0,
+   "prompt": "A shirtless man riding a mini bicycle on the street",
+   "coco_image_id": 51052,
+   "coco_file": "COCO_train2014_000000051052.jpg",
+   "karpathy_sentid": 394310,
+   "seed": 1730370486328838887
+  },
+  {
+   "row": 1,
+   "prompt": "A painting of a computer mouse and banana peels",
+   "coco_image_id": 556399,
+   "coco_file": "COCO_train2014_000000556399.jpg",
+   "karpathy_sentid": 246574,
+   "seed": 5293444257940836697
+  },
+  {
+   "row": 2,
+   "prompt": "A couple of people on surfboards in the water.",
+   "coco_image_id": 404108,
+   "coco_file": "COCO_train2014_000000404108.jpg",
+   "karpathy_sentid": 327179,
+   "seed": 7110517651732037458
+  },
+  {
+   "row": 3,
+   "prompt": "A black and white photo of a boat in the water.",
+   "coco_image_id": 579543,
+   "coco_file": "COCO_train2014_000000579543.jpg",
+   "karpathy_sentid": 771475,
+   "seed": 4791812123191367429
+  },
+  {
+   "row": 4,
+   "prompt": "Various photographs of a blue floral vase with a crack in it.",
+   "coco_image_id": 419396,
+   "coco_file": "COCO_train2014_000000419396.jpg",
+   "karpathy_sentid": 378343,
+   "seed": 7808162518228935203
+  },
+  {
+   "row": 5,
+   "prompt": "A young woman feeding leaves to two giraffes who are inside an enclosure.",
+   "coco_image_id": 296191,
+   "coco_file": "COCO_train2014_000000296191.jpg",
+   "karpathy_sentid": 795147,
+   "seed": 7747296843603161186
+  },
+  {
+   "row": 6,
+   "prompt": "a couple of boats are sitting in the water",
+   "coco_image_id": 52562,
+   "coco_file": "COCO_train2014_000000052562.jpg",
+   "karpathy_sentid": 580980,
+   "seed": 3236378836505062538
+  },
+  {
+   "row": 7,
+   "prompt": "Two men enjoying a game of tennis while standing on top of an airplane high above a city.",
+   "coco_image_id": 541327,
+   "coco_file": "COCO_train2014_000000541327.jpg",
+   "karpathy_sentid": 22679,
+   "seed": 46612171811485638
+  },
+  {
+   "row": 8,
+   "prompt": "Cross traffic sign under a stop sign in front of an intersection.",
+   "coco_image_id": 325175,
+   "coco_file": "COCO_train2014_000000325175.jpg",
+   "karpathy_sentid": 684617,
+   "seed": 6197423568283705559
+  },
+  {
+   "row": 9,
+   "prompt": "A pizza sitting on top of a metal rack in an oven.",
+   "coco_image_id": 517690,
+   "coco_file": "COCO_train2014_000000517690.jpg",
+   "karpathy_sentid": 585180,
+   "seed": 6664571437812409900
+  },
+  {
+   "row": 10,
+   "prompt": "a couple of street signs sit next to a building",
+   "coco_image_id": 346061,
+   "coco_file": "COCO_train2014_000000346061.jpg",
+   "karpathy_sentid": 393544,
+   "seed": 4424216726841558956
+  },
+  {
+   "row": 11,
+   "prompt": "The bananas have faces drawn on them and are laying on the table.",
+   "coco_image_id": 335860,
+   "coco_file": "COCO_train2014_000000335860.jpg",
+   "karpathy_sentid": 580415,
+   "seed": 3154895693855066933
+  },
+  {
+   "row": 12,
+   "prompt": "A giraffe appears to be sleeping among the trees.",
+   "coco_image_id": 284469,
+   "coco_file": "COCO_train2014_000000284469.jpg",
+   "karpathy_sentid": 450881,
+   "seed": 5385305064624414494
+  },
+  {
+   "row": 13,
+   "prompt": "A stop sign at the street corner during the day.",
+   "coco_image_id": 472108,
+   "coco_file": "COCO_train2014_000000472108.jpg",
+   "karpathy_sentid": 805822,
+   "seed": 6276603024477398331
+  },
+  {
+   "row": 14,
+   "prompt": "a pink glazed donut with sprinkles sits in the front of a car by the steering wheel.",
+   "coco_image_id": 196002,
+   "coco_file": "COCO_train2014_000000196002.jpg",
+   "karpathy_sentid": 624268,
+   "seed": 779089321176032195
+  },
+  {
+   "row": 15,
+   "prompt": "A long train made out of cake and candy parts",
+   "coco_image_id": 386539,
+   "coco_file": "COCO_train2014_000000386539.jpg",
+   "karpathy_sentid": 651636,
+   "seed": 4494113780332576228
+  },
+  {
+   "row": 16,
+   "prompt": "A cat laying on a blue camp chair",
+   "coco_image_id": 84609,
+   "coco_file": "COCO_train2014_000000084609.jpg",
+   "karpathy_sentid": 116749,
+   "seed": 1486444780348495002
+  },
+  {
+   "row": 17,
+   "prompt": "A display of coffee machines on hanging shelves",
+   "coco_image_id": 431948,
+   "coco_file": "COCO_train2014_000000431948.jpg",
+   "karpathy_sentid": 403794,
+   "seed": 2977331554282005590
+  },
+  {
+   "row": 18,
+   "prompt": "A pickup truck parked in several spaces in a parking lot.",
+   "coco_image_id": 98471,
+   "coco_file": "COCO_train2014_000000098471.jpg",
+   "karpathy_sentid": 464906,
+   "seed": 2670909195693597530
+  },
+  {
+   "row": 19,
+   "prompt": "This is a scene of kids playing a youth league baseball game.",
+   "coco_image_id": 102225,
+   "coco_file": "COCO_train2014_000000102225.jpg",
+   "karpathy_sentid": 125333,
+   "seed": 9102288564676137890
+  },
+  {
+   "row": 20,
+   "prompt": "A man and woman standing in front of a frosted cake.",
+   "coco_image_id": 214873,
+   "coco_file": "COCO_train2014_000000214873.jpg",
+   "karpathy_sentid": 216945,
+   "seed": 7520443052215255376
+  },
+  {
+   "row": 21,
+   "prompt": "A woman sticking her tongue out sitting on a touch.",
+   "coco_image_id": 225535,
+   "coco_file": "COCO_train2014_000000225535.jpg",
+   "karpathy_sentid": 493533,
+   "seed": 2825344288486778177
+  },
+  {
+   "row": 22,
+   "prompt": "A dollhouse bathroom scene is shown with toy appliances.",
+   "coco_image_id": 109164,
+   "coco_file": "COCO_train2014_000000109164.jpg",
+   "karpathy_sentid": 34370,
+   "seed": 693498153352573634
+  },
+  {
+   "row": 23,
+   "prompt": "A woman looks at her dresser covered with personal care products.",
+   "coco_image_id": 10799,
+   "coco_file": "COCO_train2014_000000010799.jpg",
+   "karpathy_sentid": 151432,
+   "seed": 5627194425861488317
+  },
+  {
+   "row": 24,
+   "prompt": "Many dairy cows in a field with buildings in the background.",
+   "coco_image_id": 181344,
+   "coco_file": "COCO_train2014_000000181344.jpg",
+   "karpathy_sentid": 679672,
+   "seed": 8334721502470027945
+  },
+  {
+   "row": 25,
+   "prompt": "A cat has a cellphone and a house phone on it",
+   "coco_image_id": 248461,
+   "coco_file": "COCO_train2014_000000248461.jpg",
+   "karpathy_sentid": 222574,
+   "seed": 8570320660439430907
+  },
+  {
+   "row": 26,
+   "prompt": "Group of people with ski gear standing on a snow trail.",
+   "coco_image_id": 449171,
+   "coco_file": "COCO_train2014_000000449171.jpg",
+   "karpathy_sentid": 498364,
+   "seed": 8702088654114138032
+  },
+  {
+   "row": 27,
+   "prompt": "A living room with a gray love seat next to a window.",
+   "coco_image_id": 577225,
+   "coco_file": "COCO_train2014_000000577225.jpg",
+   "karpathy_sentid": 137300,
+   "seed": 7519886981381514849
+  },
+  {
+   "row": 28,
+   "prompt": "People are boarding a light rail train.",
+   "coco_image_id": 422480,
+   "coco_file": "COCO_train2014_000000422480.jpg",
+   "karpathy_sentid": 584804,
+   "seed": 234521639413813178
+  },
+  {
+   "row": 29,
+   "prompt": "A man standing next to a few bags of luggage.",
+   "coco_image_id": 92951,
+   "coco_file": "COCO_train2014_000000092951.jpg",
+   "karpathy_sentid": 572230,
+   "seed": 1899227764502568784
+  },
+  {
+   "row": 30,
+   "prompt": "a desk with a keyboard a mouse and monitor",
+   "coco_image_id": 256611,
+   "coco_file": "COCO_train2014_000000256611.jpg",
+   "karpathy_sentid": 487801,
+   "seed": 5035593905998273279
+  },
+  {
+   "row": 31,
+   "prompt": "A multi tiered serving dish on top of a counter.",
+   "coco_image_id": 83787,
+   "coco_file": "COCO_train2014_000000083787.jpg",
+   "karpathy_sentid": 223006,
+   "seed": 3074449893895997114
+  },
+  {
+   "row": 32,
+   "prompt": "Two dogs on grass one has a frisbee",
+   "coco_image_id": 278240,
+   "coco_file": "COCO_train2014_000000278240.jpg",
+   "karpathy_sentid": 364627,
+   "seed": 3504171756588556018
+  },
+  {
+   "row": 33,
+   "prompt": "a batter and a catcher on home plate",
+   "coco_image_id": 249362,
+   "coco_file": "COCO_train2014_000000249362.jpg",
+   "karpathy_sentid": 100321,
+   "seed": 4484729057106494560
+  },
+  {
+   "row": 34,
+   "prompt": "A man is skateboarding between neon green cones.",
+   "coco_image_id": 570078,
+   "coco_file": "COCO_train2014_000000570078.jpg",
+   "karpathy_sentid": 67583,
+   "seed": 1584296817002788372
+  },
+  {
+   "row": 35,
+   "prompt": "Older person helping a young girl water ski",
+   "coco_image_id": 350361,
+   "coco_file": "COCO_train2014_000000350361.jpg",
+   "karpathy_sentid": 2373,
+   "seed": 2060209875541982182
+  },
+  {
+   "row": 36,
+   "prompt": "A professional photograph of a baby wearing a tie.",
+   "coco_image_id": 157237,
+   "coco_file": "COCO_train2014_000000157237.jpg",
+   "karpathy_sentid": 363895,
+   "seed": 4232434653284493561
+  },
+  {
+   "row": 37,
+   "prompt": "A cat is sitting at a table by some glasses.",
+   "coco_image_id": 334732,
+   "coco_file": "COCO_train2014_000000334732.jpg",
+   "karpathy_sentid": 816587,
+   "seed": 8469185428957304419
+  },
+  {
+   "row": 38,
+   "prompt": "The lady is blow drying the girl's hair.",
+   "coco_image_id": 362166,
+   "coco_file": "COCO_train2014_000000362166.jpg",
+   "karpathy_sentid": 727268,
+   "seed": 9179871867620570426
+  },
+  {
+   "row": 39,
+   "prompt": "A man standing on to of a snow covered slope.",
+   "coco_image_id": 460392,
+   "coco_file": "COCO_train2014_000000460392.jpg",
+   "karpathy_sentid": 598069,
+   "seed": 8298035418793451030
+  },
+  {
+   "row": 40,
+   "prompt": "A woman with a tennis racquet sticking out of her neck.",
+   "coco_image_id": 388255,
+   "coco_file": "COCO_train2014_000000388255.jpg",
+   "karpathy_sentid": 214132,
+   "seed": 1165148713343747208
+  },
+  {
+   "row": 41,
+   "prompt": "A suitcase that is going down a conveyor belt.",
+   "coco_image_id": 438694,
+   "coco_file": "COCO_train2014_000000438694.jpg",
+   "karpathy_sentid": 807379,
+   "seed": 4484701202591925773
+  },
+  {
+   "row": 42,
+   "prompt": "A small hut with a grass roof and bench in it",
+   "coco_image_id": 143051,
+   "coco_file": "COCO_train2014_000000143051.jpg",
+   "karpathy_sentid": 88867,
+   "seed": 4138811567204969175
+  },
+  {
+   "row": 43,
+   "prompt": "A living room with many things in the room.",
+   "coco_image_id": 82212,
+   "coco_file": "COCO_train2014_000000082212.jpg",
+   "karpathy_sentid": 610565,
+   "seed": 320363380692655743
+  },
+  {
+   "row": 44,
+   "prompt": "A sailboat with its sails down anchored in a harbor.",
+   "coco_image_id": 9898,
+   "coco_file": "COCO_train2014_000000009898.jpg",
+   "karpathy_sentid": 369477,
+   "seed": 7103189783446152874
+  },
+  {
+   "row": 45,
+   "prompt": "A woman cutting up carrots on a cutting board.",
+   "coco_image_id": 313465,
+   "coco_file": "COCO_train2014_000000313465.jpg",
+   "karpathy_sentid": 614829,
+   "seed": 6987269790773467225
+  },
+  {
+   "row": 46,
+   "prompt": "a bunch of people on skate boards perform tricks for a camera man",
+   "coco_image_id": 126126,
+   "coco_file": "COCO_train2014_000000126126.jpg",
+   "karpathy_sentid": 471722,
+   "seed": 7711911951378107710
+  },
+  {
+   "row": 47,
+   "prompt": "A couple of sandwiches sitting on top of a white plate.",
+   "coco_image_id": 190135,
+   "coco_file": "COCO_train2014_000000190135.jpg",
+   "karpathy_sentid": 730079,
+   "seed": 4178075630301927661
+  },
+  {
+   "row": 48,
+   "prompt": "A couple of adults standing around with a child.",
+   "coco_image_id": 482454,
+   "coco_file": "COCO_train2014_000000482454.jpg",
+   "karpathy_sentid": 402606,
+   "seed": 530570411864372355
+  },
+  {
+   "row": 49,
+   "prompt": "A living room filled with furniture and a fire place below a flat screen TV.",
+   "coco_image_id": 360485,
+   "coco_file": "COCO_train2014_000000360485.jpg",
+   "karpathy_sentid": 205668,
+   "seed": 947379071495388949
+  },
+  {
+   "row": 50,
+   "prompt": "a boy that is jumping his skateboard",
+   "coco_image_id": 226354,
+   "coco_file": "COCO_train2014_000000226354.jpg",
+   "karpathy_sentid": 664299,
+   "seed": 6746287564191024863
+  },
+  {
+   "row": 51,
+   "prompt": "A cute small boy sitting at a table with some food.",
+   "coco_image_id": 499061,
+   "coco_file": "COCO_train2014_000000499061.jpg",
+   "karpathy_sentid": 654732,
+   "seed": 3605044767217885669
+  },
+  {
+   "row": 52,
+   "prompt": "A street name on a sign built into a curb.",
+   "coco_image_id": 327802,
+   "coco_file": "COCO_train2014_000000327802.jpg",
+   "karpathy_sentid": 793526,
+   "seed": 5808570275431596616
+  },
+  {
+   "row": 53,
+   "prompt": "A cage filled with a candle and flowers next to a vase.",
+   "coco_image_id": 108045,
+   "coco_file": "COCO_train2014_000000108045.jpg",
+   "karpathy_sentid": 214988,
+   "seed": 1929740114277289074
+  },
+  {
+   "row": 54,
+   "prompt": "A train is going through a train track switch.",
+   "coco_image_id": 24923,
+   "coco_file": "COCO_train2014_000000024923.jpg",
+   "karpathy_sentid": 631174,
+   "seed": 3087008451156531389
+  },
+  {
+   "row": 55,
+   "prompt": "Three similar commercial trucks driving together down a road.",
+   "coco_image_id": 379246,
+   "coco_file": "COCO_train2014_000000379246.jpg",
+   "karpathy_sentid": 273398,
+   "seed": 1859150778067316708
+  },
+  {
+   "row": 56,
+   "prompt": "This train is riding down a set of rails",
+   "coco_image_id": 153462,
+   "coco_file": "COCO_train2014_000000153462.jpg",
+   "karpathy_sentid": 644967,
+   "seed": 8252227665191405802
+  },
+  {
+   "row": 57,
+   "prompt": "A woman in floral blouse standing next to a counter of alcohol.",
+   "coco_image_id": 396927,
+   "coco_file": "COCO_train2014_000000396927.jpg",
+   "karpathy_sentid": 233122,
+   "seed": 2641064564409749376
+  },
+  {
+   "row": 58,
+   "prompt": "A orange cat laying on a wooden chair.",
+   "coco_image_id": 548725,
+   "coco_file": "COCO_train2014_000000548725.jpg",
+   "karpathy_sentid": 289998,
+   "seed": 5426221859271226547
+  },
+  {
+   "row": 59,
+   "prompt": "A analog clock fastened to the side of building.",
+   "coco_image_id": 20281,
+   "coco_file": "COCO_train2014_000000020281.jpg",
+   "karpathy_sentid": 108452,
+   "seed": 9052124360981513733
+  },
+  {
+   "row": 60,
+   "prompt": "A table topped with lots of ripe bananas.",
+   "coco_image_id": 366171,
+   "coco_file": "COCO_train2014_000000366171.jpg",
+   "karpathy_sentid": 704060,
+   "seed": 1896180848001743746
+  },
+  {
+   "row": 61,
+   "prompt": "A skateboarder is on the edge of a tall structure.",
+   "coco_image_id": 408081,
+   "coco_file": "COCO_train2014_000000408081.jpg",
+   "karpathy_sentid": 61759,
+   "seed": 2725973733647709747
+  },
+  {
+   "row": 62,
+   "prompt": "two red double decker buses following each other",
+   "coco_image_id": 109136,
+   "coco_file": "COCO_train2014_000000109136.jpg",
+   "karpathy_sentid": 40762,
+   "seed": 1994589600044791690
+  },
+  {
+   "row": 63,
+   "prompt": "A man looking amazed at another man doing work with his hands.",
+   "coco_image_id": 435495,
+   "coco_file": "COCO_train2014_000000435495.jpg",
+   "karpathy_sentid": 418530,
+   "seed": 3200941720136792135
+  },
+  {
+   "row": 64,
+   "prompt": "A truck carrying a boat is driving down an empty road.",
+   "coco_image_id": 457035,
+   "coco_file": "COCO_train2014_000000457035.jpg",
+   "karpathy_sentid": 682721,
+   "seed": 6107619826083677435
+  },
+  {
+   "row": 65,
+   "prompt": "a time laps photo of a city street",
+   "coco_image_id": 505583,
+   "coco_file": "COCO_train2014_000000505583.jpg",
+   "karpathy_sentid": 447982,
+   "seed": 7029188154687893018
+  },
+  {
+   "row": 66,
+   "prompt": "A desk with computers and a cup next to a closet.",
+   "coco_image_id": 408431,
+   "coco_file": "COCO_train2014_000000408431.jpg",
+   "karpathy_sentid": 248963,
+   "seed": 5773798525853006518
+  },
+  {
+   "row": 67,
+   "prompt": "A picture of a group of young children all together",
+   "coco_image_id": 218985,
+   "coco_file": "COCO_train2014_000000218985.jpg",
+   "karpathy_sentid": 397450,
+   "seed": 5556358680061747441
+  },
+  {
+   "row": 68,
+   "prompt": "Two people at an intersection under an umbrella in the rain.",
+   "coco_image_id": 118431,
+   "coco_file": "COCO_train2014_000000118431.jpg",
+   "karpathy_sentid": 661082,
+   "seed": 1295697282041381151
+  },
+  {
+   "row": 69,
+   "prompt": "THERE IS A PLATE OF HOT DOG BEANS AND CHIPS",
+   "coco_image_id": 253123,
+   "coco_file": "COCO_train2014_000000253123.jpg",
+   "karpathy_sentid": 173786,
+   "seed": 4225889073298878681
+  },
+  {
+   "row": 70,
+   "prompt": "A red couch sitting on top of a hard wood floor.",
+   "coco_image_id": 394271,
+   "coco_file": "COCO_train2014_000000394271.jpg",
+   "karpathy_sentid": 717675,
+   "seed": 8103715365343297217
+  },
+  {
+   "row": 71,
+   "prompt": "A woman in a green shirt models an orange umbrella.",
+   "coco_image_id": 114421,
+   "coco_file": "COCO_train2014_000000114421.jpg",
+   "karpathy_sentid": 14714,
+   "seed": 2390731913944572050
+  },
+  {
+   "row": 72,
+   "prompt": "Several baskets of fruit sitting beside each other.",
+   "coco_image_id": 472405,
+   "coco_file": "COCO_train2014_000000472405.jpg",
+   "karpathy_sentid": 742483,
+   "seed": 4647367266234408847
+  },
+  {
+   "row": 73,
+   "prompt": "people sitting at tables next to a building in the background",
+   "coco_image_id": 564715,
+   "coco_file": "COCO_train2014_000000564715.jpg",
+   "karpathy_sentid": 83134,
+   "seed": 9030321367898551729
+  },
+  {
+   "row": 74,
+   "prompt": "A man and woman watch a woman holding a Wii controller in a living room decorated for Christmas.",
+   "coco_image_id": 172874,
+   "coco_file": "COCO_train2014_000000172874.jpg",
+   "karpathy_sentid": 432118,
+   "seed": 2529236976085590135
+  },
+  {
+   "row": 75,
+   "prompt": "a black and white dog and some people",
+   "coco_image_id": 475967,
+   "coco_file": "COCO_train2014_000000475967.jpg",
+   "karpathy_sentid": 460284,
+   "seed": 8108581309754110448
+  },
+  {
+   "row": 76,
+   "prompt": "A display in front of a store filled with fruits.",
+   "coco_image_id": 366389,
+   "coco_file": "COCO_train2014_000000366389.jpg",
+   "karpathy_sentid": 348575,
+   "seed": 944142563319319696
+  },
+  {
+   "row": 77,
+   "prompt": "A lady walking in puddles holding an umbrella.",
+   "coco_image_id": 316490,
+   "coco_file": "COCO_train2014_000000316490.jpg",
+   "karpathy_sentid": 157418,
+   "seed": 7748907389300732951
+  },
+  {
+   "row": 78,
+   "prompt": "A fire hydrant has been painted like a person",
+   "coco_image_id": 376263,
+   "coco_file": "COCO_train2014_000000376263.jpg",
+   "karpathy_sentid": 20231,
+   "seed": 1378392593572319208
+  },
+  {
+   "row": 79,
+   "prompt": "The stop sign is big and red and in front of the building.",
+   "coco_image_id": 538167,
+   "coco_file": "COCO_train2014_000000538167.jpg",
+   "karpathy_sentid": 789321,
+   "seed": 9107872844916946116
+  },
+  {
+   "row": 80,
+   "prompt": "a person skiing down a steep hill",
+   "coco_image_id": 262146,
+   "coco_file": "COCO_train2014_000000262146.jpg",
+   "karpathy_sentid": 634780,
+   "seed": 7250676145294073701
+  },
+  {
+   "row": 81,
+   "prompt": "a man walking down a beach with a couple of surfboards.",
+   "coco_image_id": 454227,
+   "coco_file": "COCO_train2014_000000454227.jpg",
+   "karpathy_sentid": 259279,
+   "seed": 3341413956256755651
+  },
+  {
+   "row": 82,
+   "prompt": "A cat sitting on a window sill next to a sports bottle.",
+   "coco_image_id": 162206,
+   "coco_file": "COCO_train2014_000000162206.jpg",
+   "karpathy_sentid": 47870,
+   "seed": 8645062962596350259
+  },
+  {
+   "row": 83,
+   "prompt": "Skateboarder doing a high jump down stairs at a competition.",
+   "coco_image_id": 63306,
+   "coco_file": "COCO_train2014_000000063306.jpg",
+   "karpathy_sentid": 295491,
+   "seed": 1138037456099722290
+  },
+  {
+   "row": 84,
+   "prompt": "A white refrigerator has a magnet collection on it.",
+   "coco_image_id": 441013,
+   "coco_file": "COCO_train2014_000000441013.jpg",
+   "karpathy_sentid": 725589,
+   "seed": 646927763184371800
+  },
+  {
+   "row": 85,
+   "prompt": "An old white microwave sitting by the street in the dark.",
+   "coco_image_id": 474399,
+   "coco_file": "COCO_train2014_000000474399.jpg",
+   "karpathy_sentid": 568430,
+   "seed": 7767428493639468030
+  },
+  {
+   "row": 86,
+   "prompt": "A person sits on a bed with a dog.",
+   "coco_image_id": 321567,
+   "coco_file": "COCO_train2014_000000321567.jpg",
+   "karpathy_sentid": 178654,
+   "seed": 2327141524150198863
+  },
+  {
+   "row": 87,
+   "prompt": "A group of girls on a field chasing a soccer ball",
+   "coco_image_id": 364934,
+   "coco_file": "COCO_train2014_000000364934.jpg",
+   "karpathy_sentid": 487190,
+   "seed": 6705226596950842398
+  },
+  {
+   "row": 88,
+   "prompt": "A grop of sheep on the side of a grassy hill.",
+   "coco_image_id": 477047,
+   "coco_file": "COCO_train2014_000000477047.jpg",
+   "karpathy_sentid": 216519,
+   "seed": 6581092206238229804
+  },
+  {
+   "row": 89,
+   "prompt": "a street clock and lamp in a paved section of a park",
+   "coco_image_id": 208718,
+   "coco_file": "COCO_train2014_000000208718.jpg",
+   "karpathy_sentid": 214016,
+   "seed": 3577380889707957804
+  },
+  {
+   "row": 90,
+   "prompt": "Adult men sitting in large room at indoor gathering.",
+   "coco_image_id": 564447,
+   "coco_file": "COCO_train2014_000000564447.jpg",
+   "karpathy_sentid": 726452,
+   "seed": 1518362599356385713
+  },
+  {
+   "row": 91,
+   "prompt": "A kitchen filled with appliances and wooden cabinets.",
+   "coco_image_id": 243580,
+   "coco_file": "COCO_train2014_000000243580.jpg",
+   "karpathy_sentid": 206330,
+   "seed": 2589212630398576400
+  },
+  {
+   "row": 92,
+   "prompt": "Four adults at a party smiling and holding wine glasses aloft",
+   "coco_image_id": 323626,
+   "coco_file": "COCO_train2014_000000323626.jpg",
+   "karpathy_sentid": 281856,
+   "seed": 4186308931533034599
+  },
+  {
+   "row": 93,
+   "prompt": "A man standing on a ledge over moving water holding a surf board",
+   "coco_image_id": 342585,
+   "coco_file": "COCO_train2014_000000342585.jpg",
+   "karpathy_sentid": 67400,
+   "seed": 2637586376070792789
+  },
+  {
+   "row": 94,
+   "prompt": "A small child on skis next to a group of adults also on skis.",
+   "coco_image_id": 2402,
+   "coco_file": "COCO_train2014_000000002402.jpg",
+   "karpathy_sentid": 668250,
+   "seed": 4518869074637973756
+  },
+  {
+   "row": 95,
+   "prompt": "A train cake sitting on top of a silver tray.",
+   "coco_image_id": 562664,
+   "coco_file": "COCO_train2014_000000562664.jpg",
+   "karpathy_sentid": 192546,
+   "seed": 3889103904275547601
+  },
+  {
+   "row": 96,
+   "prompt": "A couple of kids standing in front of an elephant.",
+   "coco_image_id": 561152,
+   "coco_file": "COCO_train2014_000000561152.jpg",
+   "karpathy_sentid": 784446,
+   "seed": 8878178186820467417
+  },
+  {
+   "row": 97,
+   "prompt": "A red train travels on the tracks of a bridge.",
+   "coco_image_id": 273102,
+   "coco_file": "COCO_train2014_000000273102.jpg",
+   "karpathy_sentid": 143319,
+   "seed": 1841932907651043232
+  },
+  {
+   "row": 98,
+   "prompt": "A person stands on the beach at the edge of the water.",
+   "coco_image_id": 252290,
+   "coco_file": "COCO_train2014_000000252290.jpg",
+   "karpathy_sentid": 251833,
+   "seed": 577002175128922194
+  },
+  {
+   "row": 99,
+   "prompt": "A half a sandwich with greens and some meat.",
+   "coco_image_id": 541255,
+   "coco_file": "COCO_train2014_000000541255.jpg",
+   "karpathy_sentid": 43947,
+   "seed": 7845429535426958190
+  },
+  {
+   "row": 100,
+   "prompt": "Four men wearing aprons standing in a kitchen cooking food.",
+   "coco_image_id": 462477,
+   "coco_file": "COCO_train2014_000000462477.jpg",
+   "karpathy_sentid": 521415,
+   "seed": 2394124488734815659
+  },
+  {
+   "row": 101,
+   "prompt": "A wall with street art painted on it that has a person in black holding a red umbrella.",
+   "coco_image_id": 488234,
+   "coco_file": "COCO_train2014_000000488234.jpg",
+   "karpathy_sentid": 398290,
+   "seed": 7351581948717748684
+  },
+  {
+   "row": 102,
+   "prompt": "A young boy standing on the platform as a train approaches",
+   "coco_image_id": 426252,
+   "coco_file": "COCO_train2014_000000426252.jpg",
+   "karpathy_sentid": 165121,
+   "seed": 4426049334006855247
+  },
+  {
+   "row": 103,
+   "prompt": "A small brown and white bull dog standing over a frisbee in a park.",
+   "coco_image_id": 376029,
+   "coco_file": "COCO_train2014_000000376029.jpg",
+   "karpathy_sentid": 124428,
+   "seed": 7195971475813937364
+  },
+  {
+   "row": 104,
+   "prompt": "A group of people riding skis on top of snow covered slope.",
+   "coco_image_id": 331992,
+   "coco_file": "COCO_train2014_000000331992.jpg",
+   "karpathy_sentid": 495268,
+   "seed": 1825375340814375656
+  },
+  {
+   "row": 105,
+   "prompt": "Woman selling her produce at an outside market.",
+   "coco_image_id": 135744,
+   "coco_file": "COCO_train2014_000000135744.jpg",
+   "karpathy_sentid": 441152,
+   "seed": 7919027478037556929
+  },
+  {
+   "row": 106,
+   "prompt": "Two men playing frisbe in a big field.",
+   "coco_image_id": 469941,
+   "coco_file": "COCO_train2014_000000469941.jpg",
+   "karpathy_sentid": 706545,
+   "seed": 2064144868878319615
+  },
+  {
+   "row": 107,
+   "prompt": "Rows of commuter trains at a railway depot in a town.",
+   "coco_image_id": 486571,
+   "coco_file": "COCO_train2014_000000486571.jpg",
+   "karpathy_sentid": 435933,
+   "seed": 1787614452655252571
+  },
+  {
+   "row": 108,
+   "prompt": "a man is holding a very colorful umbrella outside",
+   "coco_image_id": 467840,
+   "coco_file": "COCO_train2014_000000467840.jpg",
+   "karpathy_sentid": 592778,
+   "seed": 3374382790533355069
+  },
+  {
+   "row": 109,
+   "prompt": "Two giraffes standing over a sun shielding shelter.",
+   "coco_image_id": 358134,
+   "coco_file": "COCO_train2014_000000358134.jpg",
+   "karpathy_sentid": 475107,
+   "seed": 874571048850170379
+  },
+  {
+   "row": 110,
+   "prompt": "a bathroom filled with some graffiti on the walls",
+   "coco_image_id": 352508,
+   "coco_file": "COCO_train2014_000000352508.jpg",
+   "karpathy_sentid": 417055,
+   "seed": 8515042136915260793
+  },
+  {
+   "row": 111,
+   "prompt": "A young girl in a white dress holding a pink umbrella.",
+   "coco_image_id": 235991,
+   "coco_file": "COCO_train2014_000000235991.jpg",
+   "karpathy_sentid": 305188,
+   "seed": 7493868466189979586
+  },
+  {
+   "row": 112,
+   "prompt": "Model car sitting on a table next to a slice of chocolate cake.",
+   "coco_image_id": 399675,
+   "coco_file": "COCO_train2014_000000399675.jpg",
+   "karpathy_sentid": 125347,
+   "seed": 6024385268726771020
+  },
+  {
+   "row": 113,
+   "prompt": "a white flower is in a small planter",
+   "coco_image_id": 463969,
+   "coco_file": "COCO_train2014_000000463969.jpg",
+   "karpathy_sentid": 664116,
+   "seed": 7913641045744246828
+  },
+  {
+   "row": 114,
+   "prompt": "a person on a horse talking on a cell phone",
+   "coco_image_id": 136664,
+   "coco_file": "COCO_train2014_000000136664.jpg",
+   "karpathy_sentid": 348549,
+   "seed": 6767258074486686714
+  },
+  {
+   "row": 115,
+   "prompt": "A batter,catcher,and umpire at a baseball game while people watch.",
+   "coco_image_id": 306820,
+   "coco_file": "COCO_train2014_000000306820.jpg",
+   "karpathy_sentid": 532524,
+   "seed": 1491077895721787626
+  },
+  {
+   "row": 116,
+   "prompt": "a couple of people are playing with a disk in a field",
+   "coco_image_id": 71038,
+   "coco_file": "COCO_train2014_000000071038.jpg",
+   "karpathy_sentid": 630099,
+   "seed": 8319749430691457109
+  },
+  {
+   "row": 117,
+   "prompt": "A blue sign sitting in the middle of some trees.",
+   "coco_image_id": 62772,
+   "coco_file": "COCO_train2014_000000062772.jpg",
+   "karpathy_sentid": 671714,
+   "seed": 6119660549367640219
+  },
+  {
+   "row": 118,
+   "prompt": "a cow standing in a grassy area",
+   "coco_image_id": 193707,
+   "coco_file": "COCO_train2014_000000193707.jpg",
+   "karpathy_sentid": 485143,
+   "seed": 3122336402852121358
+  },
+  {
+   "row": 119,
+   "prompt": "The metal trellis is a handy rack for umbrellas",
+   "coco_image_id": 440663,
+   "coco_file": "COCO_train2014_000000440663.jpg",
+   "karpathy_sentid": 338664,
+   "seed": 8774376837771810463
+  },
+  {
+   "row": 120,
+   "prompt": "An adult giraffe standing in a field near a baby giraffe.",
+   "coco_image_id": 30281,
+   "coco_file": "COCO_train2014_000000030281.jpg",
+   "karpathy_sentid": 602164,
+   "seed": 5262767066648591645
+  },
+  {
+   "row": 121,
+   "prompt": "tanning chairs on the beach with an umbrella",
+   "coco_image_id": 229058,
+   "coco_file": "COCO_train2014_000000229058.jpg",
+   "karpathy_sentid": 4035,
+   "seed": 8743351792292513758
+  },
+  {
+   "row": 122,
+   "prompt": "A red sign warning people about pedestrians bing hit by a crossing guard.",
+   "coco_image_id": 389190,
+   "coco_file": "COCO_train2014_000000389190.jpg",
+   "karpathy_sentid": 606531,
+   "seed": 3016409114530436373
+  },
+  {
+   "row": 123,
+   "prompt": "A picture of a stoplight on the road.",
+   "coco_image_id": 217645,
+   "coco_file": "COCO_train2014_000000217645.jpg",
+   "karpathy_sentid": 130161,
+   "seed": 3251995584425840189
+  },
+  {
+   "row": 124,
+   "prompt": "A boy is on a street riding a small skateboard.",
+   "coco_image_id": 565714,
+   "coco_file": "COCO_train2014_000000565714.jpg",
+   "karpathy_sentid": 379941,
+   "seed": 1438732445461972891
+  },
+  {
+   "row": 125,
+   "prompt": "A girl dressed as a witch works on a laptop.",
+   "coco_image_id": 147172,
+   "coco_file": "COCO_train2014_000000147172.jpg",
+   "karpathy_sentid": 607006,
+   "seed": 7284913001716733903
+  },
+  {
+   "row": 126,
+   "prompt": "A few men walking through a market place.",
+   "coco_image_id": 529829,
+   "coco_file": "COCO_train2014_000000529829.jpg",
+   "karpathy_sentid": 673402,
+   "seed": 5195811596737630833
+  },
+  {
+   "row": 127,
+   "prompt": "A pitch is delivered as the batter, catcher, and umpire watch.",
+   "coco_image_id": 505932,
+   "coco_file": "COCO_train2014_000000505932.jpg",
+   "karpathy_sentid": 110294,
+   "seed": 3785580004435182443
+  },
+  {
+   "row": 128,
+   "prompt": "A bathroom with a large mirror next to a towel rack.",
+   "coco_image_id": 279844,
+   "coco_file": "COCO_train2014_000000279844.jpg",
+   "karpathy_sentid": 107285,
+   "seed": 8772840032986334937
+  },
+  {
+   "row": 129,
+   "prompt": "Two giraffe standing next to each other behind a wall.",
+   "coco_image_id": 105660,
+   "coco_file": "COCO_train2014_000000105660.jpg",
+   "karpathy_sentid": 352696,
+   "seed": 995620876263550503
+  },
+  {
+   "row": 130,
+   "prompt": "A woman is standing in a pasture throwing a Frisbee.",
+   "coco_image_id": 341794,
+   "coco_file": "COCO_train2014_000000341794.jpg",
+   "karpathy_sentid": 420796,
+   "seed": 5152905227105401142
+  },
+  {
+   "row": 131,
+   "prompt": "People at a zoo observing a giraffe leaning down to take a bite of grass.",
+   "coco_image_id": 185719,
+   "coco_file": "COCO_train2014_000000185719.jpg",
+   "karpathy_sentid": 512728,
+   "seed": 2081150038106493156
+  },
+  {
+   "row": 132,
+   "prompt": "BLACK AND WHITE PICTURE OF A MOTORCYCLE COP AND A POLICE C AR",
+   "coco_image_id": 310617,
+   "coco_file": "COCO_train2014_000000310617.jpg",
+   "karpathy_sentid": 126653,
+   "seed": 5317012296592670729
+  },
+  {
+   "row": 133,
+   "prompt": "A cow laying on top of a sandy beach.",
+   "coco_image_id": 468713,
+   "coco_file": "COCO_train2014_000000468713.jpg",
+   "karpathy_sentid": 704978,
+   "seed": 699288520792096260
+  },
+  {
+   "row": 134,
+   "prompt": "a close up ofa sheep in a field eating grass",
+   "coco_image_id": 515695,
+   "coco_file": "COCO_train2014_000000515695.jpg",
+   "karpathy_sentid": 759434,
+   "seed": 5793091357173168894
+  },
+  {
+   "row": 135,
+   "prompt": "a small herd of sheep eat some grass under the trees",
+   "coco_image_id": 560268,
+   "coco_file": "COCO_train2014_000000560268.jpg",
+   "karpathy_sentid": 829287,
+   "seed": 903656169464500834
+  },
+  {
+   "row": 136,
+   "prompt": "A large white bed with a wooden head board.",
+   "coco_image_id": 558052,
+   "coco_file": "COCO_train2014_000000558052.jpg",
+   "karpathy_sentid": 265528,
+   "seed": 8576483697633792530
+  },
+  {
+   "row": 137,
+   "prompt": "Bird perched atop the back of a park bench.",
+   "coco_image_id": 158556,
+   "coco_file": "COCO_train2014_000000158556.jpg",
+   "karpathy_sentid": 100709,
+   "seed": 4123419060085202213
+  },
+  {
+   "row": 138,
+   "prompt": "A bath tub in a nice white tile bathroom",
+   "coco_image_id": 66930,
+   "coco_file": "COCO_train2014_000000066930.jpg",
+   "karpathy_sentid": 439727,
+   "seed": 6284784626051811835
+  },
+  {
+   "row": 139,
+   "prompt": "A living room with two people standing inside of it.",
+   "coco_image_id": 423796,
+   "coco_file": "COCO_train2014_000000423796.jpg",
+   "karpathy_sentid": 271349,
+   "seed": 8139918030636591283
+  },
+  {
+   "row": 140,
+   "prompt": "The towel hangs on the support rail near the wooden bathroom sink cabinet.",
+   "coco_image_id": 348146,
+   "coco_file": "COCO_train2014_000000348146.jpg",
+   "karpathy_sentid": 803885,
+   "seed": 4558184420537097617
+  },
+  {
+   "row": 141,
+   "prompt": "there is a man at the podium speaking and another man behind it",
+   "coco_image_id": 399442,
+   "coco_file": "COCO_train2014_000000399442.jpg",
+   "karpathy_sentid": 305655,
+   "seed": 465889021783889625
+  },
+  {
+   "row": 142,
+   "prompt": "A kitchen filled with a large sink with lots of dishes next to it.",
+   "coco_image_id": 45101,
+   "coco_file": "COCO_train2014_000000045101.jpg",
+   "karpathy_sentid": 52503,
+   "seed": 5790262840770902719
+  },
+  {
+   "row": 143,
+   "prompt": "a black and white photo of the big ben tower in london.",
+   "coco_image_id": 471840,
+   "coco_file": "COCO_train2014_000000471840.jpg",
+   "karpathy_sentid": 658242,
+   "seed": 1036994159288636785
+  },
+  {
+   "row": 144,
+   "prompt": "A stainless steel refrigerator in a kitchen that is being worked on.",
+   "coco_image_id": 153998,
+   "coco_file": "COCO_train2014_000000153998.jpg",
+   "karpathy_sentid": 278677,
+   "seed": 3213880367382893490
+  },
+  {
+   "row": 145,
+   "prompt": "A white duck boat is drifting in the water.",
+   "coco_image_id": 12408,
+   "coco_file": "COCO_train2014_000000012408.jpg",
+   "karpathy_sentid": 3289,
+   "seed": 8641540421961491141
+  },
+  {
+   "row": 146,
+   "prompt": "a boy holding onto a wii mote by a fireplace",
+   "coco_image_id": 287308,
+   "coco_file": "COCO_train2014_000000287308.jpg",
+   "karpathy_sentid": 708501,
+   "seed": 1412642780260015295
+  },
+  {
+   "row": 147,
+   "prompt": "A bathtub blends in with the color of the bathroom.",
+   "coco_image_id": 188287,
+   "coco_file": "COCO_train2014_000000188287.jpg",
+   "karpathy_sentid": 670039,
+   "seed": 1932527634299441940
+  },
+  {
+   "row": 148,
+   "prompt": "A man holding a smart phone while wearing a white shirt and tie.",
+   "coco_image_id": 36469,
+   "coco_file": "COCO_train2014_000000036469.jpg",
+   "karpathy_sentid": 663221,
+   "seed": 1004737778121987413
+  },
+  {
+   "row": 149,
+   "prompt": "People on the sidewalk near a no left turn sign on a post",
+   "coco_image_id": 484327,
+   "coco_file": "COCO_train2014_000000484327.jpg",
+   "karpathy_sentid": 512591,
+   "seed": 4531106788074363924
+  },
+  {
+   "row": 150,
+   "prompt": "A street sign labeled \"Seltzer Way,\" with a red fire hydrant in the foreground and a street stretching into the background.",
+   "coco_image_id": 88487,
+   "coco_file": "COCO_train2014_000000088487.jpg",
+   "karpathy_sentid": 33425,
+   "seed": 3034391658909715616
+  },
+  {
+   "row": 151,
+   "prompt": "A person standing next to a sofa in front of a television.",
+   "coco_image_id": 220835,
+   "coco_file": "COCO_train2014_000000220835.jpg",
+   "karpathy_sentid": 651796,
+   "seed": 1230945050188816832
+  },
+  {
+   "row": 152,
+   "prompt": "A hungry family is captured eating lovely food.",
+   "coco_image_id": 472003,
+   "coco_file": "COCO_train2014_000000472003.jpg",
+   "karpathy_sentid": 606607,
+   "seed": 8324373524817008720
+  },
+  {
+   "row": 153,
+   "prompt": "A black cat sniffing a glass of wine.",
+   "coco_image_id": 567627,
+   "coco_file": "COCO_train2014_000000567627.jpg",
+   "karpathy_sentid": 269126,
+   "seed": 2988407137157154293
+  },
+  {
+   "row": 154,
+   "prompt": "A brown dog walking on top of a lush green hill.",
+   "coco_image_id": 534141,
+   "coco_file": "COCO_train2014_000000534141.jpg",
+   "karpathy_sentid": 167091,
+   "seed": 4757265767190345682
+  },
+  {
+   "row": 155,
+   "prompt": "A blue shelf filled with Chiquita bananas in  a store.",
+   "coco_image_id": 490665,
+   "coco_file": "COCO_train2014_000000490665.jpg",
+   "karpathy_sentid": 162953,
+   "seed": 720860252872264444
+  },
+  {
+   "row": 156,
+   "prompt": "A person holding a rope hovers over the ocean.",
+   "coco_image_id": 59313,
+   "coco_file": "COCO_train2014_000000059313.jpg",
+   "karpathy_sentid": 470727,
+   "seed": 7559037541530060616
+  },
+  {
+   "row": 157,
+   "prompt": "Parking and meter signs posted on the street.",
+   "coco_image_id": 109506,
+   "coco_file": "COCO_train2014_000000109506.jpg",
+   "karpathy_sentid": 735487,
+   "seed": 8011194280225918991
+  },
+  {
+   "row": 158,
+   "prompt": "Two giraffe in the wilderness eating the top of a bush.",
+   "coco_image_id": 206410,
+   "coco_file": "COCO_train2014_000000206410.jpg",
+   "karpathy_sentid": 16710,
+   "seed": 2797691462433478300
+  },
+  {
+   "row": 159,
+   "prompt": "Large group of adults with children in park with kites.",
+   "coco_image_id": 388508,
+   "coco_file": "COCO_train2014_000000388508.jpg",
+   "karpathy_sentid": 642049,
+   "seed": 7613014694851244927
+  },
+  {
+   "row": 160,
+   "prompt": "A group of jetliners sitting on top of a tarmac.",
+   "coco_image_id": 404208,
+   "coco_file": "COCO_train2014_000000404208.jpg",
+   "karpathy_sentid": 333174,
+   "seed": 1616888447292025207
+  },
+  {
+   "row": 161,
+   "prompt": "A picture of a stop sign and a stoplight.",
+   "coco_image_id": 342561,
+   "coco_file": "COCO_train2014_000000342561.jpg",
+   "karpathy_sentid": 117360,
+   "seed": 5250226708169469812
+  },
+  {
+   "row": 162,
+   "prompt": "A grey stuffed teddy bear with a bow around its neck",
+   "coco_image_id": 2770,
+   "coco_file": "COCO_train2014_000000002770.jpg",
+   "karpathy_sentid": 803728,
+   "seed": 2230423628867238111
+  },
+  {
+   "row": 163,
+   "prompt": "A pizza sitting on the rack in the oven",
+   "coco_image_id": 283196,
+   "coco_file": "COCO_train2014_000000283196.jpg",
+   "karpathy_sentid": 466926,
+   "seed": 6125583916341075091
+  },
+  {
+   "row": 164,
+   "prompt": "A red bicycle has flowers in its basket",
+   "coco_image_id": 384964,
+   "coco_file": "COCO_train2014_000000384964.jpg",
+   "karpathy_sentid": 99872,
+   "seed": 804688129880126002
+  },
+  {
+   "row": 165,
+   "prompt": "A man and woman sitting side by side a t a set dining table.",
+   "coco_image_id": 245982,
+   "coco_file": "COCO_train2014_000000245982.jpg",
+   "karpathy_sentid": 345956,
+   "seed": 7037138681021492050
+  },
+  {
+   "row": 166,
+   "prompt": "an overweight man with a sleeveless shirt riding a motorcycle",
+   "coco_image_id": 39100,
+   "coco_file": "COCO_train2014_000000039100.jpg",
+   "karpathy_sentid": 108483,
+   "seed": 4548702726602274678
+  },
+  {
+   "row": 167,
+   "prompt": "A miniature street scene with police cars and a dog.",
+   "coco_image_id": 428788,
+   "coco_file": "COCO_train2014_000000428788.jpg",
+   "karpathy_sentid": 168999,
+   "seed": 1499004319794691884
+  },
+  {
+   "row": 168,
+   "prompt": "Four retired baseball players posing with baseball bats.",
+   "coco_image_id": 82874,
+   "coco_file": "COCO_train2014_000000082874.jpg",
+   "karpathy_sentid": 658581,
+   "seed": 1202817509318695035
+  },
+  {
+   "row": 169,
+   "prompt": "a white tub and toilet in a yellow walled bathroom",
+   "coco_image_id": 581601,
+   "coco_file": "COCO_train2014_000000581601.jpg",
+   "karpathy_sentid": 564896,
+   "seed": 9004034737679763907
+  },
+  {
+   "row": 170,
+   "prompt": "A pizza sitting on top of a basket on top of a table.",
+   "coco_image_id": 578147,
+   "coco_file": "COCO_train2014_000000578147.jpg",
+   "karpathy_sentid": 115723,
+   "seed": 1000019394025240048
+  },
+  {
+   "row": 171,
+   "prompt": "A living room filled with furniture and a chandelier.",
+   "coco_image_id": 83968,
+   "coco_file": "COCO_train2014_000000083968.jpg",
+   "karpathy_sentid": 165226,
+   "seed": 6947937356131640926
+  },
+  {
+   "row": 172,
+   "prompt": "A jumbo jet is parked in front of a mountain.",
+   "coco_image_id": 102803,
+   "coco_file": "COCO_train2014_000000102803.jpg",
+   "karpathy_sentid": 42302,
+   "seed": 2811370694796001658
+  },
+  {
+   "row": 173,
+   "prompt": "A woman hits a tennis ball on a tennis court",
+   "coco_image_id": 553997,
+   "coco_file": "COCO_train2014_000000553997.jpg",
+   "karpathy_sentid": 668645,
+   "seed": 6425832324133162011
+  },
+  {
+   "row": 174,
+   "prompt": "A hot dog sandwich with eyes on top of a plate.",
+   "coco_image_id": 508227,
+   "coco_file": "COCO_train2014_000000508227.jpg",
+   "karpathy_sentid": 295860,
+   "seed": 1357154570810845780
+  },
+  {
+   "row": 175,
+   "prompt": "Looking up at a skate board rider rolling on concrete",
+   "coco_image_id": 527640,
+   "coco_file": "COCO_train2014_000000527640.jpg",
+   "karpathy_sentid": 623824,
+   "seed": 5517396594813255499
+  },
+  {
+   "row": 176,
+   "prompt": "A train yard in a city from behind a glass window.",
+   "coco_image_id": 266959,
+   "coco_file": "COCO_train2014_000000266959.jpg",
+   "karpathy_sentid": 21487,
+   "seed": 3222139696051798791
+  },
+  {
+   "row": 177,
+   "prompt": "A group of of people racing each other on skis.",
+   "coco_image_id": 556568,
+   "coco_file": "COCO_train2014_000000556568.jpg",
+   "karpathy_sentid": 222921,
+   "seed": 6484294289614821497
+  },
+  {
+   "row": 178,
+   "prompt": "a plane flying by on a cloudy sky",
+   "coco_image_id": 279237,
+   "coco_file": "COCO_train2014_000000279237.jpg",
+   "karpathy_sentid": 653253,
+   "seed": 8448780036235312499
+  },
+  {
+   "row": 179,
+   "prompt": "A close shot of a sign that reads Masendogade.",
+   "coco_image_id": 455882,
+   "coco_file": "COCO_train2014_000000455882.jpg",
+   "karpathy_sentid": 473538,
+   "seed": 4383091652724513322
+  },
+  {
+   "row": 180,
+   "prompt": "People on street passing restaurant or bar serving Trappist Biere (beer).",
+   "coco_image_id": 107233,
+   "coco_file": "COCO_train2014_000000107233.jpg",
+   "karpathy_sentid": 97070,
+   "seed": 177252140917473116
+  },
+  {
+   "row": 181,
+   "prompt": "A mac truck traveling down the road, in the day.",
+   "coco_image_id": 287337,
+   "coco_file": "COCO_train2014_000000287337.jpg",
+   "karpathy_sentid": 547401,
+   "seed": 6782895278732144555
+  },
+  {
+   "row": 182,
+   "prompt": "A man is full in the air catching the frisbee.",
+   "coco_image_id": 161843,
+   "coco_file": "COCO_train2014_000000161843.jpg",
+   "karpathy_sentid": 79928,
+   "seed": 1487027486079880033
+  },
+  {
+   "row": 183,
+   "prompt": "A woman standing in front of a kitchen counter.",
+   "coco_image_id": 2585,
+   "coco_file": "COCO_train2014_000000002585.jpg",
+   "karpathy_sentid": 505247,
+   "seed": 3024636237650575396
+  },
+  {
+   "row": 184,
+   "prompt": "There are towels hanging by a bathroom sink.",
+   "coco_image_id": 451539,
+   "coco_file": "COCO_train2014_000000451539.jpg",
+   "karpathy_sentid": 560198,
+   "seed": 3790809629525110386
+  },
+  {
+   "row": 185,
+   "prompt": "A bedroom with two beds sitting in front of a window.",
+   "coco_image_id": 329384,
+   "coco_file": "COCO_train2014_000000329384.jpg",
+   "karpathy_sentid": 492531,
+   "seed": 6014531753363400580
+  },
+  {
+   "row": 186,
+   "prompt": "A group of bananas on top of green apples in a bowl.",
+   "coco_image_id": 458756,
+   "coco_file": "COCO_train2014_000000458756.jpg",
+   "karpathy_sentid": 740913,
+   "seed": 7110128045733273746
+  },
+  {
+   "row": 187,
+   "prompt": "breakfast of eggs, beans, sausage, and toast on a white dish",
+   "coco_image_id": 577087,
+   "coco_file": "COCO_train2014_000000577087.jpg",
+   "karpathy_sentid": 2483,
+   "seed": 8039361768369751457
+  },
+  {
+   "row": 188,
+   "prompt": "A herd of elephants eating grass on top of a field.",
+   "coco_image_id": 308527,
+   "coco_file": "COCO_train2014_000000308527.jpg",
+   "karpathy_sentid": 588746,
+   "seed": 3389948292004015151
+  },
+  {
+   "row": 189,
+   "prompt": "A mixture of vegetables on a dinner plate",
+   "coco_image_id": 414667,
+   "coco_file": "COCO_train2014_000000414667.jpg",
+   "karpathy_sentid": 216737,
+   "seed": 3014966314059636293
+  },
+  {
+   "row": 190,
+   "prompt": "A toddler holding a large chocolate glazed doughnut.",
+   "coco_image_id": 451415,
+   "coco_file": "COCO_train2014_000000451415.jpg",
+   "karpathy_sentid": 446710,
+   "seed": 2034278488050162063
+  },
+  {
+   "row": 191,
+   "prompt": "A room with a Christmas tree and a small toy circus tent.",
+   "coco_image_id": 429384,
+   "coco_file": "COCO_train2014_000000429384.jpg",
+   "karpathy_sentid": 786571,
+   "seed": 8342294934100017064
+  },
+  {
+   "row": 192,
+   "prompt": "A stuffed teddy bear near a banana wearing a uniform.",
+   "coco_image_id": 493148,
+   "coco_file": "COCO_train2014_000000493148.jpg",
+   "karpathy_sentid": 351016,
+   "seed": 459235608507998811
+  },
+  {
+   "row": 193,
+   "prompt": "a man sitting on top of a mini van with kids next to it",
+   "coco_image_id": 431712,
+   "coco_file": "COCO_train2014_000000431712.jpg",
+   "karpathy_sentid": 493762,
+   "seed": 7023254647264356838
+  },
+  {
+   "row": 194,
+   "prompt": "A soccer player running and kicking a soccer ball.",
+   "coco_image_id": 66266,
+   "coco_file": "COCO_train2014_000000066266.jpg",
+   "karpathy_sentid": 311228,
+   "seed": 6492430961909422675
+  },
+  {
+   "row": 195,
+   "prompt": "A young woman and a man standing next to each other on a park.",
+   "coco_image_id": 264307,
+   "coco_file": "COCO_train2014_000000264307.jpg",
+   "karpathy_sentid": 266521,
+   "seed": 1994729733228771441
+  },
+  {
+   "row": 196,
+   "prompt": "A group of horses standing next to a umbrella.",
+   "coco_image_id": 311726,
+   "coco_file": "COCO_train2014_000000311726.jpg",
+   "karpathy_sentid": 659992,
+   "seed": 1289974439416932368
+  },
+  {
+   "row": 197,
+   "prompt": "A historical photo of people sitting along side a railway.",
+   "coco_image_id": 6602,
+   "coco_file": "COCO_train2014_000000006602.jpg",
+   "karpathy_sentid": 770026,
+   "seed": 7236561128184582788
+  },
+  {
+   "row": 198,
+   "prompt": "A young woman affectionately holding her suitcase at an airport",
+   "coco_image_id": 388341,
+   "coco_file": "COCO_train2014_000000388341.jpg",
+   "karpathy_sentid": 789409,
+   "seed": 5073501652265283180
+  },
+  {
+   "row": 199,
+   "prompt": "A rolled up white towel in a large bathroom",
+   "coco_image_id": 113660,
+   "coco_file": "COCO_train2014_000000113660.jpg",
+   "karpathy_sentid": 196334,
+   "seed": 2892599291228022711
+  },
+  {
+   "row": 200,
+   "prompt": "A couple of cops standing next to another cop.",
+   "coco_image_id": 419296,
+   "coco_file": "COCO_train2014_000000419296.jpg",
+   "karpathy_sentid": 642218,
+   "seed": 3254782445069684163
+  },
+  {
+   "row": 201,
+   "prompt": "A woman is waiting for a train on the station platform.",
+   "coco_image_id": 18179,
+   "coco_file": "COCO_train2014_000000018179.jpg",
+   "karpathy_sentid": 477046,
+   "seed": 6157588038805317664
+  },
+  {
+   "row": 202,
+   "prompt": "a person sitting on a sofa in front of an open laptop in a room with a lit Christmas tree",
+   "coco_image_id": 523314,
+   "coco_file": "COCO_train2014_000000523314.jpg",
+   "karpathy_sentid": 354673,
+   "seed": 7851921232154319497
+  },
+  {
+   "row": 203,
+   "prompt": "A brown christmas teddy bear reading a book.",
+   "coco_image_id": 92315,
+   "coco_file": "COCO_train2014_000000092315.jpg",
+   "karpathy_sentid": 106211,
+   "seed": 6659227878031922637
+  },
+  {
+   "row": 204,
+   "prompt": "A woman with pink hair riding a motorcycle.",
+   "coco_image_id": 123766,
+   "coco_file": "COCO_train2014_000000123766.jpg",
+   "karpathy_sentid": 263821,
+   "seed": 247130136875681198
+  },
+  {
+   "row": 205,
+   "prompt": "a close up of a zebra with plant life all around",
+   "coco_image_id": 348668,
+   "coco_file": "COCO_train2014_000000348668.jpg",
+   "karpathy_sentid": 160695,
+   "seed": 2120686493586590911
+  },
+  {
+   "row": 206,
+   "prompt": "a bus moving towards a bus stop on the corner",
+   "coco_image_id": 362662,
+   "coco_file": "COCO_train2014_000000362662.jpg",
+   "karpathy_sentid": 704974,
+   "seed": 5918319852308565093
+  },
+  {
+   "row": 207,
+   "prompt": "a stop sign on a pole on a parking lot",
+   "coco_image_id": 21269,
+   "coco_file": "COCO_train2014_000000021269.jpg",
+   "karpathy_sentid": 801710,
+   "seed": 2547886912553293055
+  },
+  {
+   "row": 208,
+   "prompt": "a brown horse in a green field and trees",
+   "coco_image_id": 517138,
+   "coco_file": "COCO_train2014_000000517138.jpg",
+   "karpathy_sentid": 154275,
+   "seed": 6978072415108186522
+  },
+  {
+   "row": 209,
+   "prompt": "A person cooking while another person is eating.",
+   "coco_image_id": 87762,
+   "coco_file": "COCO_train2014_000000087762.jpg",
+   "karpathy_sentid": 528468,
+   "seed": 7519502231175463563
+  },
+  {
+   "row": 210,
+   "prompt": "A pole with traffic signs stacked on top of each other.",
+   "coco_image_id": 505865,
+   "coco_file": "COCO_train2014_000000505865.jpg",
+   "karpathy_sentid": 109472,
+   "seed": 7476775749619562847
+  },
+  {
+   "row": 211,
+   "prompt": "a boat that is sitting on a beach next to some water",
+   "coco_image_id": 427679,
+   "coco_file": "COCO_train2014_000000427679.jpg",
+   "karpathy_sentid": 677992,
+   "seed": 5368469651984840495
+  },
+  {
+   "row": 212,
+   "prompt": "A black and white image of a man in a suit wearing glasses walking through a door.",
+   "coco_image_id": 547471,
+   "coco_file": "COCO_train2014_000000547471.jpg",
+   "karpathy_sentid": 256750,
+   "seed": 4950532437323474549
+  },
+  {
+   "row": 213,
+   "prompt": "a ball player running for base after hitting the ball",
+   "coco_image_id": 475982,
+   "coco_file": "COCO_train2014_000000475982.jpg",
+   "karpathy_sentid": 410709,
+   "seed": 5510069551169894302
+  },
+  {
+   "row": 214,
+   "prompt": "Two trains are parked next to each other on two separate tracks",
+   "coco_image_id": 88449,
+   "coco_file": "COCO_train2014_000000088449.jpg",
+   "karpathy_sentid": 55045,
+   "seed": 8870143454900448038
+  },
+  {
+   "row": 215,
+   "prompt": "A great of people skiing near the mountains.",
+   "coco_image_id": 343960,
+   "coco_file": "COCO_train2014_000000343960.jpg",
+   "karpathy_sentid": 365936,
+   "seed": 2900512681208651653
+  },
+  {
+   "row": 216,
+   "prompt": "A woman feeding a baby cow with a bottle.",
+   "coco_image_id": 120376,
+   "coco_file": "COCO_train2014_000000120376.jpg",
+   "karpathy_sentid": 507053,
+   "seed": 4580219991138709343
+  },
+  {
+   "row": 217,
+   "prompt": "A clock sitting outside of a New Buffalo Savings Bank.",
+   "coco_image_id": 44792,
+   "coco_file": "COCO_train2014_000000044792.jpg",
+   "karpathy_sentid": 33976,
+   "seed": 6433725845201669729
+  },
+  {
+   "row": 218,
+   "prompt": "A herd of cattle grazing on top of a grass field.",
+   "coco_image_id": 368661,
+   "coco_file": "COCO_train2014_000000368661.jpg",
+   "karpathy_sentid": 697093,
+   "seed": 1305446688807563971
+  },
+  {
+   "row": 219,
+   "prompt": "A pair of scissors lying on a piece of paper which has had hearts cut out of it",
+   "coco_image_id": 5667,
+   "coco_file": "COCO_train2014_000000005667.jpg",
+   "karpathy_sentid": 747231,
+   "seed": 3626593644770264887
+  },
+  {
+   "row": 220,
+   "prompt": "A dessert that is on a cooking tray.",
+   "coco_image_id": 163229,
+   "coco_file": "COCO_train2014_000000163229.jpg",
+   "karpathy_sentid": 345203,
+   "seed": 1470836460560708569
+  },
+  {
+   "row": 221,
+   "prompt": "Man standing in an open field in the process of throwing a frisbee.",
+   "coco_image_id": 518052,
+   "coco_file": "COCO_train2014_000000518052.jpg",
+   "karpathy_sentid": 34141,
+   "seed": 177099001429838762
+  },
+  {
+   "row": 222,
+   "prompt": "A man on a motorcycle is talking on his phone.",
+   "coco_image_id": 258761,
+   "coco_file": "COCO_train2014_000000258761.jpg",
+   "karpathy_sentid": 1017,
+   "seed": 3859392365288797202
+  },
+  {
+   "row": 223,
+   "prompt": "Several white and red birds walk through the grass.",
+   "coco_image_id": 310091,
+   "coco_file": "COCO_train2014_000000310091.jpg",
+   "karpathy_sentid": 380093,
+   "seed": 6459941443177063579
+  },
+  {
+   "row": 224,
+   "prompt": "A group of people walking on a sidewalk in the rain.",
+   "coco_image_id": 154752,
+   "coco_file": "COCO_train2014_000000154752.jpg",
+   "karpathy_sentid": 758643,
+   "seed": 8548465271570668628
+  },
+  {
+   "row": 225,
+   "prompt": "A man, a woman, and a child pose on the ski slope",
+   "coco_image_id": 382472,
+   "coco_file": "COCO_train2014_000000382472.jpg",
+   "karpathy_sentid": 542568,
+   "seed": 8807685071302756625
+  },
+  {
+   "row": 226,
+   "prompt": "A close up view of a street traffic light.",
+   "coco_image_id": 352236,
+   "coco_file": "COCO_train2014_000000352236.jpg",
+   "karpathy_sentid": 751140,
+   "seed": 3047607525071247615
+  },
+  {
+   "row": 227,
+   "prompt": "A man riding a skate board while walking two dogs.",
+   "coco_image_id": 463044,
+   "coco_file": "COCO_train2014_000000463044.jpg",
+   "karpathy_sentid": 214895,
+   "seed": 4975903562408033883
+  },
+  {
+   "row": 228,
+   "prompt": "A dog stands on a colorful skateboard with its tongue out.",
+   "coco_image_id": 148148,
+   "coco_file": "COCO_train2014_000000148148.jpg",
+   "karpathy_sentid": 751696,
+   "seed": 2175402141666848798
+  },
+  {
+   "row": 229,
+   "prompt": "Two long paddle boats traveling across a large body of water.",
+   "coco_image_id": 33669,
+   "coco_file": "COCO_train2014_000000033669.jpg",
+   "karpathy_sentid": 219496,
+   "seed": 6471212933546054054
+  },
+  {
+   "row": 230,
+   "prompt": "a colorful passenger train sitting next to a platform and under some power lines",
+   "coco_image_id": 113806,
+   "coco_file": "COCO_train2014_000000113806.jpg",
+   "karpathy_sentid": 440348,
+   "seed": 6439565004988095851
+  },
+  {
+   "row": 231,
+   "prompt": "A christmas tree in an area of a large city.",
+   "coco_image_id": 221448,
+   "coco_file": "COCO_train2014_000000221448.jpg",
+   "karpathy_sentid": 258894,
+   "seed": 7056249592222557729
+  },
+  {
+   "row": 232,
+   "prompt": "there are three books that are out together and looks like a clock",
+   "coco_image_id": 42751,
+   "coco_file": "COCO_train2014_000000042751.jpg",
+   "karpathy_sentid": 461014,
+   "seed": 1347923489784816527
+  },
+  {
+   "row": 233,
+   "prompt": "A set of give glasses filled with wine.",
+   "coco_image_id": 569214,
+   "coco_file": "COCO_train2014_000000569214.jpg",
+   "karpathy_sentid": 640200,
+   "seed": 7383373867845028206
+  },
+  {
+   "row": 234,
+   "prompt": "a man is reaching in to the air with a glove",
+   "coco_image_id": 347542,
+   "coco_file": "COCO_train2014_000000347542.jpg",
+   "karpathy_sentid": 647263,
+   "seed": 1476458381997119016
+  },
+  {
+   "row": 235,
+   "prompt": "a bunch of people are standing around a wood table",
+   "coco_image_id": 211843,
+   "coco_file": "COCO_train2014_000000211843.jpg",
+   "karpathy_sentid": 642956,
+   "seed": 5768659611046500884
+  },
+  {
+   "row": 236,
+   "prompt": "A fire hydrant in a grassy curb in a parking lot.",
+   "coco_image_id": 278064,
+   "coco_file": "COCO_train2014_000000278064.jpg",
+   "karpathy_sentid": 346353,
+   "seed": 287358687868047780
+  },
+  {
+   "row": 237,
+   "prompt": "Giraffes standing near trees in zoo enclosure during daytime.",
+   "coco_image_id": 561199,
+   "coco_file": "COCO_train2014_000000561199.jpg",
+   "karpathy_sentid": 637049,
+   "seed": 7617700257861681382
+  },
+  {
+   "row": 238,
+   "prompt": "A jumbo jet sitting on the tar mac at an airport.",
+   "coco_image_id": 221532,
+   "coco_file": "COCO_train2014_000000221532.jpg",
+   "karpathy_sentid": 286532,
+   "seed": 3164700141826502035
+  },
+  {
+   "row": 239,
+   "prompt": "an image of a man doing tricks on skateboard",
+   "coco_image_id": 399973,
+   "coco_file": "COCO_train2014_000000399973.jpg",
+   "karpathy_sentid": 228188,
+   "seed": 5472215766721817211
+  },
+  {
+   "row": 240,
+   "prompt": "an image of a split screen portrait of bathroom fixtures",
+   "coco_image_id": 262786,
+   "coco_file": "COCO_train2014_000000262786.jpg",
+   "karpathy_sentid": 89056,
+   "seed": 5138678668401515774
+  },
+  {
+   "row": 241,
+   "prompt": "Some people plowing a field with two bulls.",
+   "coco_image_id": 409796,
+   "coco_file": "COCO_train2014_000000409796.jpg",
+   "karpathy_sentid": 317348,
+   "seed": 7402415430215133329
+  },
+  {
+   "row": 242,
+   "prompt": "A large brown dog holding a soccer ball.",
+   "coco_image_id": 322945,
+   "coco_file": "COCO_train2014_000000322945.jpg",
+   "karpathy_sentid": 217368,
+   "seed": 2306365730207541224
+  },
+  {
+   "row": 243,
+   "prompt": "A man holding a child in front of a small giraffe.",
+   "coco_image_id": 465854,
+   "coco_file": "COCO_train2014_000000465854.jpg",
+   "karpathy_sentid": 701800,
+   "seed": 8756929175055078751
+  },
+  {
+   "row": 244,
+   "prompt": "A large fed ex plane flying over mountains.",
+   "coco_image_id": 163002,
+   "coco_file": "COCO_train2014_000000163002.jpg",
+   "karpathy_sentid": 124242,
+   "seed": 7798933457022088434
+  },
+  {
+   "row": 245,
+   "prompt": "Three giraffes hold their chins up toward a wooden banister as one giraffe holds out his long tongue.",
+   "coco_image_id": 413635,
+   "coco_file": "COCO_train2014_000000413635.jpg",
+   "karpathy_sentid": 188746,
+   "seed": 5567731055610847023
+  },
+  {
+   "row": 246,
+   "prompt": "Two U.S. fighter jets are parked beside a field.",
+   "coco_image_id": 426680,
+   "coco_file": "COCO_train2014_000000426680.jpg",
+   "karpathy_sentid": 184129,
+   "seed": 1128839346911688971
+  },
+  {
+   "row": 247,
+   "prompt": "a building with two parked cars sitting outside",
+   "coco_image_id": 60362,
+   "coco_file": "COCO_train2014_000000060362.jpg",
+   "karpathy_sentid": 633879,
+   "seed": 3796652554244013139
+  },
+  {
+   "row": 248,
+   "prompt": "A person holding a phone in their right hand.",
+   "coco_image_id": 395840,
+   "coco_file": "COCO_train2014_000000395840.jpg",
+   "karpathy_sentid": 354850,
+   "seed": 6130717401499435340
+  },
+  {
+   "row": 249,
+   "prompt": "A couple are standing behind a table with a cake and bouquet.",
+   "coco_image_id": 87612,
+   "coco_file": "COCO_train2014_000000087612.jpg",
+   "karpathy_sentid": 138685,
+   "seed": 6777082073139559548
+  },
+  {
+   "row": 250,
+   "prompt": "A bathroom area with toilet, toilet paper dispenser and trash can.",
+   "coco_image_id": 479481,
+   "coco_file": "COCO_train2014_000000479481.jpg",
+   "karpathy_sentid": 324060,
+   "seed": 3778744562610092398
+  },
+  {
+   "row": 251,
+   "prompt": "A fake toilet seat showing some entertaining greeting.",
+   "coco_image_id": 351139,
+   "coco_file": "COCO_train2014_000000351139.jpg",
+   "karpathy_sentid": 306488,
+   "seed": 944540223526464569
+  },
+  {
+   "row": 252,
+   "prompt": "A flock of birds flying through a blue sky.",
+   "coco_image_id": 421823,
+   "coco_file": "COCO_train2014_000000421823.jpg",
+   "karpathy_sentid": 522181,
+   "seed": 3398345560560590776
+  },
+  {
+   "row": 253,
+   "prompt": "A motorcycle with lots of luggage sitting on it's back in a garage.",
+   "coco_image_id": 27616,
+   "coco_file": "COCO_train2014_000000027616.jpg",
+   "karpathy_sentid": 72984,
+   "seed": 5060092376013312659
+  },
+  {
+   "row": 254,
+   "prompt": "A red bus parked in front of a farm house.",
+   "coco_image_id": 380665,
+   "coco_file": "COCO_train2014_000000380665.jpg",
+   "karpathy_sentid": 556046,
+   "seed": 8000246602915638328
+  },
+  {
+   "row": 255,
+   "prompt": "A young girl riding on the back of a motorcycle.",
+   "coco_image_id": 531861,
+   "coco_file": "COCO_train2014_000000531861.jpg",
+   "karpathy_sentid": 710628,
+   "seed": 4935615875703259935
+  },
+  {
+   "row": 256,
+   "prompt": "There are trains and cars passing each other in different lanes",
+   "coco_image_id": 263770,
+   "coco_file": "COCO_train2014_000000263770.jpg",
+   "karpathy_sentid": 91190,
+   "seed": 5351669020239062554
+  },
+  {
+   "row": 257,
+   "prompt": "There are groups of men playing frisbee while people watch",
+   "coco_image_id": 81401,
+   "coco_file": "COCO_train2014_000000081401.jpg",
+   "karpathy_sentid": 144437,
+   "seed": 4817998822955898289
+  },
+  {
+   "row": 258,
+   "prompt": "An elephant carrying a girl down a street.",
+   "coco_image_id": 570392,
+   "coco_file": "COCO_train2014_000000570392.jpg",
+   "karpathy_sentid": 514523,
+   "seed": 1072265428396420553
+  },
+  {
+   "row": 259,
+   "prompt": "A street sign with fifith ave and fifth st on it",
+   "coco_image_id": 408263,
+   "coco_file": "COCO_train2014_000000408263.jpg",
+   "karpathy_sentid": 101182,
+   "seed": 8815588004786756918
+  },
+  {
+   "row": 260,
+   "prompt": "A sheep eating hay from a container next to a black sheep.",
+   "coco_image_id": 507278,
+   "coco_file": "COCO_train2014_000000507278.jpg",
+   "karpathy_sentid": 150120,
+   "seed": 8870462235320601517
+  },
+  {
+   "row": 261,
+   "prompt": "Two men preparing a yellow race boat for a race.",
+   "coco_image_id": 400275,
+   "coco_file": "COCO_train2014_000000400275.jpg",
+   "karpathy_sentid": 618359,
+   "seed": 7938565694533112743
+  },
+  {
+   "row": 262,
+   "prompt": "A white dog is looking at a red object in the road.",
+   "coco_image_id": 147174,
+   "coco_file": "COCO_train2014_000000147174.jpg",
+   "karpathy_sentid": 518651,
+   "seed": 3494586001489977920
+  },
+  {
+   "row": 263,
+   "prompt": "A black dog sits in front of a mirror.",
+   "coco_image_id": 457477,
+   "coco_file": "COCO_train2014_000000457477.jpg",
+   "karpathy_sentid": 76792,
+   "seed": 8468048023984123999
+  },
+  {
+   "row": 264,
+   "prompt": "A crowd of people sitting next to each other at a public event.",
+   "coco_image_id": 311416,
+   "coco_file": "COCO_train2014_000000311416.jpg",
+   "karpathy_sentid": 123765,
+   "seed": 7547070080078561715
+  },
+  {
+   "row": 265,
+   "prompt": "A woman looking affectionately to her left while holding a cell phone.",
+   "coco_image_id": 472740,
+   "coco_file": "COCO_train2014_000000472740.jpg",
+   "karpathy_sentid": 321498,
+   "seed": 2456400951392301248
+  },
+  {
+   "row": 266,
+   "prompt": "A guy riding a surfboard on the water.",
+   "coco_image_id": 205157,
+   "coco_file": "COCO_train2014_000000205157.jpg",
+   "karpathy_sentid": 312384,
+   "seed": 8127739227995321049
+  },
+  {
+   "row": 267,
+   "prompt": "A men and woman with microphones talk to two naval officers in front of a cake.",
+   "coco_image_id": 81743,
+   "coco_file": "COCO_train2014_000000081743.jpg",
+   "karpathy_sentid": 365127,
+   "seed": 5964574101891130816
+  },
+  {
+   "row": 268,
+   "prompt": "A person coming off a big jump on a snowboard.",
+   "coco_image_id": 139614,
+   "coco_file": "COCO_train2014_000000139614.jpg",
+   "karpathy_sentid": 488900,
+   "seed": 8080242449609775855
+  },
+  {
+   "row": 269,
+   "prompt": "A bus with a second bus attached is driving down the street.",
+   "coco_image_id": 561701,
+   "coco_file": "COCO_train2014_000000561701.jpg",
+   "karpathy_sentid": 182395,
+   "seed": 2901207353849797924
+  },
+  {
+   "row": 270,
+   "prompt": "A couple of men standing in front of an open refrigerator.",
+   "coco_image_id": 558031,
+   "coco_file": "COCO_train2014_000000558031.jpg",
+   "karpathy_sentid": 443864,
+   "seed": 5358365729361022304
+  },
+  {
+   "row": 271,
+   "prompt": "A small elephant standing on a grass covered field.",
+   "coco_image_id": 105172,
+   "coco_file": "COCO_train2014_000000105172.jpg",
+   "karpathy_sentid": 232870,
+   "seed": 7324808357582288605
+  },
+  {
+   "row": 272,
+   "prompt": "A pizza sitting on top of a table covered in toppings.",
+   "coco_image_id": 445346,
+   "coco_file": "COCO_train2014_000000445346.jpg",
+   "karpathy_sentid": 273537,
+   "seed": 7920089520952246249
+  },
+  {
+   "row": 273,
+   "prompt": "A man wearing a suit stands next to a woman wearing a dress smile for a picture.",
+   "coco_image_id": 452737,
+   "coco_file": "COCO_train2014_000000452737.jpg",
+   "karpathy_sentid": 652686,
+   "seed": 820026225570180558
+  },
+  {
+   "row": 274,
+   "prompt": "A woman cutting her hair with a pair of red scissors.",
+   "coco_image_id": 480629,
+   "coco_file": "COCO_train2014_000000480629.jpg",
+   "karpathy_sentid": 585291,
+   "seed": 761330990350663198
+  },
+  {
+   "row": 275,
+   "prompt": "this is a green kitchen with a sink",
+   "coco_image_id": 266976,
+   "coco_file": "COCO_train2014_000000266976.jpg",
+   "karpathy_sentid": 747456,
+   "seed": 287026484762384989
+  },
+  {
+   "row": 276,
+   "prompt": "A group of people riding horses on beach next to trees.",
+   "coco_image_id": 124562,
+   "coco_file": "COCO_train2014_000000124562.jpg",
+   "karpathy_sentid": 661533,
+   "seed": 943885914690299985
+  },
+  {
+   "row": 277,
+   "prompt": "A old woman on a television in a room.",
+   "coco_image_id": 234515,
+   "coco_file": "COCO_train2014_000000234515.jpg",
+   "karpathy_sentid": 424368,
+   "seed": 300084535968467847
+  },
+  {
+   "row": 278,
+   "prompt": "A white and yellow and red bus driving down the road",
+   "coco_image_id": 151499,
+   "coco_file": "COCO_train2014_000000151499.jpg",
+   "karpathy_sentid": 669543,
+   "seed": 8771319252146688346
+  },
+  {
+   "row": 279,
+   "prompt": "A man vigorously brushes his teeth as toothpaste foams out of his mouth.",
+   "coco_image_id": 297135,
+   "coco_file": "COCO_train2014_000000297135.jpg",
+   "karpathy_sentid": 655572,
+   "seed": 8096007095641200759
+  },
+  {
+   "row": 280,
+   "prompt": "A closeup of a bathroom sink with hand soap container",
+   "coco_image_id": 268130,
+   "coco_file": "COCO_train2014_000000268130.jpg",
+   "karpathy_sentid": 103449,
+   "seed": 7512803334426626881
+  },
+  {
+   "row": 281,
+   "prompt": "A passenger aircraft taking off from a runway.",
+   "coco_image_id": 21972,
+   "coco_file": "COCO_train2014_000000021972.jpg",
+   "karpathy_sentid": 56057,
+   "seed": 3993775566995455226
+  },
+  {
+   "row": 282,
+   "prompt": "A street scene looking at the back of the stop sign.",
+   "coco_image_id": 508761,
+   "coco_file": "COCO_train2014_000000508761.jpg",
+   "karpathy_sentid": 135775,
+   "seed": 3809879950658536228
+  },
+  {
+   "row": 283,
+   "prompt": "Two adults walking on wet surface carrying umbrellas.",
+   "coco_image_id": 185663,
+   "coco_file": "COCO_train2014_000000185663.jpg",
+   "karpathy_sentid": 357312,
+   "seed": 7786121293010512791
+  },
+  {
+   "row": 284,
+   "prompt": "A man walking down an alley past a parking meter.",
+   "coco_image_id": 286912,
+   "coco_file": "COCO_train2014_000000286912.jpg",
+   "karpathy_sentid": 189521,
+   "seed": 5875919754367516869
+  },
+  {
+   "row": 285,
+   "prompt": "A person on  a boat filled with drinks and food",
+   "coco_image_id": 61053,
+   "coco_file": "COCO_train2014_000000061053.jpg",
+   "karpathy_sentid": 90298,
+   "seed": 658130489270342837
+  },
+  {
+   "row": 286,
+   "prompt": "The light is casting a reflection in the room.",
+   "coco_image_id": 393719,
+   "coco_file": "COCO_train2014_000000393719.jpg",
+   "karpathy_sentid": 319722,
+   "seed": 1300022982192088395
+  },
+  {
+   "row": 287,
+   "prompt": "A black and white photo of a train departing a railway station.",
+   "coco_image_id": 493740,
+   "coco_file": "COCO_train2014_000000493740.jpg",
+   "karpathy_sentid": 626841,
+   "seed": 7642386328617263291
+  },
+  {
+   "row": 288,
+   "prompt": "A large bowl of soup containing broth, celery, onions, and noodles.",
+   "coco_image_id": 221696,
+   "coco_file": "COCO_train2014_000000221696.jpg",
+   "karpathy_sentid": 392573,
+   "seed": 8736149648266328129
+  },
+  {
+   "row": 289,
+   "prompt": "A herd of sheep standing along side of a country road.",
+   "coco_image_id": 335405,
+   "coco_file": "COCO_train2014_000000335405.jpg",
+   "karpathy_sentid": 615375,
+   "seed": 1880719744278469475
+  },
+  {
+   "row": 290,
+   "prompt": "A man in white reaches to swing a backhand in tennis.",
+   "coco_image_id": 219407,
+   "coco_file": "COCO_train2014_000000219407.jpg",
+   "karpathy_sentid": 765043,
+   "seed": 5435579327576973953
+  },
+  {
+   "row": 291,
+   "prompt": "A hot dog with sour kraut on a plate.",
+   "coco_image_id": 5692,
+   "coco_file": "COCO_train2014_000000005692.jpg",
+   "karpathy_sentid": 2548,
+   "seed": 879426388775322451
+  },
+  {
+   "row": 292,
+   "prompt": "A man in front of a building talking on the phone.",
+   "coco_image_id": 93576,
+   "coco_file": "COCO_train2014_000000093576.jpg",
+   "karpathy_sentid": 288039,
+   "seed": 7953084231753953810
+  },
+  {
+   "row": 293,
+   "prompt": "A man with a camera taking a picture of a pizza.",
+   "coco_image_id": 442148,
+   "coco_file": "COCO_train2014_000000442148.jpg",
+   "karpathy_sentid": 567002,
+   "seed": 4302728092825741818
+  },
+  {
+   "row": 294,
+   "prompt": "A living room at the top of a staircase with several places to sit.",
+   "coco_image_id": 342417,
+   "coco_file": "COCO_train2014_000000342417.jpg",
+   "karpathy_sentid": 786748,
+   "seed": 9182840480707385263
+  },
+  {
+   "row": 295,
+   "prompt": "An American Flag flies atop a clock tower at sports stadium Coors Field.",
+   "coco_image_id": 16720,
+   "coco_file": "COCO_train2014_000000016720.jpg",
+   "karpathy_sentid": 528067,
+   "seed": 2106894373598931648
+  },
+  {
+   "row": 296,
+   "prompt": "Four beached river boats tethered next to each other.",
+   "coco_image_id": 464075,
+   "coco_file": "COCO_train2014_000000464075.jpg",
+   "karpathy_sentid": 288404,
+   "seed": 3057238369923675316
+  },
+  {
+   "row": 297,
+   "prompt": "Cars are parked by a large orange train.",
+   "coco_image_id": 536109,
+   "coco_file": "COCO_train2014_000000536109.jpg",
+   "karpathy_sentid": 134596,
+   "seed": 68843660211636814
+  },
+  {
+   "row": 298,
+   "prompt": "A train traveling into a train station next to a  group of people.",
+   "coco_image_id": 7623,
+   "coco_file": "COCO_train2014_000000007623.jpg",
+   "karpathy_sentid": 70427,
+   "seed": 8179419603731854774
+  },
+  {
+   "row": 299,
+   "prompt": "A person riding on the back of a horse on a hillside.",
+   "coco_image_id": 100603,
+   "coco_file": "COCO_train2014_000000100603.jpg",
+   "karpathy_sentid": 478668,
+   "seed": 2466579075243372405
+  },
+  {
+   "row": 300,
+   "prompt": "the boys holds the bat and the other boy holds the glove",
+   "coco_image_id": 524401,
+   "coco_file": "COCO_train2014_000000524401.jpg",
+   "karpathy_sentid": 514922,
+   "seed": 5952506095480555835
+  },
+  {
+   "row": 301,
+   "prompt": "A teddy bear with a Happy Birthday shirt sits next to a human form model.",
+   "coco_image_id": 469614,
+   "coco_file": "COCO_train2014_000000469614.jpg",
+   "karpathy_sentid": 346733,
+   "seed": 6577615547404737991
+  },
+  {
+   "row": 302,
+   "prompt": "A group of young men sitting and standing around each other.",
+   "coco_image_id": 389345,
+   "coco_file": "COCO_train2014_000000389345.jpg",
+   "karpathy_sentid": 492886,
+   "seed": 3339511224576190286
+  },
+  {
+   "row": 303,
+   "prompt": "Light fills a clean kitchen at morning time.",
+   "coco_image_id": 121322,
+   "coco_file": "COCO_train2014_000000121322.jpg",
+   "karpathy_sentid": 253739,
+   "seed": 6361110928250814270
+  },
+  {
+   "row": 304,
+   "prompt": "A lighted owl candle sits next to a clock.",
+   "coco_image_id": 78,
+   "coco_file": "COCO_train2014_000000000078.jpg",
+   "karpathy_sentid": 755795,
+   "seed": 5236744978435292193
+  },
+  {
+   "row": 305,
+   "prompt": "A man performing a skateboarding trick on a skateboard ramp.",
+   "coco_image_id": 384316,
+   "coco_file": "COCO_train2014_000000384316.jpg",
+   "karpathy_sentid": 288780,
+   "seed": 3325440855764771255
+  },
+  {
+   "row": 306,
+   "prompt": "A boy sits at his desk to draw while his cat looks on.",
+   "coco_image_id": 576047,
+   "coco_file": "COCO_train2014_000000576047.jpg",
+   "karpathy_sentid": 69082,
+   "seed": 579387307816792994
+  },
+  {
+   "row": 307,
+   "prompt": "Five young boys stand at the top of a skateboard ramp.",
+   "coco_image_id": 496407,
+   "coco_file": "COCO_train2014_000000496407.jpg",
+   "karpathy_sentid": 293683,
+   "seed": 6656439398685572234
+  },
+  {
+   "row": 308,
+   "prompt": "Traffic lights with sign indicating that turning right leads to Mexico.",
+   "coco_image_id": 274631,
+   "coco_file": "COCO_train2014_000000274631.jpg",
+   "karpathy_sentid": 164061,
+   "seed": 9207613909550814515
+  },
+  {
+   "row": 309,
+   "prompt": "a living room that has some furniture in it",
+   "coco_image_id": 498967,
+   "coco_file": "COCO_train2014_000000498967.jpg",
+   "karpathy_sentid": 668076,
+   "seed": 8992408241333568150
+  },
+  {
+   "row": 310,
+   "prompt": "The young tennis player is returning the ball.",
+   "coco_image_id": 142225,
+   "coco_file": "COCO_train2014_000000142225.jpg",
+   "karpathy_sentid": 168327,
+   "seed": 6066545334038092821
+  },
+  {
+   "row": 311,
+   "prompt": "A canvas bag on a shelf next to a pair of baby shoes.",
+   "coco_image_id": 339916,
+   "coco_file": "COCO_train2014_000000339916.jpg",
+   "karpathy_sentid": 356,
+   "seed": 2505766368879275434
+  },
+  {
+   "row": 312,
+   "prompt": "a plate of food with a sandwich and french fries on a table",
+   "coco_image_id": 389061,
+   "coco_file": "COCO_train2014_000000389061.jpg",
+   "karpathy_sentid": 140718,
+   "seed": 2371432422915462919
+  },
+  {
+   "row": 313,
+   "prompt": "An orange bowl filled with macaroni salad and a blue spatula..",
+   "coco_image_id": 300501,
+   "coco_file": "COCO_train2014_000000300501.jpg",
+   "karpathy_sentid": 262051,
+   "seed": 8297766907903980050
+  },
+  {
+   "row": 314,
+   "prompt": "A woman sitting in a chair making a funny face",
+   "coco_image_id": 554102,
+   "coco_file": "COCO_train2014_000000554102.jpg",
+   "karpathy_sentid": 798380,
+   "seed": 8478681870685392707
+  },
+  {
+   "row": 315,
+   "prompt": "A cat stares at the action on a TV.",
+   "coco_image_id": 573726,
+   "coco_file": "COCO_train2014_000000573726.jpg",
+   "karpathy_sentid": 235189,
+   "seed": 3490946653124943992
+  },
+  {
+   "row": 316,
+   "prompt": "a male in a white shirt a clock and some books",
+   "coco_image_id": 277529,
+   "coco_file": "COCO_train2014_000000277529.jpg",
+   "karpathy_sentid": 714839,
+   "seed": 2440709642301881328
+  },
+  {
+   "row": 317,
+   "prompt": "There are shots of different drinks on a tray",
+   "coco_image_id": 472900,
+   "coco_file": "COCO_train2014_000000472900.jpg",
+   "karpathy_sentid": 145307,
+   "seed": 4324738441568233158
+  },
+  {
+   "row": 318,
+   "prompt": "A woman faces a truck that is loaded with luggage.",
+   "coco_image_id": 188140,
+   "coco_file": "COCO_train2014_000000188140.jpg",
+   "karpathy_sentid": 13908,
+   "seed": 6755605000475515031
+  },
+  {
+   "row": 319,
+   "prompt": "Three men sitting on the sofa holding white sticks with wires.",
+   "coco_image_id": 573611,
+   "coco_file": "COCO_train2014_000000573611.jpg",
+   "karpathy_sentid": 33848,
+   "seed": 5623854498664028760
+  },
+  {
+   "row": 320,
+   "prompt": "some snow and two trains on their tracks and some buildings",
+   "coco_image_id": 10484,
+   "coco_file": "COCO_train2014_000000010484.jpg",
+   "karpathy_sentid": 252839,
+   "seed": 8761609874546414966
+  },
+  {
+   "row": 321,
+   "prompt": "Girls playing Frisbee in a green park with other people standing and sitting on the other side.",
+   "coco_image_id": 193540,
+   "coco_file": "COCO_train2014_000000193540.jpg",
+   "karpathy_sentid": 357281,
+   "seed": 646183831668223346
+  },
+  {
+   "row": 322,
+   "prompt": "A girls feet and shoes are touching each other.",
+   "coco_image_id": 470632,
+   "coco_file": "COCO_train2014_000000470632.jpg",
+   "karpathy_sentid": 598041,
+   "seed": 8401632566555736512
+  },
+  {
+   "row": 323,
+   "prompt": "A man on a motorized bike on the side of the road.",
+   "coco_image_id": 12933,
+   "coco_file": "COCO_train2014_000000012933.jpg",
+   "karpathy_sentid": 259536,
+   "seed": 7463054024311757824
+  },
+  {
+   "row": 324,
+   "prompt": "A young man sitting in a chair while using a laptop computer.",
+   "coco_image_id": 267199,
+   "coco_file": "COCO_train2014_000000267199.jpg",
+   "karpathy_sentid": 86830,
+   "seed": 4178054073251657644
+  },
+  {
+   "row": 325,
+   "prompt": "A man with pottery and a cat rubbing up against the man.",
+   "coco_image_id": 95753,
+   "coco_file": "COCO_train2014_000000095753.jpg",
+   "karpathy_sentid": 59639,
+   "seed": 4850499602039134088
+  },
+  {
+   "row": 326,
+   "prompt": "Street signs and a street lamp at the intersection of Wellington and William.",
+   "coco_image_id": 413232,
+   "coco_file": "COCO_train2014_000000413232.jpg",
+   "karpathy_sentid": 628172,
+   "seed": 7361909732788632922
+  },
+  {
+   "row": 327,
+   "prompt": "A girl holding a baseball bat on a beach.",
+   "coco_image_id": 25549,
+   "coco_file": "COCO_train2014_000000025549.jpg",
+   "karpathy_sentid": 486815,
+   "seed": 3059228592329312228
+  },
+  {
+   "row": 328,
+   "prompt": "A sheep in a holding cell looking at camera",
+   "coco_image_id": 140522,
+   "coco_file": "COCO_train2014_000000140522.jpg",
+   "karpathy_sentid": 770752,
+   "seed": 6285237468602088851
+  },
+  {
+   "row": 329,
+   "prompt": "A bunch of tooth brushes next to a tube of tooth paste.",
+   "coco_image_id": 57249,
+   "coco_file": "COCO_train2014_000000057249.jpg",
+   "karpathy_sentid": 521745,
+   "seed": 678927555238718023
+  },
+  {
+   "row": 330,
+   "prompt": "A group of men sitting around a table together.",
+   "coco_image_id": 286619,
+   "coco_file": "COCO_train2014_000000286619.jpg",
+   "karpathy_sentid": 712464,
+   "seed": 1131592679364342426
+  },
+  {
+   "row": 331,
+   "prompt": "A sign with a large hand with five dollars written on it.",
+   "coco_image_id": 513111,
+   "coco_file": "COCO_train2014_000000513111.jpg",
+   "karpathy_sentid": 75845,
+   "seed": 1096413151901965512
+  },
+  {
+   "row": 332,
+   "prompt": "Two men are looking at something on a phone while sitting on stone steps.",
+   "coco_image_id": 324626,
+   "coco_file": "COCO_train2014_000000324626.jpg",
+   "karpathy_sentid": 68111,
+   "seed": 2213841914581269992
+  },
+  {
+   "row": 333,
+   "prompt": "A young girl is surfing in the water.",
+   "coco_image_id": 69578,
+   "coco_file": "COCO_train2014_000000069578.jpg",
+   "karpathy_sentid": 686507,
+   "seed": 8944715181923395042
+  },
+  {
+   "row": 334,
+   "prompt": "A row of parked boats sitting on top of grass.",
+   "coco_image_id": 217046,
+   "coco_file": "COCO_train2014_000000217046.jpg",
+   "karpathy_sentid": 217029,
+   "seed": 8406468431219886393
+  },
+  {
+   "row": 335,
+   "prompt": "A very large building with a river passing next to it.",
+   "coco_image_id": 297387,
+   "coco_file": "COCO_train2014_000000297387.jpg",
+   "karpathy_sentid": 613219,
+   "seed": 7507051454183725258
+  },
+  {
+   "row": 336,
+   "prompt": "A messy bed in a bedroom with it's blankets pulled down.",
+   "coco_image_id": 177837,
+   "coco_file": "COCO_train2014_000000177837.jpg",
+   "karpathy_sentid": 10464,
+   "seed": 4829182856799669125
+  },
+  {
+   "row": 337,
+   "prompt": "THERE ARE PEOPLE THAT ARE STANDING ON THE SKI BANK",
+   "coco_image_id": 90344,
+   "coco_file": "COCO_train2014_000000090344.jpg",
+   "karpathy_sentid": 593209,
+   "seed": 1741234215861715022
+  },
+  {
+   "row": 338,
+   "prompt": "A pizza sitting on top of a red checkered table cloth.",
+   "coco_image_id": 430285,
+   "coco_file": "COCO_train2014_000000430285.jpg",
+   "karpathy_sentid": 553040,
+   "seed": 1241216265249641700
+  },
+  {
+   "row": 339,
+   "prompt": "woman and girl sitting in at a table in a resturaunt",
+   "coco_image_id": 427555,
+   "coco_file": "COCO_train2014_000000427555.jpg",
+   "karpathy_sentid": 453782,
+   "seed": 8632289616898268241
+  },
+  {
+   "row": 340,
+   "prompt": "A small baby giraffe next to a big giraffe.",
+   "coco_image_id": 312943,
+   "coco_file": "COCO_train2014_000000312943.jpg",
+   "karpathy_sentid": 186174,
+   "seed": 6737856071812225686
+  },
+  {
+   "row": 341,
+   "prompt": "A jail cell has a toilet, sink, bed and is in black and white.",
+   "coco_image_id": 410622,
+   "coco_file": "COCO_train2014_000000410622.jpg",
+   "karpathy_sentid": 410738,
+   "seed": 8655103254581387756
+  },
+  {
+   "row": 342,
+   "prompt": "A plate with food and a tea cup and saucer sitting on a stone base.",
+   "coco_image_id": 121318,
+   "coco_file": "COCO_train2014_000000121318.jpg",
+   "karpathy_sentid": 585423,
+   "seed": 6940628762457411034
+  },
+  {
+   "row": 343,
+   "prompt": "Two mean wearing suits and neck ties, talking.",
+   "coco_image_id": 531037,
+   "coco_file": "COCO_train2014_000000531037.jpg",
+   "karpathy_sentid": 635594,
+   "seed": 9029023687659359663
+  },
+  {
+   "row": 344,
+   "prompt": "The man is trying to brush the little boys teeth.",
+   "coco_image_id": 550760,
+   "coco_file": "COCO_train2014_000000550760.jpg",
+   "karpathy_sentid": 573106,
+   "seed": 8040394175345541050
+  },
+  {
+   "row": 345,
+   "prompt": "A view of an intersection in a sepia tone.",
+   "coco_image_id": 177604,
+   "coco_file": "COCO_train2014_000000177604.jpg",
+   "karpathy_sentid": 41941,
+   "seed": 6791821763877897027
+  },
+  {
+   "row": 346,
+   "prompt": "Something great is taken here in the photo.",
+   "coco_image_id": 445325,
+   "coco_file": "COCO_train2014_000000445325.jpg",
+   "karpathy_sentid": 611713,
+   "seed": 2655855113213587695
+  },
+  {
+   "row": 347,
+   "prompt": "A passenger jet sitting on top of an airport tarmac.",
+   "coco_image_id": 456771,
+   "coco_file": "COCO_train2014_000000456771.jpg",
+   "karpathy_sentid": 98398,
+   "seed": 8573457078775596842
+  },
+  {
+   "row": 348,
+   "prompt": "A person that is about to ski in the snow.",
+   "coco_image_id": 114822,
+   "coco_file": "COCO_train2014_000000114822.jpg",
+   "karpathy_sentid": 117135,
+   "seed": 4534294797866412154
+  },
+  {
+   "row": 349,
+   "prompt": "A bathroom scene with focus on a mirror and a bathtub.",
+   "coco_image_id": 416281,
+   "coco_file": "COCO_train2014_000000416281.jpg",
+   "karpathy_sentid": 153055,
+   "seed": 942029389925479367
+  },
+  {
+   "row": 350,
+   "prompt": "Two horses walking and grazing in a green field.",
+   "coco_image_id": 374971,
+   "coco_file": "COCO_train2014_000000374971.jpg",
+   "karpathy_sentid": 61832,
+   "seed": 5397361426027878682
+  },
+  {
+   "row": 351,
+   "prompt": "A man walking into the ocean while holding a surfboard.",
+   "coco_image_id": 419212,
+   "coco_file": "COCO_train2014_000000419212.jpg",
+   "karpathy_sentid": 227758,
+   "seed": 8362217412139628454
+  },
+  {
+   "row": 352,
+   "prompt": "A pan sitting on top of a stove top.",
+   "coco_image_id": 471455,
+   "coco_file": "COCO_train2014_000000471455.jpg",
+   "karpathy_sentid": 779748,
+   "seed": 6989473422277100366
+  },
+  {
+   "row": 353,
+   "prompt": "A man in a tie and glasses is holding a cell phone in an elevator.",
+   "coco_image_id": 131589,
+   "coco_file": "COCO_train2014_000000131589.jpg",
+   "karpathy_sentid": 740848,
+   "seed": 32504032709376659
+  },
+  {
+   "row": 354,
+   "prompt": "A couple of bikes parked in front of a bus.",
+   "coco_image_id": 553573,
+   "coco_file": "COCO_train2014_000000553573.jpg",
+   "karpathy_sentid": 704973,
+   "seed": 6414282639265302826
+  },
+  {
+   "row": 355,
+   "prompt": "A little girl eating a cheesy piece of pizza.",
+   "coco_image_id": 270338,
+   "coco_file": "COCO_train2014_000000270338.jpg",
+   "karpathy_sentid": 585620,
+   "seed": 613175059546521486
+  },
+  {
+   "row": 356,
+   "prompt": "A biplane flying through a blue cloud filled sky.",
+   "coco_image_id": 559975,
+   "coco_file": "COCO_train2014_000000559975.jpg",
+   "karpathy_sentid": 27351,
+   "seed": 5867028039273156655
+  },
+  {
+   "row": 357,
+   "prompt": "A young man and an older woman relax in their chairs.",
+   "coco_image_id": 581637,
+   "coco_file": "COCO_train2014_000000581637.jpg",
+   "karpathy_sentid": 528027,
+   "seed": 4190279745183859143
+  },
+  {
+   "row": 358,
+   "prompt": "The man is blowing out his candles on the cake.",
+   "coco_image_id": 16173,
+   "coco_file": "COCO_train2014_000000016173.jpg",
+   "karpathy_sentid": 374950,
+   "seed": 4375776411412459916
+  },
+  {
+   "row": 359,
+   "prompt": "A view of several boats in the water and machinery.",
+   "coco_image_id": 268523,
+   "coco_file": "COCO_train2014_000000268523.jpg",
+   "karpathy_sentid": 359514,
+   "seed": 8713892025665707553
+  },
+  {
+   "row": 360,
+   "prompt": "The table has fake and real fruit on it",
+   "coco_image_id": 137320,
+   "coco_file": "COCO_train2014_000000137320.jpg",
+   "karpathy_sentid": 513823,
+   "seed": 6888027234483135130
+  },
+  {
+   "row": 361,
+   "prompt": "A large bus and cars on a city street.",
+   "coco_image_id": 268774,
+   "coco_file": "COCO_train2014_000000268774.jpg",
+   "karpathy_sentid": 406609,
+   "seed": 7516285959266653674
+  },
+  {
+   "row": 362,
+   "prompt": "a person tipping up one end of a skate board",
+   "coco_image_id": 409031,
+   "coco_file": "COCO_train2014_000000409031.jpg",
+   "karpathy_sentid": 755862,
+   "seed": 3493033699208282983
+  },
+  {
+   "row": 363,
+   "prompt": "A skate park with a skater on a skate ramp.",
+   "coco_image_id": 49460,
+   "coco_file": "COCO_train2014_000000049460.jpg",
+   "karpathy_sentid": 1513,
+   "seed": 1083507651811774123
+  },
+  {
+   "row": 364,
+   "prompt": "A counter space with bottles of water and various machines.",
+   "coco_image_id": 512123,
+   "coco_file": "COCO_train2014_000000512123.jpg",
+   "karpathy_sentid": 561789,
+   "seed": 7986585337446824896
+  },
+  {
+   "row": 365,
+   "prompt": "A boy reading a novel by his computer keyboard",
+   "coco_image_id": 336369,
+   "coco_file": "COCO_train2014_000000336369.jpg",
+   "karpathy_sentid": 515028,
+   "seed": 5205956630086053005
+  },
+  {
+   "row": 366,
+   "prompt": "A man in black shirt with laptop and music mixing equipment.",
+   "coco_image_id": 283294,
+   "coco_file": "COCO_train2014_000000283294.jpg",
+   "karpathy_sentid": 233795,
+   "seed": 5163743551351496687
+  },
+  {
+   "row": 367,
+   "prompt": "A group of men running and playing Frisbee.",
+   "coco_image_id": 548935,
+   "coco_file": "COCO_train2014_000000548935.jpg",
+   "karpathy_sentid": 642631,
+   "seed": 7888333502576069990
+  },
+  {
+   "row": 368,
+   "prompt": "There is a momma lamb cuddling a baby lamb.",
+   "coco_image_id": 567870,
+   "coco_file": "COCO_train2014_000000567870.jpg",
+   "karpathy_sentid": 789695,
+   "seed": 8065848393182368612
+  },
+  {
+   "row": 369,
+   "prompt": "Several sheep standing around in a grassy yard.",
+   "coco_image_id": 13900,
+   "coco_file": "COCO_train2014_000000013900.jpg",
+   "karpathy_sentid": 290999,
+   "seed": 2187016064629740339
+  },
+  {
+   "row": 370,
+   "prompt": "A pot holding many hotdogs on a stove.",
+   "coco_image_id": 46298,
+   "coco_file": "COCO_train2014_000000046298.jpg",
+   "karpathy_sentid": 376041,
+   "seed": 3438858809008426861
+  },
+  {
+   "row": 371,
+   "prompt": "A person on a beach with a Frisbee on their finger.",
+   "coco_image_id": 27207,
+   "coco_file": "COCO_train2014_000000027207.jpg",
+   "karpathy_sentid": 649636,
+   "seed": 2144507722618668778
+  },
+  {
+   "row": 372,
+   "prompt": "The dual green stoves are next to the wooden kitchen drawers.",
+   "coco_image_id": 259721,
+   "coco_file": "COCO_train2014_000000259721.jpg",
+   "karpathy_sentid": 748174,
+   "seed": 8174375275454516289
+  },
+  {
+   "row": 373,
+   "prompt": "Several people are standing within a line of motorcycles.",
+   "coco_image_id": 421684,
+   "coco_file": "COCO_train2014_000000421684.jpg",
+   "karpathy_sentid": 802889,
+   "seed": 9037806647079797847
+  },
+  {
+   "row": 374,
+   "prompt": "A horse pulling a woman on a steel wagon.",
+   "coco_image_id": 506508,
+   "coco_file": "COCO_train2014_000000506508.jpg",
+   "karpathy_sentid": 366897,
+   "seed": 5844014817222678307
+  },
+  {
+   "row": 375,
+   "prompt": "A large crowd of people relaxing at a beach.",
+   "coco_image_id": 311616,
+   "coco_file": "COCO_train2014_000000311616.jpg",
+   "karpathy_sentid": 726748,
+   "seed": 7181063516919672690
+  },
+  {
+   "row": 376,
+   "prompt": "People cut sandwiches on cutting boards with ingredients nearby.",
+   "coco_image_id": 284021,
+   "coco_file": "COCO_train2014_000000284021.jpg",
+   "karpathy_sentid": 226727,
+   "seed": 546879095712254741
+  },
+  {
+   "row": 377,
+   "prompt": "some animals that are walking in a grassy field",
+   "coco_image_id": 106028,
+   "coco_file": "COCO_train2014_000000106028.jpg",
+   "karpathy_sentid": 667560,
+   "seed": 3671819221438432052
+  },
+  {
+   "row": 378,
+   "prompt": "A gigantic teddy bear sitting on a sidewalk with a glass beside it.",
+   "coco_image_id": 386377,
+   "coco_file": "COCO_train2014_000000386377.jpg",
+   "karpathy_sentid": 728253,
+   "seed": 3861549280421377230
+  },
+  {
+   "row": 379,
+   "prompt": "a person riding skis with a dog in the snow",
+   "coco_image_id": 440666,
+   "coco_file": "COCO_train2014_000000440666.jpg",
+   "karpathy_sentid": 568817,
+   "seed": 3929105711813234459
+  },
+  {
+   "row": 380,
+   "prompt": "A brown cat laying on a leather seat underneath a desk.",
+   "coco_image_id": 416610,
+   "coco_file": "COCO_train2014_000000416610.jpg",
+   "karpathy_sentid": 296723,
+   "seed": 7161603745007389363
+  },
+  {
+   "row": 381,
+   "prompt": "Two players on a field during a baseball game.",
+   "coco_image_id": 378921,
+   "coco_file": "COCO_train2014_000000378921.jpg",
+   "karpathy_sentid": 245031,
+   "seed": 1909786553676791897
+  },
+  {
+   "row": 382,
+   "prompt": "A man driving on a road behind two loaded trucks.",
+   "coco_image_id": 182497,
+   "coco_file": "COCO_train2014_000000182497.jpg",
+   "karpathy_sentid": 294512,
+   "seed": 7001613749272327718
+  },
+  {
+   "row": 383,
+   "prompt": "Two trains sit side by side on the rusty rails.",
+   "coco_image_id": 515590,
+   "coco_file": "COCO_train2014_000000515590.jpg",
+   "karpathy_sentid": 436217,
+   "seed": 1613720477596728964
+  },
+  {
+   "row": 384,
+   "prompt": "A girl riding a horse drawn cart with a man next to her.",
+   "coco_image_id": 420308,
+   "coco_file": "COCO_train2014_000000420308.jpg",
+   "karpathy_sentid": 387343,
+   "seed": 6587068331221522352
+  },
+  {
+   "row": 385,
+   "prompt": "Two bears in the water hunting for fish",
+   "coco_image_id": 447839,
+   "coco_file": "COCO_train2014_000000447839.jpg",
+   "karpathy_sentid": 43019,
+   "seed": 1717604752126804553
+  },
+  {
+   "row": 386,
+   "prompt": "A pair of giraffes walk through the grass and trees.",
+   "coco_image_id": 445528,
+   "coco_file": "COCO_train2014_000000445528.jpg",
+   "karpathy_sentid": 95533,
+   "seed": 5900802101637505265
+  },
+  {
+   "row": 387,
+   "prompt": "a train with a bright light going down a track",
+   "coco_image_id": 147843,
+   "coco_file": "COCO_train2014_000000147843.jpg",
+   "karpathy_sentid": 456890,
+   "seed": 6918219012791562074
+  },
+  {
+   "row": 388,
+   "prompt": "A picture of a sticker of a toaster in black and white.",
+   "coco_image_id": 497160,
+   "coco_file": "COCO_train2014_000000497160.jpg",
+   "karpathy_sentid": 345472,
+   "seed": 6824095246805353448
+  },
+  {
+   "row": 389,
+   "prompt": "Pigeon sitting on the side of a metal bucket filled with water",
+   "coco_image_id": 497537,
+   "coco_file": "COCO_train2014_000000497537.jpg",
+   "karpathy_sentid": 695986,
+   "seed": 7374415242476089405
+  },
+  {
+   "row": 390,
+   "prompt": "a cat rests its head under a blanket",
+   "coco_image_id": 22627,
+   "coco_file": "COCO_train2014_000000022627.jpg",
+   "karpathy_sentid": 591298,
+   "seed": 3924485607361886667
+  },
+  {
+   "row": 391,
+   "prompt": "a close up of a sliced pizza on a table",
+   "coco_image_id": 100959,
+   "coco_file": "COCO_train2014_000000100959.jpg",
+   "karpathy_sentid": 798282,
+   "seed": 6379331164197597448
+  },
+  {
+   "row": 392,
+   "prompt": "A man walks in a field while a kite flies overhead.",
+   "coco_image_id": 89602,
+   "coco_file": "COCO_train2014_000000089602.jpg",
+   "karpathy_sentid": 368735,
+   "seed": 8037752492167938827
+  },
+  {
+   "row": 393,
+   "prompt": "A bed with brown bedsheets and a red pillow",
+   "coco_image_id": 297898,
+   "coco_file": "COCO_train2014_000000297898.jpg",
+   "karpathy_sentid": 536081,
+   "seed": 5674892268698982387
+  },
+  {
+   "row": 394,
+   "prompt": "A bus with a bike attached to the front is traveling down a street.",
+   "coco_image_id": 508292,
+   "coco_file": "COCO_train2014_000000508292.jpg",
+   "karpathy_sentid": 287880,
+   "seed": 5197157040692020888
+  },
+  {
+   "row": 395,
+   "prompt": "A plate and bowl sitting on a table filled with food.",
+   "coco_image_id": 530287,
+   "coco_file": "COCO_train2014_000000530287.jpg",
+   "karpathy_sentid": 507052,
+   "seed": 3913820051648473206
+  },
+  {
+   "row": 396,
+   "prompt": "A group of parade horses walking down a street.",
+   "coco_image_id": 34246,
+   "coco_file": "COCO_train2014_000000034246.jpg",
+   "karpathy_sentid": 62020,
+   "seed": 3610742710504674232
+  },
+  {
+   "row": 397,
+   "prompt": "a man with a beverage sits on a log",
+   "coco_image_id": 529097,
+   "coco_file": "COCO_train2014_000000529097.jpg",
+   "karpathy_sentid": 363067,
+   "seed": 1651019923826321394
+  },
+  {
+   "row": 398,
+   "prompt": "a bird on the outside of a door with clear windows",
+   "coco_image_id": 349561,
+   "coco_file": "COCO_train2014_000000349561.jpg",
+   "karpathy_sentid": 123256,
+   "seed": 2560671492139426980
+  },
+  {
+   "row": 399,
+   "prompt": "A man flipping upside down into the air.",
+   "coco_image_id": 86823,
+   "coco_file": "COCO_train2014_000000086823.jpg",
+   "karpathy_sentid": 675913,
+   "seed": 9008999116524719968
+  },
+  {
+   "row": 400,
+   "prompt": "A piece of chocolate cake topped with berries.",
+   "coco_image_id": 33917,
+   "coco_file": "COCO_train2014_000000033917.jpg",
+   "karpathy_sentid": 216282,
+   "seed": 8833874994928023370
+  },
+  {
+   "row": 401,
+   "prompt": "A room that has a wooden floor and various pieces of furniture along with a large set of windows in the corner of the room on both walls.",
+   "coco_image_id": 182295,
+   "coco_file": "COCO_train2014_000000182295.jpg",
+   "karpathy_sentid": 736022,
+   "seed": 4961480535822160958
+  },
+  {
+   "row": 402,
+   "prompt": "A refrigeration unit with half-empty gallons of milk and orange juice.",
+   "coco_image_id": 330607,
+   "coco_file": "COCO_train2014_000000330607.jpg",
+   "karpathy_sentid": 9828,
+   "seed": 7928303845993954445
+  },
+  {
+   "row": 403,
+   "prompt": "A motorcyclist is riding down a road with a number on the front of the bike.",
+   "coco_image_id": 322089,
+   "coco_file": "COCO_train2014_000000322089.jpg",
+   "karpathy_sentid": 44091,
+   "seed": 3555817850949269973
+  },
+  {
+   "row": 404,
+   "prompt": "A group of people in a red room sitting around a table.",
+   "coco_image_id": 306561,
+   "coco_file": "COCO_train2014_000000306561.jpg",
+   "karpathy_sentid": 63046,
+   "seed": 5218426920180001291
+  },
+  {
+   "row": 405,
+   "prompt": "A city street sign on the corner of a street.",
+   "coco_image_id": 269109,
+   "coco_file": "COCO_train2014_000000269109.jpg",
+   "karpathy_sentid": 494735,
+   "seed": 9058281534474430926
+  },
+  {
+   "row": 406,
+   "prompt": "A living room filled with furniture and a piano.",
+   "coco_image_id": 409558,
+   "coco_file": "COCO_train2014_000000409558.jpg",
+   "karpathy_sentid": 222214,
+   "seed": 6454903193671804723
+  },
+  {
+   "row": 407,
+   "prompt": "A white toilet sitting in a room next to a shelf.",
+   "coco_image_id": 274697,
+   "coco_file": "COCO_train2014_000000274697.jpg",
+   "karpathy_sentid": 641901,
+   "seed": 8267803816864380709
+  },
+  {
+   "row": 408,
+   "prompt": "A sandwich placed on top of a white plate.",
+   "coco_image_id": 256419,
+   "coco_file": "COCO_train2014_000000256419.jpg",
+   "karpathy_sentid": 179460,
+   "seed": 6374354946573851080
+  },
+  {
+   "row": 409,
+   "prompt": "A skier poses on a snowy mountain at sunset",
+   "coco_image_id": 130406,
+   "coco_file": "COCO_train2014_000000130406.jpg",
+   "karpathy_sentid": 804138,
+   "seed": 1249850346641970285
+  },
+  {
+   "row": 410,
+   "prompt": "A man on a bicycle with a dog walking next to him",
+   "coco_image_id": 309526,
+   "coco_file": "COCO_train2014_000000309526.jpg",
+   "karpathy_sentid": 682467,
+   "seed": 2732787480569637405
+  },
+  {
+   "row": 411,
+   "prompt": "this is a room with many weed plants",
+   "coco_image_id": 515630,
+   "coco_file": "COCO_train2014_000000515630.jpg",
+   "karpathy_sentid": 750623,
+   "seed": 6823860535073613207
+  },
+  {
+   "row": 412,
+   "prompt": "A white plate topped with meat and lots of veggies.",
+   "coco_image_id": 402668,
+   "coco_file": "COCO_train2014_000000402668.jpg",
+   "karpathy_sentid": 447833,
+   "seed": 7028362773400108891
+  },
+  {
+   "row": 413,
+   "prompt": "A view of a bunch of sheep standing in a pen.",
+   "coco_image_id": 188911,
+   "coco_file": "COCO_train2014_000000188911.jpg",
+   "karpathy_sentid": 643501,
+   "seed": 5080386203347917995
+  },
+  {
+   "row": 414,
+   "prompt": "A mp3 player is connected to a laptop",
+   "coco_image_id": 334568,
+   "coco_file": "COCO_train2014_000000334568.jpg",
+   "karpathy_sentid": 196419,
+   "seed": 2871925990801373269
+  },
+  {
+   "row": 415,
+   "prompt": "A traffic light suspended over a street near buildings..",
+   "coco_image_id": 292986,
+   "coco_file": "COCO_train2014_000000292986.jpg",
+   "karpathy_sentid": 402918,
+   "seed": 461018977677410253
+  },
+  {
+   "row": 416,
+   "prompt": "A couple of bikers riding down a street.",
+   "coco_image_id": 485852,
+   "coco_file": "COCO_train2014_000000485852.jpg",
+   "karpathy_sentid": 664729,
+   "seed": 7491763870781148774
+  },
+  {
+   "row": 417,
+   "prompt": "A boy in a suit with a red tie standing in a garden.",
+   "coco_image_id": 8841,
+   "coco_file": "COCO_train2014_000000008841.jpg",
+   "karpathy_sentid": 392939,
+   "seed": 6903338131053666752
+  },
+  {
+   "row": 418,
+   "prompt": "A sliced loaf of lemon almond tea cake.",
+   "coco_image_id": 485234,
+   "coco_file": "COCO_train2014_000000485234.jpg",
+   "karpathy_sentid": 68962,
+   "seed": 6914867336389386279
+  },
+  {
+   "row": 419,
+   "prompt": "A close up of a old school alarm clock",
+   "coco_image_id": 281191,
+   "coco_file": "COCO_train2014_000000281191.jpg",
+   "karpathy_sentid": 138332,
+   "seed": 2920168650100357101
+  },
+  {
+   "row": 420,
+   "prompt": "A dog sitting in the driver's seat of a car.",
+   "coco_image_id": 506862,
+   "coco_file": "COCO_train2014_000000506862.jpg",
+   "karpathy_sentid": 769487,
+   "seed": 8063831545741308338
+  },
+  {
+   "row": 421,
+   "prompt": "A man in a fez standing with a bucket on an intersection.",
+   "coco_image_id": 341039,
+   "coco_file": "COCO_train2014_000000341039.jpg",
+   "karpathy_sentid": 69919,
+   "seed": 7481235662364122631
+  },
+  {
+   "row": 422,
+   "prompt": "A BBQ sandwich on top of a plastic container.",
+   "coco_image_id": 376144,
+   "coco_file": "COCO_train2014_000000376144.jpg",
+   "karpathy_sentid": 509268,
+   "seed": 7837198950042547338
+  },
+  {
+   "row": 423,
+   "prompt": "A couple of birds sitting on top of a rock next to the ocean.",
+   "coco_image_id": 429758,
+   "coco_file": "COCO_train2014_000000429758.jpg",
+   "karpathy_sentid": 600694,
+   "seed": 20754575889400167
+  },
+  {
+   "row": 424,
+   "prompt": "A man and two children wearing ski gear going skiing.",
+   "coco_image_id": 359339,
+   "coco_file": "COCO_train2014_000000359339.jpg",
+   "karpathy_sentid": 323952,
+   "seed": 2301937739747645257
+  },
+  {
+   "row": 425,
+   "prompt": "a man riding down the road on a skateboard",
+   "coco_image_id": 502104,
+   "coco_file": "COCO_train2014_000000502104.jpg",
+   "karpathy_sentid": 505708,
+   "seed": 9026977481261309282
+  },
+  {
+   "row": 426,
+   "prompt": "Silhouettes line a street while walking under power lines.",
+   "coco_image_id": 305327,
+   "coco_file": "COCO_train2014_000000305327.jpg",
+   "karpathy_sentid": 162864,
+   "seed": 6242866063643049164
+  },
+  {
+   "row": 427,
+   "prompt": "Three skiers in winter clothing posing for a picture.",
+   "coco_image_id": 557636,
+   "coco_file": "COCO_train2014_000000557636.jpg",
+   "karpathy_sentid": 271352,
+   "seed": 4265929442686407102
+  },
+  {
+   "row": 428,
+   "prompt": "An elephant stands in front of a line of trees.",
+   "coco_image_id": 198977,
+   "coco_file": "COCO_train2014_000000198977.jpg",
+   "karpathy_sentid": 465172,
+   "seed": 6510393049984432665
+  },
+  {
+   "row": 429,
+   "prompt": "A man using a Nintendo Wii in the back of a black truck.",
+   "coco_image_id": 283648,
+   "coco_file": "COCO_train2014_000000283648.jpg",
+   "karpathy_sentid": 437593,
+   "seed": 5176952242647259836
+  },
+  {
+   "row": 430,
+   "prompt": "A young boy sitting at a table with two slices of pizza.",
+   "coco_image_id": 177925,
+   "coco_file": "COCO_train2014_000000177925.jpg",
+   "karpathy_sentid": 689863,
+   "seed": 7596486256357629464
+  },
+  {
+   "row": 431,
+   "prompt": "A wooden table topped with wine glasses and bottles.",
+   "coco_image_id": 80590,
+   "coco_file": "COCO_train2014_000000080590.jpg",
+   "karpathy_sentid": 334297,
+   "seed": 6704616428395785718
+  },
+  {
+   "row": 432,
+   "prompt": "A group of people who are all sitting down.",
+   "coco_image_id": 39195,
+   "coco_file": "COCO_train2014_000000039195.jpg",
+   "karpathy_sentid": 764770,
+   "seed": 1598655811570975381
+  },
+  {
+   "row": 433,
+   "prompt": "A plane with people boarding at the airport",
+   "coco_image_id": 543272,
+   "coco_file": "COCO_train2014_000000543272.jpg",
+   "karpathy_sentid": 644904,
+   "seed": 3596018272586833229
+  },
+  {
+   "row": 434,
+   "prompt": "A bird sitting on top of a slab of cement.",
+   "coco_image_id": 281835,
+   "coco_file": "COCO_train2014_000000281835.jpg",
+   "karpathy_sentid": 586465,
+   "seed": 644689404389099288
+  },
+  {
+   "row": 435,
+   "prompt": "A cow makes its way down the street next to city traffic.",
+   "coco_image_id": 306581,
+   "coco_file": "COCO_train2014_000000306581.jpg",
+   "karpathy_sentid": 96880,
+   "seed": 7073617870620260401
+  },
+  {
+   "row": 436,
+   "prompt": "a cat sitting on an ottoman watching a television",
+   "coco_image_id": 354517,
+   "coco_file": "COCO_train2014_000000354517.jpg",
+   "karpathy_sentid": 402085,
+   "seed": 641226768174144384
+  },
+  {
+   "row": 437,
+   "prompt": "A person standing in a room next to a mirror.",
+   "coco_image_id": 412076,
+   "coco_file": "COCO_train2014_000000412076.jpg",
+   "karpathy_sentid": 181337,
+   "seed": 6242412450688613526
+  },
+  {
+   "row": 438,
+   "prompt": "a baby ostrich just breaks out of its shell",
+   "coco_image_id": 299630,
+   "coco_file": "COCO_train2014_000000299630.jpg",
+   "karpathy_sentid": 10401,
+   "seed": 5275761505222123325
+  },
+  {
+   "row": 439,
+   "prompt": "A woman wearing pink pants standing in a room.",
+   "coco_image_id": 490291,
+   "coco_file": "COCO_train2014_000000490291.jpg",
+   "karpathy_sentid": 168906,
+   "seed": 6487940328542964077
+  },
+  {
+   "row": 440,
+   "prompt": "Beach-goers sit in their bathing suits on the beach.",
+   "coco_image_id": 437981,
+   "coco_file": "COCO_train2014_000000437981.jpg",
+   "karpathy_sentid": 29762,
+   "seed": 6965218286628992849
+  },
+  {
+   "row": 441,
+   "prompt": "The underside of a planes belly as it lands",
+   "coco_image_id": 451768,
+   "coco_file": "COCO_train2014_000000451768.jpg",
+   "karpathy_sentid": 494489,
+   "seed": 8147516338449615120
+  },
+  {
+   "row": 442,
+   "prompt": "A person standing in a forest with a colorful umbrella.",
+   "coco_image_id": 317804,
+   "coco_file": "COCO_train2014_000000317804.jpg",
+   "karpathy_sentid": 335323,
+   "seed": 7502472474267704896
+  },
+  {
+   "row": 443,
+   "prompt": "A small elephant standing on top of a river.",
+   "coco_image_id": 413312,
+   "coco_file": "COCO_train2014_000000413312.jpg",
+   "karpathy_sentid": 532577,
+   "seed": 8540778021377065658
+  },
+  {
+   "row": 444,
+   "prompt": "Two males in a large stainless steel kitchen.",
+   "coco_image_id": 502504,
+   "coco_file": "COCO_train2014_000000502504.jpg",
+   "karpathy_sentid": 357324,
+   "seed": 8639884978763681225
+  },
+  {
+   "row": 445,
+   "prompt": "Pizza on a wood cutting board that appears uncooked.",
+   "coco_image_id": 471839,
+   "coco_file": "COCO_train2014_000000471839.jpg",
+   "karpathy_sentid": 58288,
+   "seed": 7144520431095992548
+  },
+  {
+   "row": 446,
+   "prompt": "A large building filled with different types of Asian businesses.",
+   "coco_image_id": 269372,
+   "coco_file": "COCO_train2014_000000269372.jpg",
+   "karpathy_sentid": 46475,
+   "seed": 3606985262713599568
+  },
+  {
+   "row": 447,
+   "prompt": "There are many different animals in this zoo",
+   "coco_image_id": 258289,
+   "coco_file": "COCO_train2014_000000258289.jpg",
+   "karpathy_sentid": 145629,
+   "seed": 8867118985450230436
+  },
+  {
+   "row": 448,
+   "prompt": "A pizza on a table with cheese and olives.",
+   "coco_image_id": 194798,
+   "coco_file": "COCO_train2014_000000194798.jpg",
+   "karpathy_sentid": 223746,
+   "seed": 4009270914294762784
+  },
+  {
+   "row": 449,
+   "prompt": "A person is riding the waves on a surfboard on their stomach.",
+   "coco_image_id": 385084,
+   "coco_file": "COCO_train2014_000000385084.jpg",
+   "karpathy_sentid": 193482,
+   "seed": 6160279813364665765
+  },
+  {
+   "row": 450,
+   "prompt": "An extended size city bus traveling on a snowy street.",
+   "coco_image_id": 76308,
+   "coco_file": "COCO_train2014_000000076308.jpg",
+   "karpathy_sentid": 318154,
+   "seed": 796528740583249310
+  },
+  {
+   "row": 451,
+   "prompt": "An ad about skateboards that includes a truck.",
+   "coco_image_id": 34616,
+   "coco_file": "COCO_train2014_000000034616.jpg",
+   "karpathy_sentid": 348139,
+   "seed": 2330714260538464251
+  },
+  {
+   "row": 452,
+   "prompt": "A bunch of ingredients and a skillet filled with food on a stove.",
+   "coco_image_id": 96901,
+   "coco_file": "COCO_train2014_000000096901.jpg",
+   "karpathy_sentid": 119971,
+   "seed": 7030685254397863597
+  },
+  {
+   "row": 453,
+   "prompt": "An orange striped cat laying in a white sink.",
+   "coco_image_id": 81826,
+   "coco_file": "COCO_train2014_000000081826.jpg",
+   "karpathy_sentid": 349947,
+   "seed": 8146216535109012127
+  },
+  {
+   "row": 454,
+   "prompt": "A sign on a post that says Animal Relief Area with a small picket fence and small fire hydrant on a lawn.",
+   "coco_image_id": 101736,
+   "coco_file": "COCO_train2014_000000101736.jpg",
+   "karpathy_sentid": 531029,
+   "seed": 1989881863338788868
+  },
+  {
+   "row": 455,
+   "prompt": "A young boy riding a surfboard on top of a pier.",
+   "coco_image_id": 191616,
+   "coco_file": "COCO_train2014_000000191616.jpg",
+   "karpathy_sentid": 273475,
+   "seed": 4882815404388812022
+  },
+  {
+   "row": 456,
+   "prompt": "A dog looking through the glass of a window.",
+   "coco_image_id": 379375,
+   "coco_file": "COCO_train2014_000000379375.jpg",
+   "karpathy_sentid": 778966,
+   "seed": 4662402766871922171
+  },
+  {
+   "row": 457,
+   "prompt": "A white vase sitting on top of a wooden table.",
+   "coco_image_id": 244666,
+   "coco_file": "COCO_train2014_000000244666.jpg",
+   "karpathy_sentid": 220645,
+   "seed": 5555823565989383488
+  },
+  {
+   "row": 458,
+   "prompt": "Two men sitting at a table with plates in front of them.",
+   "coco_image_id": 526987,
+   "coco_file": "COCO_train2014_000000526987.jpg",
+   "karpathy_sentid": 811163,
+   "seed": 3896211622241666263
+  },
+  {
+   "row": 459,
+   "prompt": "a group of sheep behind a large fence",
+   "coco_image_id": 362244,
+   "coco_file": "COCO_train2014_000000362244.jpg",
+   "karpathy_sentid": 37643,
+   "seed": 5520264467432300387
+  },
+  {
+   "row": 460,
+   "prompt": "A sign for a a hotel with a large surf board on it.",
+   "coco_image_id": 83625,
+   "coco_file": "COCO_train2014_000000083625.jpg",
+   "karpathy_sentid": 777274,
+   "seed": 2359121952356940343
+  },
+  {
+   "row": 461,
+   "prompt": "A dog that is sitting on a boat.",
+   "coco_image_id": 524981,
+   "coco_file": "COCO_train2014_000000524981.jpg",
+   "karpathy_sentid": 543409,
+   "seed": 785870006010518893
+  },
+  {
+   "row": 462,
+   "prompt": "A young woman in a white tank top, blue jean shorts, holding a skate board.",
+   "coco_image_id": 460413,
+   "coco_file": "COCO_train2014_000000460413.jpg",
+   "karpathy_sentid": 142031,
+   "seed": 5235968322400187888
+  },
+  {
+   "row": 463,
+   "prompt": "a garbage truck in the city late at night",
+   "coco_image_id": 496813,
+   "coco_file": "COCO_train2014_000000496813.jpg",
+   "karpathy_sentid": 590114,
+   "seed": 6878053389071385417
+  },
+  {
+   "row": 464,
+   "prompt": "a bike sitting in a tub next to a tiled wall",
+   "coco_image_id": 541571,
+   "coco_file": "COCO_train2014_000000541571.jpg",
+   "karpathy_sentid": 649564,
+   "seed": 5392380268771457489
+  },
+  {
+   "row": 465,
+   "prompt": "The sheep stands alone near a grassy hill.",
+   "coco_image_id": 513494,
+   "coco_file": "COCO_train2014_000000513494.jpg",
+   "karpathy_sentid": 421944,
+   "seed": 1428300453300922608
+  },
+  {
+   "row": 466,
+   "prompt": "A grill covered in meats and vegetables near grass.",
+   "coco_image_id": 99788,
+   "coco_file": "COCO_train2014_000000099788.jpg",
+   "karpathy_sentid": 427112,
+   "seed": 4978363315560180981
+  },
+  {
+   "row": 467,
+   "prompt": "Two barbeque sandwiches with sauce on both of them and a side of baked beans on a white plate.",
+   "coco_image_id": 142946,
+   "coco_file": "COCO_train2014_000000142946.jpg",
+   "karpathy_sentid": 138477,
+   "seed": 4165553027807924463
+  },
+  {
+   "row": 468,
+   "prompt": "An advertisement is seen on the side of a very tall building.",
+   "coco_image_id": 496195,
+   "coco_file": "COCO_train2014_000000496195.jpg",
+   "karpathy_sentid": 678055,
+   "seed": 4472477715411831896
+  },
+  {
+   "row": 469,
+   "prompt": "Green apples and kiwi arranged in the shape of a face.",
+   "coco_image_id": 263783,
+   "coco_file": "COCO_train2014_000000263783.jpg",
+   "karpathy_sentid": 67340,
+   "seed": 4600151065129520565
+  },
+  {
+   "row": 470,
+   "prompt": "A beautiful green valley sits below as a person stands on a hill with a colorful umbrella.",
+   "coco_image_id": 441650,
+   "coco_file": "COCO_train2014_000000441650.jpg",
+   "karpathy_sentid": 397824,
+   "seed": 1583956199532550997
+  },
+  {
+   "row": 471,
+   "prompt": "A person sitting on a chair in a room.",
+   "coco_image_id": 224734,
+   "coco_file": "COCO_train2014_000000224734.jpg",
+   "karpathy_sentid": 450962,
+   "seed": 6374888851240101196
+  },
+  {
+   "row": 472,
+   "prompt": "THERE ARE FRUITS THAT ARE INA BOWL",
+   "coco_image_id": 42828,
+   "coco_file": "COCO_train2014_000000042828.jpg",
+   "karpathy_sentid": 391197,
+   "seed": 8602303629137589866
+  },
+  {
+   "row": 473,
+   "prompt": "A man on a horse that is jumping in the air.",
+   "coco_image_id": 210175,
+   "coco_file": "COCO_train2014_000000210175.jpg",
+   "karpathy_sentid": 454991,
+   "seed": 2080188525657301833
+  },
+  {
+   "row": 474,
+   "prompt": "A black cat sits on the arm of a red couch.",
+   "coco_image_id": 168948,
+   "coco_file": "COCO_train2014_000000168948.jpg",
+   "karpathy_sentid": 528602,
+   "seed": 8151432022745589706
+  },
+  {
+   "row": 475,
+   "prompt": "An oriental musical group gathered in a field.",
+   "coco_image_id": 25461,
+   "coco_file": "COCO_train2014_000000025461.jpg",
+   "karpathy_sentid": 147542,
+   "seed": 3072625046544516037
+  },
+  {
+   "row": 476,
+   "prompt": "A couple of zebra grazing on top of a grass covered field.",
+   "coco_image_id": 39750,
+   "coco_file": "COCO_train2014_000000039750.jpg",
+   "karpathy_sentid": 770353,
+   "seed": 5012845496008696910
+  },
+  {
+   "row": 477,
+   "prompt": "A plate of vegetable stir fry with sauce.",
+   "coco_image_id": 282070,
+   "coco_file": "COCO_train2014_000000282070.jpg",
+   "karpathy_sentid": 10202,
+   "seed": 9016819063603753052
+  },
+  {
+   "row": 478,
+   "prompt": "A man riding a skateboard over another person.",
+   "coco_image_id": 272997,
+   "coco_file": "COCO_train2014_000000272997.jpg",
+   "karpathy_sentid": 509665,
+   "seed": 4116765136788089466
+  },
+  {
+   "row": 479,
+   "prompt": "An airplane that is in the process of landing.",
+   "coco_image_id": 379035,
+   "coco_file": "COCO_train2014_000000379035.jpg",
+   "karpathy_sentid": 271452,
+   "seed": 5711324825656576711
+  },
+  {
+   "row": 480,
+   "prompt": "A young man prepares to hit a tennis ball.",
+   "coco_image_id": 40298,
+   "coco_file": "COCO_train2014_000000040298.jpg",
+   "karpathy_sentid": 628879,
+   "seed": 7963443043679443110
+  },
+  {
+   "row": 481,
+   "prompt": "Teenage girl smiling and holding a baseball bat across her shoulders behind her head with the wind blowing her hair about.",
+   "coco_image_id": 108620,
+   "coco_file": "COCO_train2014_000000108620.jpg",
+   "karpathy_sentid": 391858,
+   "seed": 8517054063160135539
+  },
+  {
+   "row": 482,
+   "prompt": "two toothbrush holders holding multiple toothbrushes in a bathroom.",
+   "coco_image_id": 513744,
+   "coco_file": "COCO_train2014_000000513744.jpg",
+   "karpathy_sentid": 378167,
+   "seed": 2615315717949790449
+  },
+  {
+   "row": 483,
+   "prompt": "A dog standing above a bowl with a toy ball inside.",
+   "coco_image_id": 388352,
+   "coco_file": "COCO_train2014_000000388352.jpg",
+   "karpathy_sentid": 252203,
+   "seed": 4055634926590124028
+  },
+  {
+   "row": 484,
+   "prompt": "A group of people riding a green boat on a river.",
+   "coco_image_id": 575534,
+   "coco_file": "COCO_train2014_000000575534.jpg",
+   "karpathy_sentid": 163045,
+   "seed": 1418887790222807428
+  },
+  {
+   "row": 485,
+   "prompt": "there are two zebras together in a zoo",
+   "coco_image_id": 117958,
+   "coco_file": "COCO_train2014_000000117958.jpg",
+   "karpathy_sentid": 306941,
+   "seed": 227831439507974250
+  },
+  {
+   "row": 486,
+   "prompt": "three people sitting at a table with plates of food",
+   "coco_image_id": 182947,
+   "coco_file": "COCO_train2014_000000182947.jpg",
+   "karpathy_sentid": 230627,
+   "seed": 4032773308130539048
+  },
+  {
+   "row": 487,
+   "prompt": "A dog stands, wearing a tie, in a modern living room.",
+   "coco_image_id": 478962,
+   "coco_file": "COCO_train2014_000000478962.jpg",
+   "karpathy_sentid": 558408,
+   "seed": 692050579529626246
+  },
+  {
+   "row": 488,
+   "prompt": "A man standing next to a busy city street.",
+   "coco_image_id": 401917,
+   "coco_file": "COCO_train2014_000000401917.jpg",
+   "karpathy_sentid": 556628,
+   "seed": 6204778055836817129
+  },
+  {
+   "row": 489,
+   "prompt": "a toddler standing while holding onto a toilet and reaching for a towel",
+   "coco_image_id": 371745,
+   "coco_file": "COCO_train2014_000000371745.jpg",
+   "karpathy_sentid": 791077,
+   "seed": 8551420626933973536
+  },
+  {
+   "row": 490,
+   "prompt": "Group of cows resting in street on a pile of garbage.",
+   "coco_image_id": 533569,
+   "coco_file": "COCO_train2014_000000533569.jpg",
+   "karpathy_sentid": 208859,
+   "seed": 5539645750491155652
+  },
+  {
+   "row": 491,
+   "prompt": "A woman with glasses that is holding a sandwich.",
+   "coco_image_id": 109986,
+   "coco_file": "COCO_train2014_000000109986.jpg",
+   "karpathy_sentid": 769738,
+   "seed": 8903456122371854922
+  },
+  {
+   "row": 492,
+   "prompt": "A pizza sitting on top of a plate next to glasses.",
+   "coco_image_id": 553975,
+   "coco_file": "COCO_train2014_000000553975.jpg",
+   "karpathy_sentid": 207737,
+   "seed": 4047451741096125384
+  },
+  {
+   "row": 493,
+   "prompt": "A baseball player swinging a bat at a baseball during a game.",
+   "coco_image_id": 445754,
+   "coco_file": "COCO_train2014_000000445754.jpg",
+   "karpathy_sentid": 33933,
+   "seed": 7157857202410077511
+  },
+  {
+   "row": 494,
+   "prompt": "A cat and a dog laying on top of a bed.",
+   "coco_image_id": 538759,
+   "coco_file": "COCO_train2014_000000538759.jpg",
+   "karpathy_sentid": 581446,
+   "seed": 1958541089407645954
+  },
+  {
+   "row": 495,
+   "prompt": "A view of a pedestrian crossing sign, no left turn sign and a green traffic light",
+   "coco_image_id": 285493,
+   "coco_file": "COCO_train2014_000000285493.jpg",
+   "karpathy_sentid": 14863,
+   "seed": 2498332203859434543
+  },
+  {
+   "row": 496,
+   "prompt": "A kitten laying down with a pair of red sneakers.",
+   "coco_image_id": 503928,
+   "coco_file": "COCO_train2014_000000503928.jpg",
+   "karpathy_sentid": 162887,
+   "seed": 4299147595844454486
+  },
+  {
+   "row": 497,
+   "prompt": "A black bear walking through a forest filled with trees.",
+   "coco_image_id": 267624,
+   "coco_file": "COCO_train2014_000000267624.jpg",
+   "karpathy_sentid": 585107,
+   "seed": 6338954215702138598
+  },
+  {
+   "row": 498,
+   "prompt": "Crowds stand on the beach and look at kites high in the sky.",
+   "coco_image_id": 99004,
+   "coco_file": "COCO_train2014_000000099004.jpg",
+   "karpathy_sentid": 282758,
+   "seed": 8917847645768267855
+  },
+  {
+   "row": 499,
+   "prompt": "Little dog laying on a pillow next to the laptop",
+   "coco_image_id": 372919,
+   "coco_file": "COCO_train2014_000000372919.jpg",
+   "karpathy_sentid": 539415,
+   "seed": 7365217245036022550
+  },
+  {
+   "row": 500,
+   "prompt": "A group of dogs riding a wave on top of a surfboard.",
+   "coco_image_id": 12251,
+   "coco_file": "COCO_train2014_000000012251.jpg",
+   "karpathy_sentid": 606211,
+   "seed": 8581847539505986354
+  },
+  {
+   "row": 501,
+   "prompt": "A man with a hat, mustache, and sideburns.",
+   "coco_image_id": 268881,
+   "coco_file": "COCO_train2014_000000268881.jpg",
+   "karpathy_sentid": 580806,
+   "seed": 6897514836492096506
+  },
+  {
+   "row": 502,
+   "prompt": "a woman walking up a stair case in a short purple dress.",
+   "coco_image_id": 243657,
+   "coco_file": "COCO_train2014_000000243657.jpg",
+   "karpathy_sentid": 219019,
+   "seed": 641901189657198989
+  },
+  {
+   "row": 503,
+   "prompt": "A man using a snow board holding a giant fake axe",
+   "coco_image_id": 534906,
+   "coco_file": "COCO_train2014_000000534906.jpg",
+   "karpathy_sentid": 317062,
+   "seed": 759635575618457229
+  },
+  {
+   "row": 504,
+   "prompt": "People riding on the road in a blue transport train.",
+   "coco_image_id": 9990,
+   "coco_file": "COCO_train2014_000000009990.jpg",
+   "karpathy_sentid": 377586,
+   "seed": 1812254212381830021
+  },
+  {
+   "row": 505,
+   "prompt": "A herd of zebra graze in the high grass.",
+   "coco_image_id": 289821,
+   "coco_file": "COCO_train2014_000000289821.jpg",
+   "karpathy_sentid": 813600,
+   "seed": 676078519963979979
+  },
+  {
+   "row": 506,
+   "prompt": "A couple of men standing in a clock tower.",
+   "coco_image_id": 542484,
+   "coco_file": "COCO_train2014_000000542484.jpg",
+   "karpathy_sentid": 228131,
+   "seed": 1788134897569115180
+  },
+  {
+   "row": 507,
+   "prompt": "a man in his uniform is walking on a field",
+   "coco_image_id": 436803,
+   "coco_file": "COCO_train2014_000000436803.jpg",
+   "karpathy_sentid": 562906,
+   "seed": 1327898212833960235
+  },
+  {
+   "row": 508,
+   "prompt": "Two people on a grassy field flying kites.",
+   "coco_image_id": 349026,
+   "coco_file": "COCO_train2014_000000349026.jpg",
+   "karpathy_sentid": 151980,
+   "seed": 4335431173424101304
+  },
+  {
+   "row": 509,
+   "prompt": "a blond girl in a brown shirt is throwing a frisbee",
+   "coco_image_id": 50263,
+   "coco_file": "COCO_train2014_000000050263.jpg",
+   "karpathy_sentid": 152750,
+   "seed": 1229130467324453239
+  },
+  {
+   "row": 510,
+   "prompt": "A man sitting on top of a green bench next to trees.",
+   "coco_image_id": 38543,
+   "coco_file": "COCO_train2014_000000038543.jpg",
+   "karpathy_sentid": 768308,
+   "seed": 4643159732466142721
+  },
+  {
+   "row": 511,
+   "prompt": "Closeup of the corner of a bed with white boards, sheets and pillows.",
+   "coco_image_id": 180971,
+   "coco_file": "COCO_train2014_000000180971.jpg",
+   "karpathy_sentid": 325937,
+   "seed": 3874851724373752603
+  },
+  {
+   "row": 512,
+   "prompt": "people walk down a street, one holds and umbrella.",
+   "coco_image_id": 122605,
+   "coco_file": "COCO_train2014_000000122605.jpg",
+   "karpathy_sentid": 422014,
+   "seed": 3832969445488236859
+  },
+  {
+   "row": 513,
+   "prompt": "A young adult sprawled out on a couch with his feet in the air.",
+   "coco_image_id": 136687,
+   "coco_file": "COCO_train2014_000000136687.jpg",
+   "karpathy_sentid": 159697,
+   "seed": 7778903855850668573
+  },
+  {
+   "row": 514,
+   "prompt": "A living room with wooden floors below two windows.",
+   "coco_image_id": 181493,
+   "coco_file": "COCO_train2014_000000181493.jpg",
+   "karpathy_sentid": 547817,
+   "seed": 4714048554158255304
+  },
+  {
+   "row": 515,
+   "prompt": "A gray colored cat taking a nap on a red and white cloth.",
+   "coco_image_id": 480745,
+   "coco_file": "COCO_train2014_000000480745.jpg",
+   "karpathy_sentid": 611782,
+   "seed": 2151564125454587084
+  },
+  {
+   "row": 516,
+   "prompt": "a wine glass with a bouquet of flowers coming out of the top.",
+   "coco_image_id": 191881,
+   "coco_file": "COCO_train2014_000000191881.jpg",
+   "karpathy_sentid": 496133,
+   "seed": 3476038540642476460
+  },
+  {
+   "row": 517,
+   "prompt": "A woman riding skis holding ski poles on a snow covered slope.",
+   "coco_image_id": 136971,
+   "coco_file": "COCO_train2014_000000136971.jpg",
+   "karpathy_sentid": 95802,
+   "seed": 1561098336102050473
+  },
+  {
+   "row": 518,
+   "prompt": "The man in a tuxedo poses between two women.",
+   "coco_image_id": 39812,
+   "coco_file": "COCO_train2014_000000039812.jpg",
+   "karpathy_sentid": 559278,
+   "seed": 4129317816615400898
+  },
+  {
+   "row": 519,
+   "prompt": "Cars driving down a road or shown with buildings on both sides of the street.",
+   "coco_image_id": 337711,
+   "coco_file": "COCO_train2014_000000337711.jpg",
+   "karpathy_sentid": 364548,
+   "seed": 2033676435250248239
+  },
+  {
+   "row": 520,
+   "prompt": "A train conductor approaches a train in the rail yard.",
+   "coco_image_id": 387849,
+   "coco_file": "COCO_train2014_000000387849.jpg",
+   "karpathy_sentid": 417018,
+   "seed": 4372710069479038884
+  },
+  {
+   "row": 521,
+   "prompt": "Two fire trucks drive down the road of a suburb.",
+   "coco_image_id": 344669,
+   "coco_file": "COCO_train2014_000000344669.jpg",
+   "karpathy_sentid": 61664,
+   "seed": 1154757485944750620
+  },
+  {
+   "row": 522,
+   "prompt": "Several kites are being flown on a large field.",
+   "coco_image_id": 125116,
+   "coco_file": "COCO_train2014_000000125116.jpg",
+   "karpathy_sentid": 403750,
+   "seed": 9209020701204406138
+  },
+  {
+   "row": 523,
+   "prompt": "A young boy riding a skateboard in the middle of a park.",
+   "coco_image_id": 548293,
+   "coco_file": "COCO_train2014_000000548293.jpg",
+   "karpathy_sentid": 217729,
+   "seed": 5141096786393746264
+  },
+  {
+   "row": 524,
+   "prompt": "A brown animal climbing out of a lake and into a forest.",
+   "coco_image_id": 258518,
+   "coco_file": "COCO_train2014_000000258518.jpg",
+   "karpathy_sentid": 721387,
+   "seed": 5284369053714132287
+  },
+  {
+   "row": 525,
+   "prompt": "A street scene with focus on the name of a street sign.",
+   "coco_image_id": 385265,
+   "coco_file": "COCO_train2014_000000385265.jpg",
+   "karpathy_sentid": 705047,
+   "seed": 3946848066270638312
+  },
+  {
+   "row": 526,
+   "prompt": "An image of a woman is oddly colored.",
+   "coco_image_id": 235299,
+   "coco_file": "COCO_train2014_000000235299.jpg",
+   "karpathy_sentid": 697394,
+   "seed": 1472306393926999480
+  },
+  {
+   "row": 527,
+   "prompt": "children at a birthday party with a volcano cake",
+   "coco_image_id": 43029,
+   "coco_file": "COCO_train2014_000000043029.jpg",
+   "karpathy_sentid": 453781,
+   "seed": 5862276700267538154
+  },
+  {
+   "row": 528,
+   "prompt": "A man and woman shaking hands for a photo-op",
+   "coco_image_id": 455529,
+   "coco_file": "COCO_train2014_000000455529.jpg",
+   "karpathy_sentid": 797278,
+   "seed": 2256749974572372201
+  },
+  {
+   "row": 529,
+   "prompt": "A baseball player standing in the middle of a baseball field.",
+   "coco_image_id": 270749,
+   "coco_file": "COCO_train2014_000000270749.jpg",
+   "karpathy_sentid": 34563,
+   "seed": 3608640068496965531
+  },
+  {
+   "row": 530,
+   "prompt": "Passenger jets parked on the tarmac at an airport.",
+   "coco_image_id": 454206,
+   "coco_file": "COCO_train2014_000000454206.jpg",
+   "karpathy_sentid": 657061,
+   "seed": 3314475000317166793
+  },
+  {
+   "row": 531,
+   "prompt": "Many doughnuts on a display in a store.",
+   "coco_image_id": 334431,
+   "coco_file": "COCO_train2014_000000334431.jpg",
+   "karpathy_sentid": 306057,
+   "seed": 6390056851845050335
+  },
+  {
+   "row": 532,
+   "prompt": "Two people sitting at a table that has food on it.",
+   "coco_image_id": 335840,
+   "coco_file": "COCO_train2014_000000335840.jpg",
+   "karpathy_sentid": 771813,
+   "seed": 6680583713821256563
+  },
+  {
+   "row": 533,
+   "prompt": "A woman standing in a living room holding a game controller.",
+   "coco_image_id": 489785,
+   "coco_file": "COCO_train2014_000000489785.jpg",
+   "karpathy_sentid": 566494,
+   "seed": 1416754092199927284
+  },
+  {
+   "row": 534,
+   "prompt": "An airplane parked inside of a hangar on display.",
+   "coco_image_id": 410774,
+   "coco_file": "COCO_train2014_000000410774.jpg",
+   "karpathy_sentid": 669427,
+   "seed": 4044310633083177398
+  },
+  {
+   "row": 535,
+   "prompt": "A platter filled with bowls and a plate filled with food.",
+   "coco_image_id": 536167,
+   "coco_file": "COCO_train2014_000000536167.jpg",
+   "karpathy_sentid": 255015,
+   "seed": 7335963960094711772
+  },
+  {
+   "row": 536,
+   "prompt": "a vintage photo of a man and a nurse",
+   "coco_image_id": 140092,
+   "coco_file": "COCO_train2014_000000140092.jpg",
+   "karpathy_sentid": 471207,
+   "seed": 3447300332267114973
+  },
+  {
+   "row": 537,
+   "prompt": "Sunset at a beach near a street with an obelisk.",
+   "coco_image_id": 222107,
+   "coco_file": "COCO_train2014_000000222107.jpg",
+   "karpathy_sentid": 622109,
+   "seed": 6518423852583711605
+  },
+  {
+   "row": 538,
+   "prompt": "a number of people with surf boards on a beach",
+   "coco_image_id": 560240,
+   "coco_file": "COCO_train2014_000000560240.jpg",
+   "karpathy_sentid": 609423,
+   "seed": 6905362287181274685
+  },
+  {
+   "row": 539,
+   "prompt": "A clock high up on a building resembing castle towers.",
+   "coco_image_id": 228525,
+   "coco_file": "COCO_train2014_000000228525.jpg",
+   "karpathy_sentid": 376937,
+   "seed": 7378226480535585125
+  },
+  {
+   "row": 540,
+   "prompt": "Two sheep standing next to each other on a lush green field.",
+   "coco_image_id": 63182,
+   "coco_file": "COCO_train2014_000000063182.jpg",
+   "karpathy_sentid": 319586,
+   "seed": 3586024666889748350
+  },
+  {
+   "row": 541,
+   "prompt": "An elephant is drinking water from a river.",
+   "coco_image_id": 488828,
+   "coco_file": "COCO_train2014_000000488828.jpg",
+   "karpathy_sentid": 122843,
+   "seed": 5506882238724284976
+  },
+  {
+   "row": 542,
+   "prompt": "A train is traveling down the tracks in a deserted area.",
+   "coco_image_id": 93000,
+   "coco_file": "COCO_train2014_000000093000.jpg",
+   "karpathy_sentid": 365820,
+   "seed": 8324874594851551671
+  },
+  {
+   "row": 543,
+   "prompt": "A woman and man shitting at a table eating food.",
+   "coco_image_id": 26833,
+   "coco_file": "COCO_train2014_000000026833.jpg",
+   "karpathy_sentid": 639545,
+   "seed": 3792405582353843571
+  },
+  {
+   "row": 544,
+   "prompt": "A dog is standing on a chair at a computer desk.",
+   "coco_image_id": 363621,
+   "coco_file": "COCO_train2014_000000363621.jpg",
+   "karpathy_sentid": 564274,
+   "seed": 5273981084291078417
+  },
+  {
+   "row": 545,
+   "prompt": "A black dog sleeping on a pillow in a bed.",
+   "coco_image_id": 342851,
+   "coco_file": "COCO_train2014_000000342851.jpg",
+   "karpathy_sentid": 557381,
+   "seed": 1802605928625922477
+  },
+  {
+   "row": 546,
+   "prompt": "A man is walking in the water while holding a surf board.",
+   "coco_image_id": 71713,
+   "coco_file": "COCO_train2014_000000071713.jpg",
+   "karpathy_sentid": 344865,
+   "seed": 4972190752650032024
+  },
+  {
+   "row": 547,
+   "prompt": "A man riding a bike down a street with a little girl on back.",
+   "coco_image_id": 298906,
+   "coco_file": "COCO_train2014_000000298906.jpg",
+   "karpathy_sentid": 623655,
+   "seed": 7710234835238655861
+  },
+  {
+   "row": 548,
+   "prompt": "A bed with a fancy headboard and two end tables.",
+   "coco_image_id": 487734,
+   "coco_file": "COCO_train2014_000000487734.jpg",
+   "karpathy_sentid": 40362,
+   "seed": 2598209307443013141
+  },
+  {
+   "row": 549,
+   "prompt": "A woman showing a young boy how to fly a kite.",
+   "coco_image_id": 210991,
+   "coco_file": "COCO_train2014_000000210991.jpg",
+   "karpathy_sentid": 19574,
+   "seed": 2514190746448975483
+  },
+  {
+   "row": 550,
+   "prompt": "a close up of some bright colorful kites above the beach",
+   "coco_image_id": 492973,
+   "coco_file": "COCO_train2014_000000492973.jpg",
+   "karpathy_sentid": 747526,
+   "seed": 5268664710300548448
+  },
+  {
+   "row": 551,
+   "prompt": "A Polaroid picture of a man squatted on top of a skate board.",
+   "coco_image_id": 98425,
+   "coco_file": "COCO_train2014_000000098425.jpg",
+   "karpathy_sentid": 685743,
+   "seed": 517767524232105858
+  },
+  {
+   "row": 552,
+   "prompt": "A giraffe standing in a lush green tree filled field.",
+   "coco_image_id": 363494,
+   "coco_file": "COCO_train2014_000000363494.jpg",
+   "karpathy_sentid": 319318,
+   "seed": 2833669779795808321
+  },
+  {
+   "row": 553,
+   "prompt": "many ingredients on a table with a chair",
+   "coco_image_id": 323114,
+   "coco_file": "COCO_train2014_000000323114.jpg",
+   "karpathy_sentid": 61353,
+   "seed": 6517641712283895107
+  },
+  {
+   "row": 554,
+   "prompt": "A couple of people sitting at a table with plates of food.",
+   "coco_image_id": 522258,
+   "coco_file": "COCO_train2014_000000522258.jpg",
+   "karpathy_sentid": 801744,
+   "seed": 3093629514134534571
+  },
+  {
+   "row": 555,
+   "prompt": "A man in ltan shirt holding a glass of beer.",
+   "coco_image_id": 455334,
+   "coco_file": "COCO_train2014_000000455334.jpg",
+   "karpathy_sentid": 383946,
+   "seed": 6874968255828459847
+  },
+  {
+   "row": 556,
+   "prompt": "The desk is cluttered with plants and other decorations.",
+   "coco_image_id": 391460,
+   "coco_file": "COCO_train2014_000000391460.jpg",
+   "karpathy_sentid": 491837,
+   "seed": 1745815630726557942
+  },
+  {
+   "row": 557,
+   "prompt": "a man is at a tennis court with a racket",
+   "coco_image_id": 468083,
+   "coco_file": "COCO_train2014_000000468083.jpg",
+   "karpathy_sentid": 576008,
+   "seed": 6529259148736424622
+  },
+  {
+   "row": 558,
+   "prompt": "Several big planes in a huge room with model planes hanging from the ceiling.",
+   "coco_image_id": 206504,
+   "coco_file": "COCO_train2014_000000206504.jpg",
+   "karpathy_sentid": 97737,
+   "seed": 2551976287656495526
+  },
+  {
+   "row": 559,
+   "prompt": "A group of people meeting in the living room eating",
+   "coco_image_id": 442298,
+   "coco_file": "COCO_train2014_000000442298.jpg",
+   "karpathy_sentid": 44853,
+   "seed": 2442817689159711976
+  },
+  {
+   "row": 560,
+   "prompt": "An individual skateboarding in a drained swimming pool.",
+   "coco_image_id": 353899,
+   "coco_file": "COCO_train2014_000000353899.jpg",
+   "karpathy_sentid": 37439,
+   "seed": 5567386753468430316
+  },
+  {
+   "row": 561,
+   "prompt": "A herd of cattle standing under a leafy green tree.",
+   "coco_image_id": 42701,
+   "coco_file": "COCO_train2014_000000042701.jpg",
+   "karpathy_sentid": 735029,
+   "seed": 3614767146122068788
+  },
+  {
+   "row": 562,
+   "prompt": "A close shot of some grilled chicken and rice.",
+   "coco_image_id": 98944,
+   "coco_file": "COCO_train2014_000000098944.jpg",
+   "karpathy_sentid": 622995,
+   "seed": 6089338365983046132
+  },
+  {
+   "row": 563,
+   "prompt": "a dog in a pink hat resting on a couch next to a person.",
+   "coco_image_id": 226039,
+   "coco_file": "COCO_train2014_000000226039.jpg",
+   "karpathy_sentid": 60872,
+   "seed": 9147147678536728901
+  },
+  {
+   "row": 564,
+   "prompt": "a herd of sheep sitting on a grassy hill",
+   "coco_image_id": 381641,
+   "coco_file": "COCO_train2014_000000381641.jpg",
+   "karpathy_sentid": 698377,
+   "seed": 6545096495524989657
+  },
+  {
+   "row": 565,
+   "prompt": "A kitchen with wooden floors and metallic appliances.",
+   "coco_image_id": 373727,
+   "coco_file": "COCO_train2014_000000373727.jpg",
+   "karpathy_sentid": 479603,
+   "seed": 5354682843695357081
+  },
+  {
+   "row": 566,
+   "prompt": "A cat trying to get into a shoe.",
+   "coco_image_id": 32727,
+   "coco_file": "COCO_train2014_000000032727.jpg",
+   "karpathy_sentid": 446,
+   "seed": 9150049510214904526
+  },
+  {
+   "row": 567,
+   "prompt": "A person riding a board while being suspended by wires.",
+   "coco_image_id": 388712,
+   "coco_file": "COCO_train2014_000000388712.jpg",
+   "karpathy_sentid": 63714,
+   "seed": 8194437041089098655
+  },
+  {
+   "row": 568,
+   "prompt": "A young man riding a skateboard down a street.",
+   "coco_image_id": 540577,
+   "coco_file": "COCO_train2014_000000540577.jpg",
+   "karpathy_sentid": 636414,
+   "seed": 212201100433783909
+  },
+  {
+   "row": 569,
+   "prompt": "A couple of people in a very small room.",
+   "coco_image_id": 364293,
+   "coco_file": "COCO_train2014_000000364293.jpg",
+   "karpathy_sentid": 414988,
+   "seed": 3331211703502513825
+  },
+  {
+   "row": 570,
+   "prompt": "A square pizza sitting on top of a table.",
+   "coco_image_id": 84873,
+   "coco_file": "COCO_train2014_000000084873.jpg",
+   "karpathy_sentid": 194228,
+   "seed": 6887262793374841452
+  },
+  {
+   "row": 571,
+   "prompt": "A silver train traveling down tracks through a forest.",
+   "coco_image_id": 38026,
+   "coco_file": "COCO_train2014_000000038026.jpg",
+   "karpathy_sentid": 585037,
+   "seed": 7335507974574723106
+  },
+  {
+   "row": 572,
+   "prompt": "Two large black bears standing on a field.",
+   "coco_image_id": 538957,
+   "coco_file": "COCO_train2014_000000538957.jpg",
+   "karpathy_sentid": 204829,
+   "seed": 8201961480951824812
+  },
+  {
+   "row": 573,
+   "prompt": "A bus marked \"Tour of Hong Kong\" is parked next to the sidewalk.",
+   "coco_image_id": 565746,
+   "coco_file": "COCO_train2014_000000565746.jpg",
+   "karpathy_sentid": 406257,
+   "seed": 146863941866658939
+  },
+  {
+   "row": 574,
+   "prompt": "A small apartment with no windows and a kitchen counter.",
+   "coco_image_id": 513006,
+   "coco_file": "COCO_train2014_000000513006.jpg",
+   "karpathy_sentid": 526776,
+   "seed": 2832322891254067757
+  },
+  {
+   "row": 575,
+   "prompt": "Lone zebra walking through grassy area in natural setting.",
+   "coco_image_id": 571909,
+   "coco_file": "COCO_train2014_000000571909.jpg",
+   "karpathy_sentid": 262479,
+   "seed": 3962313878702879602
+  },
+  {
+   "row": 576,
+   "prompt": "A man looking at an old fashioned steam train.",
+   "coco_image_id": 359830,
+   "coco_file": "COCO_train2014_000000359830.jpg",
+   "karpathy_sentid": 346103,
+   "seed": 2975135126368011180
+  },
+  {
+   "row": 577,
+   "prompt": "A large black cat sleeping on top of a bed.",
+   "coco_image_id": 133565,
+   "coco_file": "COCO_train2014_000000133565.jpg",
+   "karpathy_sentid": 199192,
+   "seed": 4347520704242285209
+  },
+  {
+   "row": 578,
+   "prompt": "some horses holding bags while walking across some water",
+   "coco_image_id": 211557,
+   "coco_file": "COCO_train2014_000000211557.jpg",
+   "karpathy_sentid": 546510,
+   "seed": 8043739324758786875
+  },
+  {
+   "row": 579,
+   "prompt": "Two parking meters one covered with a blue cover",
+   "coco_image_id": 308641,
+   "coco_file": "COCO_train2014_000000308641.jpg",
+   "karpathy_sentid": 439177,
+   "seed": 3398254415574428654
+  },
+  {
+   "row": 580,
+   "prompt": "a vase with pink flowers and some other vases",
+   "coco_image_id": 325783,
+   "coco_file": "COCO_train2014_000000325783.jpg",
+   "karpathy_sentid": 666546,
+   "seed": 8503115042287653504
+  },
+  {
+   "row": 581,
+   "prompt": "A brown dog eating a banana from a person's hand.",
+   "coco_image_id": 396296,
+   "coco_file": "COCO_train2014_000000396296.jpg",
+   "karpathy_sentid": 530822,
+   "seed": 409034702382853993
+  },
+  {
+   "row": 582,
+   "prompt": "A group of young children sitting around a table eating food.",
+   "coco_image_id": 249287,
+   "coco_file": "COCO_train2014_000000249287.jpg",
+   "karpathy_sentid": 290826,
+   "seed": 7396262048539532812
+  },
+  {
+   "row": 583,
+   "prompt": "A person on a snow board in a big snowy field.",
+   "coco_image_id": 400686,
+   "coco_file": "COCO_train2014_000000400686.jpg",
+   "karpathy_sentid": 728078,
+   "seed": 1508915976662433708
+  },
+  {
+   "row": 584,
+   "prompt": "A plate with food, a fork and a knife on it.",
+   "coco_image_id": 371548,
+   "coco_file": "COCO_train2014_000000371548.jpg",
+   "karpathy_sentid": 756965,
+   "seed": 6606542406613145809
+  },
+  {
+   "row": 585,
+   "prompt": "A smiling young woman between two men in uniform.",
+   "coco_image_id": 485077,
+   "coco_file": "COCO_train2014_000000485077.jpg",
+   "karpathy_sentid": 585255,
+   "seed": 8296432790320469620
+  },
+  {
+   "row": 586,
+   "prompt": "A cat lying on a surface in an office",
+   "coco_image_id": 88929,
+   "coco_file": "COCO_train2014_000000088929.jpg",
+   "karpathy_sentid": 581058,
+   "seed": 7858854737491561739
+  },
+  {
+   "row": 587,
+   "prompt": "A man with a black tie smiling and holding a white box.",
+   "coco_image_id": 270844,
+   "coco_file": "COCO_train2014_000000270844.jpg",
+   "karpathy_sentid": 526390,
+   "seed": 4843327734409045838
+  },
+  {
+   "row": 588,
+   "prompt": "A horse that is pulling a buggy in the street.",
+   "coco_image_id": 418085,
+   "coco_file": "COCO_train2014_000000418085.jpg",
+   "karpathy_sentid": 626470,
+   "seed": 1784285410494260191
+  },
+  {
+   "row": 589,
+   "prompt": "A boy wears a helmet and plays with a large plastic bat.",
+   "coco_image_id": 306009,
+   "coco_file": "COCO_train2014_000000306009.jpg",
+   "karpathy_sentid": 470689,
+   "seed": 8523308793563495908
+  },
+  {
+   "row": 590,
+   "prompt": "A woman is standing next to a table with a cake on it.",
+   "coco_image_id": 456500,
+   "coco_file": "COCO_train2014_000000456500.jpg",
+   "karpathy_sentid": 286639,
+   "seed": 3115205529378491413
+  },
+  {
+   "row": 591,
+   "prompt": "A grey and white cat sits on a cable box.",
+   "coco_image_id": 316804,
+   "coco_file": "COCO_train2014_000000316804.jpg",
+   "karpathy_sentid": 343816,
+   "seed": 1941890662098602189
+  },
+  {
+   "row": 592,
+   "prompt": "A blue car sitting in the driveway of a residence",
+   "coco_image_id": 501957,
+   "coco_file": "COCO_train2014_000000501957.jpg",
+   "karpathy_sentid": 45287,
+   "seed": 558236861432620628
+  },
+  {
+   "row": 593,
+   "prompt": "A tabby cat talking a nap in a baby cradle.",
+   "coco_image_id": 403144,
+   "coco_file": "COCO_train2014_000000403144.jpg",
+   "karpathy_sentid": 563138,
+   "seed": 5707610841392518727
+  },
+  {
+   "row": 594,
+   "prompt": "A white sink sitting under a bathroom mirror.",
+   "coco_image_id": 359033,
+   "coco_file": "COCO_train2014_000000359033.jpg",
+   "karpathy_sentid": 524042,
+   "seed": 5684287377547175706
+  },
+  {
+   "row": 595,
+   "prompt": "An airplane is preparing to load to then take off.",
+   "coco_image_id": 205464,
+   "coco_file": "COCO_train2014_000000205464.jpg",
+   "karpathy_sentid": 582973,
+   "seed": 4949093765534167672
+  },
+  {
+   "row": 596,
+   "prompt": "A person standing next to a lake with a large floating ring.",
+   "coco_image_id": 61532,
+   "coco_file": "COCO_train2014_000000061532.jpg",
+   "karpathy_sentid": 151620,
+   "seed": 1324251629519558869
+  },
+  {
+   "row": 597,
+   "prompt": "a guy on his laptop with a cell phone and mouse on a bed",
+   "coco_image_id": 358970,
+   "coco_file": "COCO_train2014_000000358970.jpg",
+   "karpathy_sentid": 675114,
+   "seed": 8754456200276342063
+  },
+  {
+   "row": 598,
+   "prompt": "A banana french toast creation with berry syrup",
+   "coco_image_id": 334432,
+   "coco_file": "COCO_train2014_000000334432.jpg",
+   "karpathy_sentid": 179825,
+   "seed": 3565687577055751731
+  },
+  {
+   "row": 599,
+   "prompt": "A table with an open book, a tablet computer, a keyboard and a cup.",
+   "coco_image_id": 206903,
+   "coco_file": "COCO_train2014_000000206903.jpg",
+   "karpathy_sentid": 740056,
+   "seed": 3569568593966233047
+  },
+  {
+   "row": 600,
+   "prompt": "A group of people with skis waiting at a bus stop.",
+   "coco_image_id": 87115,
+   "coco_file": "COCO_train2014_000000087115.jpg",
+   "karpathy_sentid": 552703,
+   "seed": 8589629117669776875
+  },
+  {
+   "row": 601,
+   "prompt": "a grey dog seated on a chair of a vehicle",
+   "coco_image_id": 31567,
+   "coco_file": "COCO_train2014_000000031567.jpg",
+   "karpathy_sentid": 722044,
+   "seed": 6501097144532962029
+  },
+  {
+   "row": 602,
+   "prompt": "a red sign is on top of a yellow pole",
+   "coco_image_id": 553184,
+   "coco_file": "COCO_train2014_000000553184.jpg",
+   "karpathy_sentid": 751537,
+   "seed": 2937741865434976924
+  },
+  {
+   "row": 603,
+   "prompt": "Many signs, including a detour and no turning signs.",
+   "coco_image_id": 435145,
+   "coco_file": "COCO_train2014_000000435145.jpg",
+   "karpathy_sentid": 448749,
+   "seed": 214075862386388696
+  },
+  {
+   "row": 604,
+   "prompt": "there are many different things that are at this market",
+   "coco_image_id": 259297,
+   "coco_file": "COCO_train2014_000000259297.jpg",
+   "karpathy_sentid": 688662,
+   "seed": 3968725142034738621
+  },
+  {
+   "row": 605,
+   "prompt": "A large bus driving past cars and tall palm trees.",
+   "coco_image_id": 576239,
+   "coco_file": "COCO_train2014_000000576239.jpg",
+   "karpathy_sentid": 108621,
+   "seed": 212477007891169557
+  },
+  {
+   "row": 606,
+   "prompt": "A mother and child playing with a laptop on a bed.",
+   "coco_image_id": 6364,
+   "coco_file": "COCO_train2014_000000006364.jpg",
+   "karpathy_sentid": 233392,
+   "seed": 5376955849691551582
+  },
+  {
+   "row": 607,
+   "prompt": "A pink bear sitting next to a bottle of booze.",
+   "coco_image_id": 571628,
+   "coco_file": "COCO_train2014_000000571628.jpg",
+   "karpathy_sentid": 266279,
+   "seed": 6578195963161980827
+  },
+  {
+   "row": 608,
+   "prompt": "A pizza is on display at a kitchen",
+   "coco_image_id": 48451,
+   "coco_file": "COCO_train2014_000000048451.jpg",
+   "karpathy_sentid": 104889,
+   "seed": 5755158933688684364
+  },
+  {
+   "row": 609,
+   "prompt": "Woman riding a horse on the dusty ground",
+   "coco_image_id": 284888,
+   "coco_file": "COCO_train2014_000000284888.jpg",
+   "karpathy_sentid": 724,
+   "seed": 6699880209607391421
+  },
+  {
+   "row": 610,
+   "prompt": "A motel room with four TVs sitting in front of it.",
+   "coco_image_id": 563827,
+   "coco_file": "COCO_train2014_000000563827.jpg",
+   "karpathy_sentid": 730694,
+   "seed": 443489427413912581
+  },
+  {
+   "row": 611,
+   "prompt": "A man looks at his cellphone while standing next to a motorcycle.",
+   "coco_image_id": 116074,
+   "coco_file": "COCO_train2014_000000116074.jpg",
+   "karpathy_sentid": 63908,
+   "seed": 3759344453521915686
+  },
+  {
+   "row": 612,
+   "prompt": "A young boy untangling a parachute near some water.",
+   "coco_image_id": 535464,
+   "coco_file": "COCO_train2014_000000535464.jpg",
+   "karpathy_sentid": 491201,
+   "seed": 5901736694835318217
+  },
+  {
+   "row": 613,
+   "prompt": "A gray and white cat sitting in front of a mirror.",
+   "coco_image_id": 286554,
+   "coco_file": "COCO_train2014_000000286554.jpg",
+   "karpathy_sentid": 287684,
+   "seed": 8707713216805713738
+  },
+  {
+   "row": 614,
+   "prompt": "A boy lying in a bath tub with an umbrella and some toys.",
+   "coco_image_id": 80200,
+   "coco_file": "COCO_train2014_000000080200.jpg",
+   "karpathy_sentid": 754485,
+   "seed": 633643197054209436
+  },
+  {
+   "row": 615,
+   "prompt": "The huge airliner is flying next to the clouds.",
+   "coco_image_id": 40008,
+   "coco_file": "COCO_train2014_000000040008.jpg",
+   "karpathy_sentid": 737510,
+   "seed": 7869907601188707874
+  },
+  {
+   "row": 616,
+   "prompt": "Heard of wild elephants on the plains in Africa.",
+   "coco_image_id": 159021,
+   "coco_file": "COCO_train2014_000000159021.jpg",
+   "karpathy_sentid": 341661,
+   "seed": 7566321183694346233
+  },
+  {
+   "row": 617,
+   "prompt": "a cat sitting on a table next to a colorful bowl",
+   "coco_image_id": 548661,
+   "coco_file": "COCO_train2014_000000548661.jpg",
+   "karpathy_sentid": 421520,
+   "seed": 7378984040483848485
+  },
+  {
+   "row": 618,
+   "prompt": "A very large group of people on the beach",
+   "coco_image_id": 266200,
+   "coco_file": "COCO_train2014_000000266200.jpg",
+   "karpathy_sentid": 148163,
+   "seed": 7545891569313411661
+  },
+  {
+   "row": 619,
+   "prompt": "vintage image of a group of suitcases sitting on a sidewalk",
+   "coco_image_id": 534593,
+   "coco_file": "COCO_train2014_000000534593.jpg",
+   "karpathy_sentid": 432966,
+   "seed": 9171408057455267613
+  },
+  {
+   "row": 620,
+   "prompt": "A pot of cauliflower and carrots cooking in butter and water.",
+   "coco_image_id": 147131,
+   "coco_file": "COCO_train2014_000000147131.jpg",
+   "karpathy_sentid": 108990,
+   "seed": 5203194253401175193
+  },
+  {
+   "row": 621,
+   "prompt": "This is a vintage oven installed in a kitchen.",
+   "coco_image_id": 285800,
+   "coco_file": "COCO_train2014_000000285800.jpg",
+   "karpathy_sentid": 387,
+   "seed": 8623534491699779528
+  },
+  {
+   "row": 622,
+   "prompt": "A golden clock on the face of a wall with two dials.",
+   "coco_image_id": 86108,
+   "coco_file": "COCO_train2014_000000086108.jpg",
+   "karpathy_sentid": 510335,
+   "seed": 1151646440505689945
+  },
+  {
+   "row": 623,
+   "prompt": "A man riding a kiteboard over the ocean filled with waves.",
+   "coco_image_id": 402387,
+   "coco_file": "COCO_train2014_000000402387.jpg",
+   "karpathy_sentid": 220770,
+   "seed": 4619629708131199590
+  },
+  {
+   "row": 624,
+   "prompt": "A giraffe standing under a roof next to a sign.",
+   "coco_image_id": 57660,
+   "coco_file": "COCO_train2014_000000057660.jpg",
+   "karpathy_sentid": 497217,
+   "seed": 598491676178561211
+  },
+  {
+   "row": 625,
+   "prompt": "A bird perched atop a tree branch, checking out its surroundings",
+   "coco_image_id": 115144,
+   "coco_file": "COCO_train2014_000000115144.jpg",
+   "karpathy_sentid": 294199,
+   "seed": 5823044875293360355
+  },
+  {
+   "row": 626,
+   "prompt": "A wooden table topped with a red plate of bananas.",
+   "coco_image_id": 305215,
+   "coco_file": "COCO_train2014_000000305215.jpg",
+   "karpathy_sentid": 220103,
+   "seed": 3296026691615976488
+  },
+  {
+   "row": 627,
+   "prompt": "A stand in the middle of a street with a man standing next to it.",
+   "coco_image_id": 29639,
+   "coco_file": "COCO_train2014_000000029639.jpg",
+   "karpathy_sentid": 318557,
+   "seed": 166377162645226486
+  },
+  {
+   "row": 628,
+   "prompt": "A No Parking street sign has been turned upside down and ignored.",
+   "coco_image_id": 19202,
+   "coco_file": "COCO_train2014_000000019202.jpg",
+   "karpathy_sentid": 160536,
+   "seed": 1042154603679420248
+  },
+  {
+   "row": 629,
+   "prompt": "A pot dumping water into a toilet bowl",
+   "coco_image_id": 239452,
+   "coco_file": "COCO_train2014_000000239452.jpg",
+   "karpathy_sentid": 408377,
+   "seed": 4475133656100593482
+  },
+  {
+   "row": 630,
+   "prompt": "A man and woman riding on a horse drawn sleigh.",
+   "coco_image_id": 243845,
+   "coco_file": "COCO_train2014_000000243845.jpg",
+   "karpathy_sentid": 70417,
+   "seed": 4405246636114098081
+  },
+  {
+   "row": 631,
+   "prompt": "A plate of mexican style food and set up",
+   "coco_image_id": 311448,
+   "coco_file": "COCO_train2014_000000311448.jpg",
+   "karpathy_sentid": 112450,
+   "seed": 4320050944060042180
+  },
+  {
+   "row": 632,
+   "prompt": "A young boy in a baseball uniform holding a baseball bat.",
+   "coco_image_id": 564639,
+   "coco_file": "COCO_train2014_000000564639.jpg",
+   "karpathy_sentid": 109330,
+   "seed": 293575281015192791
+  },
+  {
+   "row": 633,
+   "prompt": "A group of people sitting at tables on laptop computers.",
+   "coco_image_id": 440154,
+   "coco_file": "COCO_train2014_000000440154.jpg",
+   "karpathy_sentid": 509727,
+   "seed": 5783559528737016036
+  },
+  {
+   "row": 634,
+   "prompt": "A orange on a plate on a table.",
+   "coco_image_id": 408543,
+   "coco_file": "COCO_train2014_000000408543.jpg",
+   "karpathy_sentid": 443062,
+   "seed": 1655667619519373255
+  },
+  {
+   "row": 635,
+   "prompt": "A cake with a thing sitting on a pink cow",
+   "coco_image_id": 416054,
+   "coco_file": "COCO_train2014_000000416054.jpg",
+   "karpathy_sentid": 82619,
+   "seed": 4561006724428845040
+  },
+  {
+   "row": 636,
+   "prompt": "A person in a rowboat under an umbrella",
+   "coco_image_id": 138518,
+   "coco_file": "COCO_train2014_000000138518.jpg",
+   "karpathy_sentid": 105984,
+   "seed": 8695942101638496521
+  },
+  {
+   "row": 637,
+   "prompt": "A kitchen sink with wood cabinets around it",
+   "coco_image_id": 360868,
+   "coco_file": "COCO_train2014_000000360868.jpg",
+   "karpathy_sentid": 363328,
+   "seed": 3916707422671095275
+  },
+  {
+   "row": 638,
+   "prompt": "City street with cars and motorcycles parked by the curb.",
+   "coco_image_id": 346445,
+   "coco_file": "COCO_train2014_000000346445.jpg",
+   "karpathy_sentid": 297678,
+   "seed": 3384885232996509035
+  },
+  {
+   "row": 639,
+   "prompt": "A boy in green jersey holding a baseball bat.",
+   "coco_image_id": 260010,
+   "coco_file": "COCO_train2014_000000260010.jpg",
+   "karpathy_sentid": 278748,
+   "seed": 425469941919455439
+  },
+  {
+   "row": 640,
+   "prompt": "A farmer driving a pair of oxen around a pile of hay.",
+   "coco_image_id": 516607,
+   "coco_file": "COCO_train2014_000000516607.jpg",
+   "karpathy_sentid": 168961,
+   "seed": 682898321103687176
+  },
+  {
+   "row": 641,
+   "prompt": "The guy is cooling himself with an umbrella.",
+   "coco_image_id": 448656,
+   "coco_file": "COCO_train2014_000000448656.jpg",
+   "karpathy_sentid": 760880,
+   "seed": 4274527298729722080
+  },
+  {
+   "row": 642,
+   "prompt": "A large amount of toilets is sitting outside.",
+   "coco_image_id": 56675,
+   "coco_file": "COCO_train2014_000000056675.jpg",
+   "karpathy_sentid": 765648,
+   "seed": 3908204030061461081
+  },
+  {
+   "row": 643,
+   "prompt": "A group of giraffe standing next to a tree in a forest.",
+   "coco_image_id": 574384,
+   "coco_file": "COCO_train2014_000000574384.jpg",
+   "karpathy_sentid": 784340,
+   "seed": 6750394867243839202
+  },
+  {
+   "row": 644,
+   "prompt": "There is a man roller blading going in and out of cones",
+   "coco_image_id": 557721,
+   "coco_file": "COCO_train2014_000000557721.jpg",
+   "karpathy_sentid": 282930,
+   "seed": 5185958229940502478
+  },
+  {
+   "row": 645,
+   "prompt": "A train traveling past a train station and power lines.",
+   "coco_image_id": 386623,
+   "coco_file": "COCO_train2014_000000386623.jpg",
+   "karpathy_sentid": 708615,
+   "seed": 9094421874289929562
+  },
+  {
+   "row": 646,
+   "prompt": "a man standing on stage while others watch him",
+   "coco_image_id": 8746,
+   "coco_file": "COCO_train2014_000000008746.jpg",
+   "karpathy_sentid": 442423,
+   "seed": 7536838670364121743
+  },
+  {
+   "row": 647,
+   "prompt": "A man slicing into a pizza with a knife.",
+   "coco_image_id": 347354,
+   "coco_file": "COCO_train2014_000000347354.jpg",
+   "karpathy_sentid": 355142,
+   "seed": 2500557899424556056
+  },
+  {
+   "row": 648,
+   "prompt": "Group of motorcycles driving in single file down a road",
+   "coco_image_id": 166750,
+   "coco_file": "COCO_train2014_000000166750.jpg",
+   "karpathy_sentid": 782234,
+   "seed": 3616528902356834432
+  },
+  {
+   "row": 649,
+   "prompt": "a person on a skate board doing a trick on a bench",
+   "coco_image_id": 403966,
+   "coco_file": "COCO_train2014_000000403966.jpg",
+   "karpathy_sentid": 644033,
+   "seed": 4550700078595801898
+  },
+  {
+   "row": 650,
+   "prompt": "A man and woman holding their surf boards.",
+   "coco_image_id": 577589,
+   "coco_file": "COCO_train2014_000000577589.jpg",
+   "karpathy_sentid": 414774,
+   "seed": 4265532882638401410
+  },
+  {
+   "row": 651,
+   "prompt": "A living room decorated with Halloween  decorations",
+   "coco_image_id": 171940,
+   "coco_file": "COCO_train2014_000000171940.jpg",
+   "karpathy_sentid": 104014,
+   "seed": 4911405598134470981
+  },
+  {
+   "row": 652,
+   "prompt": "A street sign view in a very blurry picture.",
+   "coco_image_id": 231326,
+   "coco_file": "COCO_train2014_000000231326.jpg",
+   "karpathy_sentid": 787989,
+   "seed": 3343052888330751120
+  },
+  {
+   "row": 653,
+   "prompt": "A Double-Decker red bus traveling on a residential street with brick buildings.",
+   "coco_image_id": 19193,
+   "coco_file": "COCO_train2014_000000019193.jpg",
+   "karpathy_sentid": 505029,
+   "seed": 3879473539132987100
+  },
+  {
+   "row": 654,
+   "prompt": "A professional baseball player with bat in hand warming up his swing.",
+   "coco_image_id": 94920,
+   "coco_file": "COCO_train2014_000000094920.jpg",
+   "karpathy_sentid": 333821,
+   "seed": 27947087104438560
+  },
+  {
+   "row": 655,
+   "prompt": "A couple of people standing in front of a clock.",
+   "coco_image_id": 412002,
+   "coco_file": "COCO_train2014_000000412002.jpg",
+   "karpathy_sentid": 328407,
+   "seed": 4765084584812132397
+  },
+  {
+   "row": 656,
+   "prompt": "Tennis player holding a tennis racket on a tennis court.",
+   "coco_image_id": 306990,
+   "coco_file": "COCO_train2014_000000306990.jpg",
+   "karpathy_sentid": 448837,
+   "seed": 2947189500239516598
+  },
+  {
+   "row": 657,
+   "prompt": "There is a plate filled with vegetables and meat product.",
+   "coco_image_id": 185072,
+   "coco_file": "COCO_train2014_000000185072.jpg",
+   "karpathy_sentid": 679436,
+   "seed": 5475072274708784542
+  },
+  {
+   "row": 658,
+   "prompt": "a truck sits next to a big plane",
+   "coco_image_id": 201123,
+   "coco_file": "COCO_train2014_000000201123.jpg",
+   "karpathy_sentid": 811193,
+   "seed": 7922993527639569873
+  },
+  {
+   "row": 659,
+   "prompt": "THERE IS A MLB BASEBALL GAME GOING ON IN THE FIELD",
+   "coco_image_id": 336552,
+   "coco_file": "COCO_train2014_000000336552.jpg",
+   "karpathy_sentid": 499492,
+   "seed": 1295395834461675883
+  },
+  {
+   "row": 660,
+   "prompt": "A small child playing with toys on a table.",
+   "coco_image_id": 538965,
+   "coco_file": "COCO_train2014_000000538965.jpg",
+   "karpathy_sentid": 38601,
+   "seed": 8899056420680726522
+  },
+  {
+   "row": 661,
+   "prompt": "A ginger tabby cat lays on top of luggage",
+   "coco_image_id": 344024,
+   "coco_file": "COCO_train2014_000000344024.jpg",
+   "karpathy_sentid": 196302,
+   "seed": 2543143486403756854
+  },
+  {
+   "row": 662,
+   "prompt": "A black dog's eyes gleam in the light.",
+   "coco_image_id": 555493,
+   "coco_file": "COCO_train2014_000000555493.jpg",
+   "karpathy_sentid": 653288,
+   "seed": 4695567129340228101
+  },
+  {
+   "row": 663,
+   "prompt": "A baseball player runs across home plate after hitting the ball",
+   "coco_image_id": 567655,
+   "coco_file": "COCO_train2014_000000567655.jpg",
+   "karpathy_sentid": 62291,
+   "seed": 976020936238464690
+  },
+  {
+   "row": 664,
+   "prompt": "a field with a table clock and pieces of a fence",
+   "coco_image_id": 210983,
+   "coco_file": "COCO_train2014_000000210983.jpg",
+   "karpathy_sentid": 520756,
+   "seed": 4056648713859383952
+  },
+  {
+   "row": 665,
+   "prompt": "a passenger train going by on a bridge above the water",
+   "coco_image_id": 195942,
+   "coco_file": "COCO_train2014_000000195942.jpg",
+   "karpathy_sentid": 483887,
+   "seed": 2818510482789021080
+  },
+  {
+   "row": 666,
+   "prompt": "An orange subway train pulled into a train station.",
+   "coco_image_id": 389392,
+   "coco_file": "COCO_train2014_000000389392.jpg",
+   "karpathy_sentid": 136401,
+   "seed": 568068690229052433
+  },
+  {
+   "row": 667,
+   "prompt": "A plate full of cooked vegetables including zucchini, brussel sprouts and broccoli with a baked potato.",
+   "coco_image_id": 350069,
+   "coco_file": "COCO_train2014_000000350069.jpg",
+   "karpathy_sentid": 330089,
+   "seed": 4874932841414598086
+  },
+  {
+   "row": 668,
+   "prompt": "A man and a woman on a touch looking at a smart phone.",
+   "coco_image_id": 413562,
+   "coco_file": "COCO_train2014_000000413562.jpg",
+   "karpathy_sentid": 27518,
+   "seed": 1298185941217307641
+  },
+  {
+   "row": 669,
+   "prompt": "A large white bath tub sitting underneath a window.",
+   "coco_image_id": 340119,
+   "coco_file": "COCO_train2014_000000340119.jpg",
+   "karpathy_sentid": 186340,
+   "seed": 4601814395205879144
+  },
+  {
+   "row": 670,
+   "prompt": "Some cooked food that brighten up the day.",
+   "coco_image_id": 54691,
+   "coco_file": "COCO_train2014_000000054691.jpg",
+   "karpathy_sentid": 610870,
+   "seed": 7580262590369896064
+  },
+  {
+   "row": 671,
+   "prompt": "a red train with yellow front and yellow stripe down the side",
+   "coco_image_id": 33758,
+   "coco_file": "COCO_train2014_000000033758.jpg",
+   "karpathy_sentid": 430304,
+   "seed": 8185466396762162942
+  },
+  {
+   "row": 672,
+   "prompt": "A woman that is sitting on the back of an elephant.",
+   "coco_image_id": 120006,
+   "coco_file": "COCO_train2014_000000120006.jpg",
+   "karpathy_sentid": 415923,
+   "seed": 6500764635821214619
+  },
+  {
+   "row": 673,
+   "prompt": "Two horses stand side by side in the open green field in the mountainous area",
+   "coco_image_id": 12021,
+   "coco_file": "COCO_train2014_000000012021.jpg",
+   "karpathy_sentid": 79591,
+   "seed": 9140450224829907107
+  },
+  {
+   "row": 674,
+   "prompt": "A hipster wearing reflective sunglasses while talking on an outdated cellphone.",
+   "coco_image_id": 108228,
+   "coco_file": "COCO_train2014_000000108228.jpg",
+   "karpathy_sentid": 103994,
+   "seed": 8987991244805623538
+  },
+  {
+   "row": 675,
+   "prompt": "The sign is setting in this picture outside.",
+   "coco_image_id": 67490,
+   "coco_file": "COCO_train2014_000000067490.jpg",
+   "karpathy_sentid": 573221,
+   "seed": 1898419256906448770
+  },
+  {
+   "row": 676,
+   "prompt": "A young man laughing and pulling on his tie.",
+   "coco_image_id": 538281,
+   "coco_file": "COCO_train2014_000000538281.jpg",
+   "karpathy_sentid": 146653,
+   "seed": 6218293902484504553
+  },
+  {
+   "row": 677,
+   "prompt": "Many people, with one lady looking at the camera, are at the table eating.",
+   "coco_image_id": 77005,
+   "coco_file": "COCO_train2014_000000077005.jpg",
+   "karpathy_sentid": 437990,
+   "seed": 1356280497234433074
+  },
+  {
+   "row": 678,
+   "prompt": "A messy kitchen contains appliances and cabinets with broken doors.",
+   "coco_image_id": 195927,
+   "coco_file": "COCO_train2014_000000195927.jpg",
+   "karpathy_sentid": 161101,
+   "seed": 2991718002130545329
+  },
+  {
+   "row": 679,
+   "prompt": "Cutting into a pizza that is covered with toppings.",
+   "coco_image_id": 153639,
+   "coco_file": "COCO_train2014_000000153639.jpg",
+   "karpathy_sentid": 137956,
+   "seed": 6147377693441924974
+  },
+  {
+   "row": 680,
+   "prompt": "A woman is looking in the mirror and combing her hair.",
+   "coco_image_id": 379672,
+   "coco_file": "COCO_train2014_000000379672.jpg",
+   "karpathy_sentid": 46294,
+   "seed": 165940350055151417
+  },
+  {
+   "row": 681,
+   "prompt": "A group of people walking in the street holding umbrellas.",
+   "coco_image_id": 267324,
+   "coco_file": "COCO_train2014_000000267324.jpg",
+   "karpathy_sentid": 435410,
+   "seed": 4385338464483993357
+  },
+  {
+   "row": 682,
+   "prompt": "A hummingbird flies up to a feeder to drink.",
+   "coco_image_id": 314825,
+   "coco_file": "COCO_train2014_000000314825.jpg",
+   "karpathy_sentid": 792124,
+   "seed": 2520262420309636265
+  },
+  {
+   "row": 683,
+   "prompt": "The pizza on the table has a very thick crust.",
+   "coco_image_id": 104542,
+   "coco_file": "COCO_train2014_000000104542.jpg",
+   "karpathy_sentid": 563610,
+   "seed": 8179632315023228510
+  },
+  {
+   "row": 684,
+   "prompt": "A man lies on the bed looking into a mirror.",
+   "coco_image_id": 483015,
+   "coco_file": "COCO_train2014_000000483015.jpg",
+   "karpathy_sentid": 315570,
+   "seed": 8979947595122935281
+  },
+  {
+   "row": 685,
+   "prompt": "A pizza sitting on top of a white plate next to a bowl of fries.",
+   "coco_image_id": 159299,
+   "coco_file": "COCO_train2014_000000159299.jpg",
+   "karpathy_sentid": 71252,
+   "seed": 5322064456119327232
+  },
+  {
+   "row": 686,
+   "prompt": "An orange cat sitting on a window sill next to green plants.",
+   "coco_image_id": 408607,
+   "coco_file": "COCO_train2014_000000408607.jpg",
+   "karpathy_sentid": 170915,
+   "seed": 2183611128936430537
+  },
+  {
+   "row": 687,
+   "prompt": "A plate of grapes, oranges, kiwi, and apples",
+   "coco_image_id": 55873,
+   "coco_file": "COCO_train2014_000000055873.jpg",
+   "karpathy_sentid": 707079,
+   "seed": 957104543798415222
+  },
+  {
+   "row": 688,
+   "prompt": "A person kiteboarding out on a lake surrounded by mountains.",
+   "coco_image_id": 550839,
+   "coco_file": "COCO_train2014_000000550839.jpg",
+   "karpathy_sentid": 266510,
+   "seed": 1200451815354415508
+  },
+  {
+   "row": 689,
+   "prompt": "Black striped cat sitting on top of a toilet seat",
+   "coco_image_id": 290204,
+   "coco_file": "COCO_train2014_000000290204.jpg",
+   "karpathy_sentid": 277597,
+   "seed": 7462807612288839384
+  },
+  {
+   "row": 690,
+   "prompt": "Two women who are standing on a tree stump.",
+   "coco_image_id": 72429,
+   "coco_file": "COCO_train2014_000000072429.jpg",
+   "karpathy_sentid": 804611,
+   "seed": 7517510035501255237
+  },
+  {
+   "row": 691,
+   "prompt": "four men sitting backwards on a bench outdoors",
+   "coco_image_id": 574211,
+   "coco_file": "COCO_train2014_000000574211.jpg",
+   "karpathy_sentid": 498400,
+   "seed": 7117772660130097293
+  },
+  {
+   "row": 692,
+   "prompt": "A person engaging in a water sport near the beach.",
+   "coco_image_id": 48794,
+   "coco_file": "COCO_train2014_000000048794.jpg",
+   "karpathy_sentid": 404452,
+   "seed": 1218168494937197390
+  },
+  {
+   "row": 693,
+   "prompt": "A large jet airplane getting loaded with cargo.",
+   "coco_image_id": 251256,
+   "coco_file": "COCO_train2014_000000251256.jpg",
+   "karpathy_sentid": 798203,
+   "seed": 1083559866531456958
+  },
+  {
+   "row": 694,
+   "prompt": "a sing on a post sitting in front of a grass covered building",
+   "coco_image_id": 579023,
+   "coco_file": "COCO_train2014_000000579023.jpg",
+   "karpathy_sentid": 649570,
+   "seed": 4861566995866389448
+  },
+  {
+   "row": 695,
+   "prompt": "a man in a tie and name tag is smiling",
+   "coco_image_id": 167489,
+   "coco_file": "COCO_train2014_000000167489.jpg",
+   "karpathy_sentid": 701647,
+   "seed": 469433093397717713
+  },
+  {
+   "row": 696,
+   "prompt": "An explosion has occurred in a bathroom with the shower curtain looking artful.",
+   "coco_image_id": 173289,
+   "coco_file": "COCO_train2014_000000173289.jpg",
+   "karpathy_sentid": 80241,
+   "seed": 696268163138976251
+  },
+  {
+   "row": 697,
+   "prompt": "A giraffe is walking on the green field of grass.",
+   "coco_image_id": 27665,
+   "coco_file": "COCO_train2014_000000027665.jpg",
+   "karpathy_sentid": 286728,
+   "seed": 1919211269398278577
+  },
+  {
+   "row": 698,
+   "prompt": "A group of animals walking along a rural road.",
+   "coco_image_id": 353311,
+   "coco_file": "COCO_train2014_000000353311.jpg",
+   "karpathy_sentid": 411929,
+   "seed": 447113397110286484
+  },
+  {
+   "row": 699,
+   "prompt": "An airplane is flying in the air with its landing gear down.",
+   "coco_image_id": 561666,
+   "coco_file": "COCO_train2014_000000561666.jpg",
+   "karpathy_sentid": 445812,
+   "seed": 8204435115790773636
+  }
+ ],
+ "seeds": "Before each image, torch (CPU and CUDA) and NumPy are seeded with the row seed, shared by all cells."
+}

@@ -1,0 +1,73 @@
+{
+ "model": "mmada",
+ "panel": "data/panels/mmada_factorial_700.json",
+ "images_per_row": 1,
+ "description": "MMaDA-8B, w=3.5, 15 steps, exact per-step commit counts. factorial-table row and its calibrated variant.",
+ "alignment": [
+  "clip_l14",
+  "clip_b32"
+ ],
+ "cells": {
+  "C": {
+   "arm": "C",
+   "s": 1.4,
+   "r": 16,
+   "selection": "exact"
+  },
+  "V": {
+   "arm": "V",
+   "s": 1.4,
+   "r": 16,
+   "selection": "exact"
+  },
+  "P_hot": {
+   "arm": "P",
+   "s": 1.4,
+   "r": 16,
+   "value_s": 1.4,
+   "selection": "exact"
+  },
+  "U_hot": {
+   "arm": "U",
+   "s": 1.4,
+   "r": 1,
+   "selection": "exact"
+  },
+  "P_cal": {
+   "arm": "P",
+   "s": 1.4,
+   "r": 16,
+   "value_s": 1.0,
+   "selection": "exact"
+  },
+  "U_cal": {
+   "arm": "U",
+   "s": 1.0,
+   "r": 1,
+   "selection": "exact"
+  }
+ },
+ "tables": [
+  {
+   "name": "same_temperature",
+   "C": "C",
+   "V": "V",
+   "P": "P_hot",
+   "U": "U_hot",
+   "shares": true
+  },
+  {
+   "name": "calibrated",
+   "C": "C",
+   "V": "V",
+   "P": "P_cal",
+   "U": "U_cal"
+  }
+ ],
+ "reference": "data/reference/coco30k_inception.npz",
+ "bootstrap": {
+  "nboot": 2000,
+  "seed": 2026101323,
+  "q_draws": 20000
+ }
+}

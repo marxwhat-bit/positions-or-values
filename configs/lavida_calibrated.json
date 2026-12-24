@@ -1,0 +1,75 @@
+{
+ "model": "lavida_o",
+ "panel": "data/panels/lavida_calibrated_4900.json",
+ "images_per_row": 1,
+ "description": "LaViDa-O, w=4, 32 steps, 4,900 prompts. Calibration-table rows \"original grid\" (C against U_s0p8) and \"same prompts, finer grid\" (C against U_s0p95), and the calibrated factorial (C, V, P_cal, U_s0p95).",
+ "alignment": [
+  "clip_h14_hf"
+ ],
+ "cells": {
+  "C": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 1.6,
+   "a": 3.0
+  },
+  "U_s0p8": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 0.8,
+   "a": 5.0
+  },
+  "U_s1": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 1.0,
+   "a": 5.0
+  },
+  "U_s0p95": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 0.95,
+   "a": 5.0
+  },
+  "V": {
+   "T": 32,
+   "arm": "V",
+   "w": 4,
+   "s": 1.6,
+   "a": 3.0
+  },
+  "P_cal": {
+   "T": 32,
+   "arm": "P",
+   "w": 4,
+   "s": 1.6,
+   "a": 3.0,
+   "value_s": 0.95,
+   "value_stream": "canvas"
+  }
+ },
+ "tables": [
+  {
+   "name": "calibrated",
+   "C": "C",
+   "V": "V",
+   "P": "P_cal",
+   "U": "U_s0p95"
+  }
+ ],
+ "contrasts": [
+  "C-U_s0p8",
+  "C-U_s0p95",
+  "C-U_s1"
+ ],
+ "reference": "data/reference/coco30k_inception.npz",
+ "bootstrap": {
+  "nboot": 2000,
+  "seed": 2026101323,
+  "q_draws": 20000
+ }
+}

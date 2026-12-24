@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+envs/
+third_party/
+weights/*
+!weights/download_weights.sh
+data/reference/
+outputs/
+results/

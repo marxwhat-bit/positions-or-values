@@ -1,0 +1,35 @@
+{
+ "model": "meissonic",
+ "panel": "data/panels/meissonic_calibrated_5000x2.json",
+ "images_per_row": 2,
+ "description": "Meissonic-1024, g=6, 64 steps. Calibration-table row: ranking (s=1.2, r=8) against random positions (s=1), 5,000 prompts x 2 images.",
+ "alignment": [
+  "clip_l14",
+  "clip_b32"
+ ],
+ "cells": {
+  "C": {
+   "T": 64,
+   "arm": "C",
+   "g": 6,
+   "s": 1.2,
+   "r": 8
+  },
+  "U": {
+   "T": 64,
+   "arm": "U",
+   "g": 6,
+   "s": 1.0,
+   "r": 1
+  }
+ },
+ "contrasts": [
+  "C-U"
+ ],
+ "reference": "data/reference/coco30k_inception.npz",
+ "bootstrap": {
+  "nboot": 2000,
+  "seed": 2026101323,
+  "q_draws": 20000
+ }
+}

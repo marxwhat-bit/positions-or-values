@@ -1,0 +1,118 @@
+{
+ "model": "mmada",
+ "panel": "data/panels/mmada_temperature_700.json",
+ "images_per_row": 1,
+ "description": "MMaDA-8B, w=3.5, 15 steps, released strict cutoff. Temperature-table row and the released-sampler comparison of the main text (C_s1_r1 is the released sampler): random positions over seven temperatures, ranking with r in {1, 16, 256, 4096} at s=1 and 1.4.",
+ "alignment": [
+  "clip_l14",
+  "clip_b32"
+ ],
+ "cells": {
+  "U_s0p5": {
+   "arm": "U",
+   "s": 0.5,
+   "r": 1,
+   "selection": "cutoff"
+  },
+  "U_s0p65": {
+   "arm": "U",
+   "s": 0.65,
+   "r": 1,
+   "selection": "cutoff"
+  },
+  "U_s0p8": {
+   "arm": "U",
+   "s": 0.8,
+   "r": 1,
+   "selection": "cutoff"
+  },
+  "U_s1": {
+   "arm": "U",
+   "s": 1.0,
+   "r": 1,
+   "selection": "cutoff"
+  },
+  "U_s1p2": {
+   "arm": "U",
+   "s": 1.2,
+   "r": 1,
+   "selection": "cutoff"
+  },
+  "U_s1p4": {
+   "arm": "U",
+   "s": 1.4,
+   "r": 1,
+   "selection": "cutoff"
+  },
+  "U_s1p7": {
+   "arm": "U",
+   "s": 1.7,
+   "r": 1,
+   "selection": "cutoff"
+  },
+  "C_s1_r1": {
+   "arm": "C",
+   "s": 1.0,
+   "r": 1,
+   "selection": "cutoff"
+  },
+  "C_s1_r16": {
+   "arm": "C",
+   "s": 1.0,
+   "r": 16,
+   "selection": "cutoff"
+  },
+  "C_s1_r256": {
+   "arm": "C",
+   "s": 1.0,
+   "r": 256,
+   "selection": "cutoff"
+  },
+  "C_s1_r4096": {
+   "arm": "C",
+   "s": 1.0,
+   "r": 4096,
+   "selection": "cutoff"
+  },
+  "C_s1p4_r1": {
+   "arm": "C",
+   "s": 1.4,
+   "r": 1,
+   "selection": "cutoff"
+  },
+  "C_s1p4_r16": {
+   "arm": "C",
+   "s": 1.4,
+   "r": 16,
+   "selection": "cutoff"
+  },
+  "C_s1p4_r256": {
+   "arm": "C",
+   "s": 1.4,
+   "r": 256,
+   "selection": "cutoff"
+  },
+  "C_s1p4_r4096": {
+   "arm": "C",
+   "s": 1.4,
+   "r": 4096,
+   "selection": "cutoff"
+  }
+ },
+ "contrasts": [
+  "C_s1_r1-U_s1",
+  "C_s1_r16-U_s1",
+  "C_s1_r256-U_s1",
+  "C_s1_r4096-U_s1",
+  "C_s1p4_r1-U_s1p4",
+  "C_s1p4_r16-U_s1p4",
+  "C_s1p4_r256-U_s1p4",
+  "C_s1p4_r4096-U_s1p4"
+ ],
+ "reference": "data/reference/coco30k_inception.npz",
+ "bootstrap": {
+  "nboot": 2000,
+  "seed": 2026101323,
+  "q_draws": 20000
+ }
+}

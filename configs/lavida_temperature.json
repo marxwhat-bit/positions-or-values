@@ -1,0 +1,332 @@
+{
+ "model": "lavida_o",
+ "panel": "data/panels/lavida_temperature_geneval_241x2.json",
+ "images_per_row": 1,
+ "rows_per_unit": 2,
+ "description": "LaViDa-O, 32 steps, 241 GenEval prompts x 2 replicates (Temperature-table row, metric CLIP-H): random positions over temperature at w=4 and w=1, the guidance ladder at s=0.8, and five ranking strengths at s=1.6. Random-position cells carry a=5 (unused by the random arm), as in the paper.",
+ "alignment": [
+  "clip_h14"
+ ],
+ "cells": {
+  "w4_U_s0p25": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 0.25,
+   "a": 5.0
+  },
+  "w4_U_s0p45": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 0.45,
+   "a": 5.0
+  },
+  "w4_U_s0p65": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 0.65,
+   "a": 5.0
+  },
+  "w4_U_s0p8": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 0.8,
+   "a": 5.0
+  },
+  "w4_U_s1": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 1.0,
+   "a": 5.0
+  },
+  "w4_U_s1p25": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 1.25,
+   "a": 5.0
+  },
+  "w4_U_s1p6": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 1.6,
+   "a": 5.0
+  },
+  "w4_U_s2": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 2.0,
+   "a": 5.0
+  },
+  "w1_U_s0p25": {
+   "T": 32,
+   "arm": "U",
+   "w": 1,
+   "s": 0.25,
+   "a": 5.0
+  },
+  "w1_U_s0p45": {
+   "T": 32,
+   "arm": "U",
+   "w": 1,
+   "s": 0.45,
+   "a": 5.0
+  },
+  "w1_U_s0p65": {
+   "T": 32,
+   "arm": "U",
+   "w": 1,
+   "s": 0.65,
+   "a": 5.0
+  },
+  "w0p5_U_s0p8": {
+   "T": 32,
+   "arm": "U",
+   "w": 0.5,
+   "s": 0.8,
+   "a": 5.0
+  },
+  "w1_U_s0p8": {
+   "T": 32,
+   "arm": "U",
+   "w": 1,
+   "s": 0.8,
+   "a": 5.0
+  },
+  "w2_U_s0p8": {
+   "T": 32,
+   "arm": "U",
+   "w": 2,
+   "s": 0.8,
+   "a": 5.0
+  },
+  "w8_U_s0p8": {
+   "T": 32,
+   "arm": "U",
+   "w": 8,
+   "s": 0.8,
+   "a": 5.0
+  },
+  "w16_U_s0p8": {
+   "T": 32,
+   "arm": "U",
+   "w": 16,
+   "s": 0.8,
+   "a": 5.0
+  },
+  "w1_C_s0p8_a0": {
+   "T": 32,
+   "arm": "C",
+   "w": 1,
+   "s": 0.8,
+   "a": 0
+  },
+  "w1_C_s0p8_a0p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 1,
+   "s": 0.8,
+   "a": 0.5
+  },
+  "w1_C_s0p8_a1p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 1,
+   "s": 0.8,
+   "a": 1.5
+  },
+  "w1_C_s0p8_a5": {
+   "T": 32,
+   "arm": "C",
+   "w": 1,
+   "s": 0.8,
+   "a": 5
+  },
+  "w1_C_s0p8_a15": {
+   "T": 32,
+   "arm": "C",
+   "w": 1,
+   "s": 0.8,
+   "a": 15
+  },
+  "w2_C_s0p8_a0": {
+   "T": 32,
+   "arm": "C",
+   "w": 2,
+   "s": 0.8,
+   "a": 0
+  },
+  "w2_C_s0p8_a0p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 2,
+   "s": 0.8,
+   "a": 0.5
+  },
+  "w2_C_s0p8_a1p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 2,
+   "s": 0.8,
+   "a": 1.5
+  },
+  "w2_C_s0p8_a5": {
+   "T": 32,
+   "arm": "C",
+   "w": 2,
+   "s": 0.8,
+   "a": 5
+  },
+  "w2_C_s0p8_a15": {
+   "T": 32,
+   "arm": "C",
+   "w": 2,
+   "s": 0.8,
+   "a": 15
+  },
+  "w4_C_s0p8_a0": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 0.8,
+   "a": 0
+  },
+  "w4_C_s0p8_a0p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 0.8,
+   "a": 0.5
+  },
+  "w4_C_s0p8_a1p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 0.8,
+   "a": 1.5
+  },
+  "w4_C_s0p8_a5": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 0.8,
+   "a": 5
+  },
+  "w4_C_s0p8_a15": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 0.8,
+   "a": 15
+  },
+  "w8_C_s0p8_a0": {
+   "T": 32,
+   "arm": "C",
+   "w": 8,
+   "s": 0.8,
+   "a": 0
+  },
+  "w8_C_s0p8_a0p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 8,
+   "s": 0.8,
+   "a": 0.5
+  },
+  "w8_C_s0p8_a1p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 8,
+   "s": 0.8,
+   "a": 1.5
+  },
+  "w8_C_s0p8_a5": {
+   "T": 32,
+   "arm": "C",
+   "w": 8,
+   "s": 0.8,
+   "a": 5
+  },
+  "w8_C_s0p8_a15": {
+   "T": 32,
+   "arm": "C",
+   "w": 8,
+   "s": 0.8,
+   "a": 15
+  },
+  "w4_C_s1p6_a0p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 1.6,
+   "a": 0.5
+  },
+  "w4_C_s1p6_a1p5": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 1.6,
+   "a": 1.5
+  },
+  "w4_C_s1p6_a3": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 1.6,
+   "a": 3
+  },
+  "w4_C_s1p6_a5": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 1.6,
+   "a": 5
+  },
+  "w4_C_s1p6_a15": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 1.6,
+   "a": 15
+  }
+ },
+ "contrasts": [
+  "w1_C_s0p8_a0-w1_U_s0p8",
+  "w1_C_s0p8_a0p5-w1_U_s0p8",
+  "w1_C_s0p8_a1p5-w1_U_s0p8",
+  "w1_C_s0p8_a5-w1_U_s0p8",
+  "w1_C_s0p8_a15-w1_U_s0p8",
+  "w2_C_s0p8_a0-w2_U_s0p8",
+  "w2_C_s0p8_a0p5-w2_U_s0p8",
+  "w2_C_s0p8_a1p5-w2_U_s0p8",
+  "w2_C_s0p8_a5-w2_U_s0p8",
+  "w2_C_s0p8_a15-w2_U_s0p8",
+  "w4_C_s0p8_a0-w4_U_s0p8",
+  "w4_C_s0p8_a0p5-w4_U_s0p8",
+  "w4_C_s0p8_a1p5-w4_U_s0p8",
+  "w4_C_s0p8_a5-w4_U_s0p8",
+  "w4_C_s0p8_a15-w4_U_s0p8",
+  "w8_C_s0p8_a0-w8_U_s0p8",
+  "w8_C_s0p8_a0p5-w8_U_s0p8",
+  "w8_C_s0p8_a1p5-w8_U_s0p8",
+  "w8_C_s0p8_a5-w8_U_s0p8",
+  "w8_C_s0p8_a15-w8_U_s0p8",
+  "w4_C_s1p6_a0p5-w4_U_s1p6",
+  "w4_C_s1p6_a1p5-w4_U_s1p6",
+  "w4_C_s1p6_a3-w4_U_s1p6",
+  "w4_C_s1p6_a5-w4_U_s1p6",
+  "w4_C_s1p6_a15-w4_U_s1p6"
+ ],
+ "reference": "data/reference/coco30k_inception.npz",
+ "bootstrap": {
+  "nboot": 2000,
+  "seed": 2026101323,
+  "q_draws": 20000
+ }
+}

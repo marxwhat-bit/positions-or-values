@@ -1,0 +1,169 @@
+--- a/llava/eval/predict_t2i_edit.py
++++ b/llava/eval/predict_t2i_edit.py
+@@ -68,0 +69,133 @@
++# ---------------------------------------------------------------------------------------------------------------------
++# Commit-step decomposition used in the paper. Two confidence_policy values are added after 'stratified'; the released
++# policies never reach them and draw nothing extra. Every policy commits num_transfer positions per step.
++#   value_only     positions: the next num_transfer entries of unmask_order, as 'stratified'. Values: at every
++#                  non-final step the proposal at the masked rows is replaced by the finite-gate committed-value law
++#                  b_i(x) prop. to q_s(x) * (1 - exp(-(q_1(x)/theta)^(1/tau))), with q_s = softmax(logits/_temperature)
++#                  (the tempered logits the release draws from), q_1 = softmax(logits), tau = the step's released noise
++#                  scale (alg_temp * local_temp under dynamic_temperature) and theta solving
++#                  sum_i sum_x q_s g = num_transfer over the masked rows (bisection on log theta). The draw takes the
++#                  random numbers of the proposal draw (default generator rewound to just before it, the same
++#                  multinomial call on the same shape and dtype), so the random stream is exactly that of
++#                  'stratified'. The final step commits every remaining position at the proposal q_s.
++#   position_only  positions exactly as 'mmada' (the same draws from the default generator); the value committed at
++#                  each chosen position is a fresh draw from q_s there, from a separate generator seeded with
++#                  DECOMP_VALUE_SEED (set by the caller per image), so the default stream is exactly that of 'mmada'.
++# In 'mmada' the noise term is skipped when alg_temp == 0 (0 * inf would give NaN scores); the noise is still drawn.
++# ---------------------------------------------------------------------------------------------------------------------
++import math as _decomp_math
++
++DECOMP_POLICIES = ('value_only', 'position_only')
++DECOMP_HALVINGS = 48          # halvings of log(theta)/tau on a bracket of width max|log q_1|/tau + log(m/k) + 11
++DECOMP_VALUE_SEED = None      # seed of the position_only value generator, set by the caller before each image
++
++
++def _decomp_check(confidence_policy, sample_policy, alg_temp, unmask_order, is_unitok, is_4k, is_4k_2, use_3d):
++    if sample_policy != 'multinomial':
++        raise NotImplementedError(f'{confidence_policy}: needs sample_policy multinomial')
++    if is_unitok or is_4k or is_4k_2 or use_3d:
++        raise NotImplementedError(f'{confidence_policy}: single-codebook 1-D canvas only')
++    if confidence_policy == 'value_only':
++        if unmask_order is None:
++            raise ValueError('value_only: needs unmask_order (the positions of the random-position arm)')
++        if not float(alg_temp) > 0.0:
++            raise ValueError('value_only: needs alg_temp > 0 (a noiseless ranking has no finite-gate law)')
++
++
++def _decomp_rng_get(device):
++    return torch.cuda.get_rng_state(device) if device.type == 'cuda' else torch.get_rng_state()
++
++
++def _decomp_rng_set(state, device):
++    if device.type == 'cuda':
++        torch.cuda.set_rng_state(state, device)
++    else:
++        torch.set_rng_state(state)
++
++
++def _decomp_fresh_generator(device):
++    """position_only: separate generator for the fresh values, seeded with DECOMP_VALUE_SEED."""
++    if DECOMP_VALUE_SEED is None:
++        raise RuntimeError('position_only: set DECOMP_VALUE_SEED before sampling')
++    generator = torch.Generator(device=device)
++    generator.manual_seed(int(DECOMP_VALUE_SEED))
++    return generator
++
++
++def decomp_finite_gate(rows_logits, temperature_s, tau, k, halvings=None):
++    """Finite-gate committed-value law over the masked rows.
++
++    rows_logits: [m, V] guided logits of the masked rows, in the sampler's dtype; 0 < k < m commits.
++    Returns (b, c, lq_s64, lq_164): b [m, V] float32, rows summing to one,
++    b prop. to q_s * (1 - exp(-exp(log q_1 / tau - c))) with c = log(theta) / tau solving sum_rows sum_x q_s g = k
++    (bisection in float32 with float64 totals); lq_s64, lq_164 are float64 log q_s, log q_1. q_s is the law of the
++    release's proposal draw: rows_logits / temperature_s normalised in the sampler's dtype as
++    dists.Categorical(logits=...) does, then a float64 softmax.
++    """
++    halvings = DECOMP_HALVINGS if halvings is None else int(halvings)
++    tau, k, m = float(tau), int(k), int(rows_logits.shape[0])
++    if not 0 < k < m:
++        raise ValueError(f'finite gate needs 0 < k < m (k={k}, m={m})')
++    zs = rows_logits / temperature_s
++    zs = zs - zs.logsumexp(dim=-1, keepdim=True)       # = dists.Categorical(logits=rows_logits/temperature_s).logits
++    lq_s64 = torch.log_softmax(zs.double(), -1)
++    del zs
++    lq_164 = torch.log_softmax(rows_logits.double(), -1)
++    q_s = lq_s64.exp().float()
++    a = (lq_164 / tau).float()
++    fin = torch.isfinite(a)
++    hi = a[fin].max().double() + (_decomp_math.log(m / k) + 1.0)   # every g <= (k/m)/e: total < k
++    lo = a[fin].min().double() - 10.0                               # every g >= 1 - exp(-e^10): total = m > k
++    buf = torch.empty_like(a)
++
++    def kept(c):
++        torch.sub(a, c.float(), out=buf)
++        buf.clamp_(-87., 80.).exp_().neg_().expm1_().neg_()        # g = 1 - exp(-(q_1/theta)^(1/tau))
++        return buf.mul_(q_s).sum(-1).double().sum()
++
++    if not (bool(kept(lo) > k) and bool(kept(hi) < k)):
++        raise RuntimeError('finite-gate bracket does not straddle k')
++    for _ in range(halvings):
++        mid = 0.5 * (lo + hi)
++        above = kept(mid) > k
++        lo = torch.where(above, mid, lo)
++        hi = torch.where(above, hi, mid)
++    c = 0.5 * (lo + hi)
++    del buf
++    u = a - c.float()
++    log_g = torch.where(u > -15., torch.log(-torch.expm1(-torch.exp(u.clamp(max=80.)))), u)
++    b = torch.softmax(lq_s64.float() + log_g, -1)
++    return b, c, lq_s64, lq_164
++
++
++def _decomp_value_only(logits, mask_idx, xt, x0, select_index, num_transfer, temperature_s, tau, rng_before, step,
++                       alpha):
++    """value_only at one step: x0 with its masked rows drawn from the finite-gate law (non-final steps)."""
++    device = logits.device
++    rows = mask_idx[0].nonzero().flatten()
++    m, k = int(rows.numel()), int(num_transfer)
++    if not bool(mask_idx[0, select_index].all()):
++        raise RuntimeError('value_only: unmask_order selects an already committed position')
++    if k >= m:                                          # final step: commit every remaining position at q_s
++        return x0
++    b, c, lq_s64, lq_164 = decomp_finite_gate(logits[0, rows], temperature_s, tau, k)
++    probs_vo = torch.zeros(logits.shape[1:], dtype=logits.dtype, device=device)   # [N, V] like the proposal's
++    probs_vo[:, 0] = 1                                  # placeholder rows (committed positions; draw discarded)
++    probs_vo[rows] = b.to(logits.dtype)
++    after_proposal = _decomp_rng_get(device)
++    _decomp_rng_set(rng_before, device)                 # the random numbers of the proposal draw ...
++    draw = torch.multinomial(probs_vo, 1, True).T.reshape(mask_idx.shape)   # ... in its multinomial call
++    _decomp_rng_set(after_proposal, device)
++    x0_vo = torch.where(mask_idx, draw, xt)
++    return x0_vo
++
++
++def _decomp_position_only(logits, x0, select_index, temperature_s, generator, step, tau, alpha, m):
++    """position_only at one step: x0 with a fresh draw from q_s at each chosen position."""
++    proposal = dists.Categorical(logits=logits[0, select_index] / temperature_s)   # q_s at the chosen rows
++    fresh = torch.multinomial(proposal.probs, 1, True, generator=generator)[:, 0]
++    x0_po = x0.clone()
++    x0_po[0, select_index] = fresh
++    return x0_po
++
++
+@@ -507,0 +641 @@
++        _decomp_rng_before_draw = _decomp_rng_get(logits.device) if confidence_policy == 'value_only' else None
+@@ -556 +690,3 @@
+-            confidence = torch.log(x0_p.clamp(1e-20)) + _alg_temp * gumbel_noise(x0_p, generator=None)
++            ranking_base = torch.log(x0_p.clamp(1e-20))
++            ranking_gumbel = gumbel_noise(x0_p, generator=None)
++            confidence = ranking_base if float(alg_temp) == 0.0 else ranking_base + _alg_temp * ranking_gumbel
+@@ -580,0 +717,25 @@
++        elif confidence_policy == 'value_only':
++            # positions as 'stratified', values from the finite-gate law (helpers above)
++            _decomp_check(confidence_policy, sample_policy, alg_temp, unmask_order, is_unitok, is_4k, is_4k_2, use_3d)
++            start = n_tokens - n_mask
++            select_index = torch.tensor(unmask_order[start:start+num_transfer], device=x0.device, dtype=torch.long)
++            _alg_temp = alg_temp
++            if dynamic_temperature:
++                _alg_temp = _alg_temp * local_temp
++            x0 = _decomp_value_only(logits, mask_idx, xt, x0, select_index, num_transfer, _temperature, _alg_temp,
++                                    _decomp_rng_before_draw, temp_idx - 1, local_temp)
++        elif confidence_policy == 'position_only':
++            # positions as 'mmada', a fresh draw from q_s committed at each chosen position
++            _decomp_check(confidence_policy, sample_policy, alg_temp, unmask_order, is_unitok, is_4k, is_4k_2, use_3d)
++            _alg_temp = alg_temp
++            if dynamic_temperature:
++                _alg_temp = _alg_temp * local_temp
++            ranking_base = torch.log(x0_p.clamp(1e-20))
++            ranking_gumbel = gumbel_noise(x0_p, generator=None)
++            confidence = ranking_base if float(alg_temp) == 0.0 else ranking_base + _alg_temp * ranking_gumbel
++            confidence = torch.where(mask_idx, confidence, -np.inf)
++            _, select_index = torch.topk(confidence[0], k=num_transfer)
++            if temp_idx == 1:
++                _decomp_generator = _decomp_fresh_generator(logits.device)
++            x0 = _decomp_position_only(logits, x0, select_index, _temperature, _decomp_generator, temp_idx - 1,
++                                       _alg_temp, local_temp, n_mask)

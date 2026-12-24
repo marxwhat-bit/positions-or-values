@@ -1,0 +1,363 @@
+{
+ "description": "Evaluation panels of the main-text experiments: the prompt rows in the order the paper reads them, with the integer seeds of the paper's runs.",
+ "sources": {
+  "COCO captions": "MS-COCO 2014 captions (Karpathy-split release, or the Hugging Face dataset sayakpaul/coco-30-val-2014); images are not included",
+  "GenEval prompts": "official evaluation_metadata.jsonl of djghosh13/geneval",
+  "ImageNet": "class indices only"
+ },
+ "licenses": {
+  "COCO captions": "CC BY 4.0",
+  "GenEval prompts": "MIT"
+ },
+ "hardware_note": "Bit-identical images also require the GPU architecture and library versions of the original runs (see README).",
+ "panels": [
+  {
+   "name": "amused_calibrated_2000x2",
+   "file": "amused_calibrated_2000x2.json",
+   "sha256": "f97fbde29c23d6b3a5f39d4b5e52ea3755883098208186488325af3f83ecf8d9",
+   "bytes": 602341,
+   "model": "amused",
+   "n_rows": 2000,
+   "images_per_row": 2,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "karpathy_split": "Karpathy split of the image",
+    "batch_start": "first row of the 20-row generation batch that holds this row",
+    "slot": "position of the row inside its batch"
+   },
+   "used_by": [
+    "amused_calibrated_factorial"
+   ]
+  },
+  {
+   "name": "amused_guidance_2000x2",
+   "file": "amused_guidance_2000x2.json",
+   "sha256": "20730c5faacf5c2e69cfcee7b270b275e44af6219de40fceb495f03f542d751c",
+   "bytes": 494215,
+   "model": "amused",
+   "n_rows": 2000,
+   "images_per_row": 2,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco30k_index": "row of the caption in the Hugging Face dataset sayakpaul/coco-30-val-2014",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "batch_start": "first row of the 20-row generation batch that holds this row",
+    "slot": "position of the row inside its batch"
+   },
+   "used_by": [
+    "amused_guidance"
+   ]
+  },
+  {
+   "name": "amused_never_remask_2000x2",
+   "file": "amused_never_remask_2000x2.json",
+   "sha256": "a6a2a7abb618c4e15fe96bb52e5131a9417942c45cf3e49a37a037250e34b97d",
+   "bytes": 478719,
+   "model": "amused",
+   "n_rows": 2000,
+   "images_per_row": 2,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco30k_index": "row of the caption in the Hugging Face dataset sayakpaul/coco-30-val-2014",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "batch_start": "first row of the 20-row generation batch that holds this row",
+    "slot": "position of the row inside its batch"
+   },
+   "used_by": [
+    "amused_never_remask"
+   ]
+  },
+  {
+   "name": "amused_sweep_1000x2",
+   "file": "amused_sweep_1000x2.json",
+   "sha256": "3b6f0f7319c3438cb805a5c307920e0487f8d4fb6cdaffa827e0f72c16e11205",
+   "bytes": 242507,
+   "model": "amused",
+   "n_rows": 1000,
+   "images_per_row": 2,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco30k_index": "row of the caption in the Hugging Face dataset sayakpaul/coco-30-val-2014",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "batch_start": "first row of the 20-row generation batch that holds this row",
+    "slot": "position of the row inside its batch"
+   },
+   "used_by": [
+    "amused_temperature"
+   ]
+  },
+  {
+   "name": "lavida_calibrated_4900",
+   "file": "lavida_calibrated_4900.json",
+   "sha256": "957738ad2d70fcd5fb0bc3a7d4a7e3f57ae475ab2a2819ba240068bfd0dd4103",
+   "bytes": 5148866,
+   "model": "lavida_o",
+   "n_rows": 4900,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image",
+    "value_step_seeds": "integer seed of the value generator of arm P at each of the 32 steps"
+   },
+   "used_by": [
+    "lavida_calibrated"
+   ]
+  },
+  {
+   "name": "lavida_calibrated_new_2300",
+   "file": "lavida_calibrated_new_2300.json",
+   "sha256": "1012419476ad5e95138b941fe132ed482d81d784ab43a8a4055735a79d4e08f3",
+   "bytes": 515595,
+   "model": "lavida_o",
+   "n_rows": 2300,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image"
+   },
+   "used_by": [
+    "lavida_calibrated_new"
+   ]
+  },
+  {
+   "name": "lavida_factorial_700",
+   "file": "lavida_factorial_700.json",
+   "sha256": "cd1af75436b96261f5941ad445501bd2351ef86aac60bed6516a110202aabe87",
+   "bytes": 183387,
+   "model": "lavida_o",
+   "n_rows": 700,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image",
+    "value_seed": "integer seed of the value generator of arm P"
+   },
+   "used_by": [
+    "lavida_factorial"
+   ]
+  },
+  {
+   "name": "lavida_temperature_geneval_241x2",
+   "file": "lavida_temperature_geneval_241x2.json",
+   "sha256": "aac5b09d175e78f1e411eb97d856038f64de5906c44655511cf6c127b5627d32",
+   "bytes": 78773,
+   "model": "lavida_o",
+   "n_rows": 482,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "geneval_index": "zero-based line of the prompt in the official GenEval evaluation_metadata.jsonl",
+    "tag": "GenEval task tag",
+    "replicate": "replicate index (0 or 1) of the prompt",
+    "seed": "integer seed of the image"
+   },
+   "used_by": [
+    "lavida_temperature"
+   ]
+  },
+  {
+   "name": "maskgit_imagenet_50000",
+   "file": "maskgit_imagenet_50000.json",
+   "sha256": "b859bf10d5e11533e4d985b183cfd58ffcab267c78bfbbba753943bf24ee0075",
+   "bytes": 43377,
+   "model": "maskgit",
+   "n_rows": 0,
+   "images_per_row": null,
+   "row_fields": {},
+   "used_by": [
+    "maskgit_T16",
+    "maskgit_T32",
+    "maskgit_T4",
+    "maskgit_T8"
+   ]
+  },
+  {
+   "name": "meissonic_calibrated_5000x2",
+   "file": "meissonic_calibrated_5000x2.json",
+   "sha256": "68c2db4efe86593d008e531911a0c83f2179746c7957835637d99a6e82170a8f",
+   "bytes": 1352961,
+   "model": "meissonic",
+   "n_rows": 5000,
+   "images_per_row": 2,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seeds": "integer seed of each image of the row, in image order"
+   },
+   "used_by": [
+    "meissonic_calibrated_g6"
+   ]
+  },
+  {
+   "name": "meissonic_calibrated_heldout_700",
+   "file": "meissonic_calibrated_heldout_700.json",
+   "sha256": "1ff9d45c28d2f86f967d3358f43474a5bb0eaed639f81aec7df36502b199a322",
+   "bytes": 163165,
+   "model": "meissonic",
+   "n_rows": 700,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image"
+   },
+   "used_by": [
+    "meissonic_calibrated_g3"
+   ]
+  },
+  {
+   "name": "meissonic_temperature_700",
+   "file": "meissonic_temperature_700.json",
+   "sha256": "8d48939c5da3a4d1853ba34f0336afa5e27d4e968153c1e544a30ae3d1f7cc3e",
+   "bytes": 227416,
+   "model": "meissonic",
+   "n_rows": 700,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image",
+    "value_seed_hot": "integer seed of the value generator of arm P with values at the ranking temperature",
+    "value_seed_calibrated": "integer seed of the value generator of arm P with values at the calibrated temperature"
+   },
+   "used_by": [
+    "meissonic_temperature_factorial"
+   ]
+  },
+  {
+   "name": "mmada_calibrated_1400",
+   "file": "mmada_calibrated_1400.json",
+   "sha256": "d4afa735834a59f540d2a09b83be7575754d5e9824b29268bb79f6c9bc005a21",
+   "bytes": 370311,
+   "model": "mmada",
+   "n_rows": 1400,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image",
+    "menu_subset": "\"tuning\" (rows used to pick the ranking setting) or \"evaluation\" (rows used to read it)"
+   },
+   "used_by": [
+    "mmada_calibrated"
+   ]
+  },
+  {
+   "name": "mmada_calibrated_new_1400",
+   "file": "mmada_calibrated_new_1400.json",
+   "sha256": "35c510e8e641f1c88e657aa0f5df197515a285b529c07f5c38a0158e95925a89",
+   "bytes": 326858,
+   "model": "mmada",
+   "n_rows": 1400,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image"
+   },
+   "used_by": [
+    "mmada_calibrated_new"
+   ]
+  },
+  {
+   "name": "mmada_factorial_700",
+   "file": "mmada_factorial_700.json",
+   "sha256": "f67633768fad24ebbb3b2e14a2fc396ccdd48a8ab241925e7776919e90cbda88",
+   "bytes": 214223,
+   "model": "mmada",
+   "n_rows": 700,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image",
+    "tie_seed": "integer seed of the generator that orders exactly tied scores (exact commit counts)",
+    "value_seed": "integer seed of the value generator of arm P"
+   },
+   "used_by": [
+    "mmada_factorial"
+   ]
+  },
+  {
+   "name": "mmada_strength_700",
+   "file": "mmada_strength_700.json",
+   "sha256": "ab393473246cd788dd5a2a044c7e4d65715eae358be26290199b268cc01599f4",
+   "bytes": 162809,
+   "model": "mmada",
+   "n_rows": 700,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image"
+   },
+   "used_by": [
+    "mmada_strength"
+   ]
+  },
+  {
+   "name": "mmada_temperature_700",
+   "file": "mmada_temperature_700.json",
+   "sha256": "4149f603c158d1968d48ebb0d3880631e53f7a86fe481aaff7d04612837c9c94",
+   "bytes": 163138,
+   "model": "mmada",
+   "n_rows": 700,
+   "images_per_row": 1,
+   "row_fields": {
+    "row": "zero-based row index; images of different cells are paired by row (and by image index within a row)",
+    "prompt": "text given to the model, verbatim",
+    "coco_image_id": "COCO image id of the captioned image",
+    "coco_file": "COCO 2014 image file name",
+    "karpathy_sentid": "sentence id of the caption in the Karpathy-split caption release",
+    "seed": "integer seed of the image"
+   },
+   "used_by": [
+    "mmada_temperature"
+   ]
+  }
+ ]
+}

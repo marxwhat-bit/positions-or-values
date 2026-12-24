@@ -1,0 +1,13 @@
+# aMUSEd-256. Python 3.10. Torch from the cu128 index.
+torch==2.7.0
+torchvision==0.22.0
+numpy==2.2.6
+pillow==9.5.0
+diffusers==0.37.1
+transformers==5.6.2
+accelerate
+safetensors
+huggingface_hub
+# Inception features are computed from the decoded float images during generation.
+torch-fidelity==0.4.0
+clean-fid==0.1.35

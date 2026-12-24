@@ -1,0 +1,286 @@
+{
+ "model": "amused",
+ "panel": "data/panels/amused_sweep_1000x2.json",
+ "images_per_row": 2,
+ "description": "aMUSEd-256, g=4, 12 steps. Temperature-table row: random positions over five temperatures (best s*=0.8) and the ranking-noise menu r in {2,...,16} at s=1 and s=1.25 against random positions at the same s. Two seed streams, as in the paper.",
+ "alignment": [
+  "clip_l14",
+  "clip_b32"
+ ],
+ "cells": {
+  "U_s0p4": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.4,
+   "r": 1,
+   "seed_stream": "seed_grid"
+  },
+  "U_s0p6": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.6,
+   "r": 1,
+   "seed_stream": "seed_grid"
+  },
+  "U_s0p8": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.8,
+   "r": 1,
+   "seed_stream": "seed_grid"
+  },
+  "U_s1": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 1.0,
+   "r": 1,
+   "seed_stream": "seed_grid"
+  },
+  "U_s1p25": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 1.25,
+   "r": 1,
+   "seed_stream": "seed_grid"
+  },
+  "Um_s1": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 1.0,
+   "r": 1,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1_r2": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 2,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1_r3": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 3,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1_r4": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 4,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1_r6": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1_r8": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 8,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1_r12": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 12,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1_r16": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 16,
+   "seed_stream": "seed_noise_menu"
+  },
+  "Um_s1p25": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 1.25,
+   "r": 1,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1p25_r2": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.25,
+   "r": 2,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1p25_r3": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.25,
+   "r": 3,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1p25_r4": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.25,
+   "r": 4,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1p25_r6": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.25,
+   "r": 6,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1p25_r8": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.25,
+   "r": 8,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1p25_r12": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.25,
+   "r": 12,
+   "seed_stream": "seed_noise_menu"
+  },
+  "C_s1p25_r16": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.25,
+   "r": 16,
+   "seed_stream": "seed_noise_menu"
+  }
+ },
+ "contrasts": [
+  "C_s1_r2-Um_s1",
+  "C_s1_r3-Um_s1",
+  "C_s1_r4-Um_s1",
+  "C_s1_r6-Um_s1",
+  "C_s1_r8-Um_s1",
+  "C_s1_r12-Um_s1",
+  "C_s1_r16-Um_s1",
+  "C_s1p25_r2-Um_s1p25",
+  "C_s1p25_r3-Um_s1p25",
+  "C_s1p25_r4-Um_s1p25",
+  "C_s1p25_r6-Um_s1p25",
+  "C_s1p25_r8-Um_s1p25",
+  "C_s1p25_r12-Um_s1p25",
+  "C_s1p25_r16-Um_s1p25"
+ ],
+ "reference": "data/reference/coco30k_inception.npz",
+ "bootstrap": {
+  "nboot": 2000,
+  "seed": 2026101323,
+  "q_draws": 20000
+ }
+}

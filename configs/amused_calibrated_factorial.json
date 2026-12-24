@@ -1,0 +1,338 @@
+{
+ "model": "amused",
+ "panel": "data/panels/amused_calibrated_2000x2.json",
+ "images_per_row": 2,
+ "description": "aMUSEd-256, g=4, 12 steps. Calibration-table row: calibrated ranking (s=1, r=6) against random positions at s=0.8 over eight seed blocks of 2,000 captions x 2 images (Student-t interval over blocks). factorial-table row and its calibrated variant: the factorial on block 0.",
+ "alignment": [
+  "clip_l14",
+  "clip_b32"
+ ],
+ "cells": {
+  "C_b0": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "seed_block": 0,
+   "seed_stream": "seed"
+  },
+  "U_b0": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.8,
+   "r": 1,
+   "seed_block": 0,
+   "seed_stream": "seed"
+  },
+  "C_b1": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "seed_block": 1,
+   "seed_stream": "seed"
+  },
+  "U_b1": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.8,
+   "r": 1,
+   "seed_block": 1,
+   "seed_stream": "seed"
+  },
+  "C_b2": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "seed_block": 2,
+   "seed_stream": "seed"
+  },
+  "U_b2": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.8,
+   "r": 1,
+   "seed_block": 2,
+   "seed_stream": "seed"
+  },
+  "C_b3": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "seed_block": 3,
+   "seed_stream": "seed"
+  },
+  "U_b3": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.8,
+   "r": 1,
+   "seed_block": 3,
+   "seed_stream": "seed"
+  },
+  "C_b4": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "seed_block": 4,
+   "seed_stream": "seed"
+  },
+  "U_b4": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.8,
+   "r": 1,
+   "seed_block": 4,
+   "seed_stream": "seed"
+  },
+  "C_b5": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "seed_block": 5,
+   "seed_stream": "seed"
+  },
+  "U_b5": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.8,
+   "r": 1,
+   "seed_block": 5,
+   "seed_stream": "seed"
+  },
+  "C_b6": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "seed_block": 6,
+   "seed_stream": "seed"
+  },
+  "U_b6": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.8,
+   "r": 1,
+   "seed_block": 6,
+   "seed_stream": "seed"
+  },
+  "C_b7": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "C",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "seed_block": 7,
+   "seed_stream": "seed"
+  },
+  "U_b7": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 0.8,
+   "r": 1,
+   "seed_block": 7,
+   "seed_stream": "seed"
+  },
+  "V": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "V",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "position_r": 1,
+   "seed_block": 0,
+   "seed_stream": "seed"
+  },
+  "U_hot": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "U",
+   "g": 4,
+   "s": 1.0,
+   "r": 1,
+   "seed_block": 0,
+   "seed_stream": "seed"
+  },
+  "P_hot": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "P",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "value_s": 1.0,
+   "seed_block": 0,
+   "seed_stream": "seed"
+  },
+  "P_cal": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "arm": "P",
+   "g": 4,
+   "s": 1.0,
+   "r": 6,
+   "value_s": 0.8,
+   "seed_block": 0,
+   "seed_stream": "seed"
+  }
+ },
+ "tables": [
+  {
+   "name": "same_temperature",
+   "C": "C_b0",
+   "V": "V",
+   "P": "P_hot",
+   "U": "U_hot",
+   "shares": true
+  },
+  {
+   "name": "calibrated",
+   "C": "C_b0",
+   "V": "V",
+   "P": "P_cal",
+   "U": "U_b0"
+  }
+ ],
+ "contrasts": [],
+ "block_contrasts": [
+  {
+   "name": "C-U",
+   "pairs": [
+    [
+     "C_b0",
+     "U_b0"
+    ],
+    [
+     "C_b1",
+     "U_b1"
+    ],
+    [
+     "C_b2",
+     "U_b2"
+    ],
+    [
+     "C_b3",
+     "U_b3"
+    ],
+    [
+     "C_b4",
+     "U_b4"
+    ],
+    [
+     "C_b5",
+     "U_b5"
+    ],
+    [
+     "C_b6",
+     "U_b6"
+    ],
+    [
+     "C_b7",
+     "U_b7"
+    ]
+   ]
+  }
+ ],
+ "reference": "data/reference/coco30k_inception.npz",
+ "bootstrap": {
+  "nboot": 2000,
+  "seed": 2026101323,
+  "q_draws": 20000
+ }
+}

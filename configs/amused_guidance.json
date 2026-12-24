@@ -1,0 +1,319 @@
+{
+ "model": "amused",
+ "panel": "data/panels/amused_guidance_2000x2.json",
+ "images_per_row": 2,
+ "description": "aMUSEd-256, 12 steps, loop that never re-masks committed tokens, s=1 and r=6 for every arm (guidance table). \"UT\" is random positions at the temperature implied by ranking (Rand+T), \"UTG\" adds the guidance implied by conditional scoring (Rand+T+G). The temperature baseline of part (b) of the guidance table is the best of the five constant temperatures (g10_U_s*) and g10_UT. Three seed streams (g=4, g=10, guidance ladder).",
+ "alignment": [
+  "clip_b32",
+  "clip_l14"
+ ],
+ "cells": {
+  "g4_C": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "C",
+   "g": 4,
+   "seed_stream": "seed_g4"
+  },
+  "g4_COND": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "COND",
+   "g": 4,
+   "seed_stream": "seed_g4"
+  },
+  "g10_C": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "C",
+   "g": 10,
+   "seed_stream": "seed_g10"
+  },
+  "g10_COND": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "COND",
+   "g": 10,
+   "seed_stream": "seed_g10"
+  },
+  "g10_UT": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "U",
+   "g": 10,
+   "schedule": "T",
+   "seed_stream": "seed_g10"
+  },
+  "g10_UTG": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "U",
+   "g": 10,
+   "schedule": "TG",
+   "seed_stream": "seed_g10"
+  },
+  "g10_U_s0p45": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 0.45,
+   "r": 6,
+   "arm": "U",
+   "g": 10,
+   "seed_stream": "seed_g10"
+  },
+  "g10_U_s0p6": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 0.6,
+   "r": 6,
+   "arm": "U",
+   "g": 10,
+   "seed_stream": "seed_g10"
+  },
+  "g10_U_s0p75": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 0.75,
+   "r": 6,
+   "arm": "U",
+   "g": 10,
+   "seed_stream": "seed_g10"
+  },
+  "g10_U_s0p9": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 0.9,
+   "r": 6,
+   "arm": "U",
+   "g": 10,
+   "seed_stream": "seed_g10"
+  },
+  "g10_U_s1": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "U",
+   "g": 10,
+   "seed_stream": "seed_g10"
+  },
+  "g1p25_C": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "C",
+   "g": 1.25,
+   "seed_stream": "seed_ladder"
+  },
+  "g1p25_UT": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "U",
+   "g": 1.25,
+   "schedule": "T",
+   "seed_stream": "seed_ladder"
+  },
+  "g2_C": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "C",
+   "g": 2,
+   "seed_stream": "seed_ladder"
+  },
+  "g2_UT": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "U",
+   "g": 2,
+   "schedule": "T",
+   "seed_stream": "seed_ladder"
+  },
+  "g3_C": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "C",
+   "g": 3,
+   "seed_stream": "seed_ladder"
+  },
+  "g3_UT": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "U",
+   "g": 3,
+   "schedule": "T",
+   "seed_stream": "seed_ladder"
+  },
+  "g2_COND": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "COND",
+   "g": 2,
+   "seed_stream": "seed_ladder"
+  },
+  "g2_UTG": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "U",
+   "g": 2,
+   "schedule": "TG",
+   "seed_stream": "seed_ladder"
+  },
+  "g3_COND": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "COND",
+   "g": 3,
+   "seed_stream": "seed_ladder"
+  },
+  "g3_UTG": {
+   "T": 12,
+   "futures": [
+    0,
+    1
+   ],
+   "never_remask": true,
+   "s": 1.0,
+   "r": 6,
+   "arm": "U",
+   "g": 3,
+   "schedule": "TG",
+   "seed_stream": "seed_ladder"
+  }
+ },
+ "contrasts": [
+  "g4_COND-g4_C",
+  "g10_C-g10_UT",
+  "g10_COND-g10_C",
+  "g10_UTG-g10_UT",
+  "g10_UTG-g10_U_s0p45",
+  "g10_UTG-g10_U_s0p6",
+  "g10_UTG-g10_U_s0p75",
+  "g10_UTG-g10_U_s0p9",
+  "g10_UTG-g10_U_s1",
+  "g10_COND-g10_U_s0p45",
+  "g10_COND-g10_U_s0p6",
+  "g10_COND-g10_U_s0p75",
+  "g10_COND-g10_U_s0p9",
+  "g10_COND-g10_U_s1",
+  "g1p25_C-g1p25_UT",
+  "g2_C-g2_UT",
+  "g3_C-g3_UT",
+  "g2_COND-g2_C",
+  "g3_COND-g3_C"
+ ],
+ "reference": "data/reference/coco30k_inception.npz",
+ "bootstrap": {
+  "nboot": 2000,
+  "seed": 2026101323,
+  "q_draws": 20000
+ }
+}

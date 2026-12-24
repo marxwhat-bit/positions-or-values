@@ -1,0 +1,36 @@
+--- a/src/scheduler.py
++++ b/src/scheduler.py
+@@ -58,6 +58,14 @@
+     order = 1
+ 
+     temperatures: torch.Tensor
++    # Two sampler options; with the defaults the step is the released one bit for bit.
++    #   ranking_signal  "confidence": the released score, log p(sampled token) + temperature * Gumbel.
++    #                   "random": log p is replaced by log 1 = 0 at unknown positions, so unknown positions are
++    #                   ranked by the Gumbel term alone (uniformly random positions).
++    #   token_temperature  s: the guided logits are divided by s before the softmax. The confidence score is
++    #                   gathered from these same tempered probabilities. s = 1.0 divides by exactly 1.0.
++    ranking_signal: str = "confidence"
++    token_temperature: float = 1.0
+ 
+     @register_to_config
+     def __init__(
+@@ -99,7 +107,7 @@
+ 
+         unknown_map = sample == self.config.mask_token_id
+ 
+-        probs = model_output.softmax(dim=-1)
++        probs = (model_output / self.token_temperature).softmax(dim=-1)
+ 
+         device = probs.device
+         probs_ = probs.to(generator.device) if generator is not None else probs  # handles when generator is on CPU
+@@ -135,6 +143,9 @@
+             selected_probs = torch.gather(probs, -1, pred_original_sample[:, :, None])[:, :, 0]
+             # Ignores the tokens given in the input by overwriting their confidence.
+             selected_probs = torch.where(unknown_map, selected_probs, torch.finfo(selected_probs.dtype).max)
++            if self.ranking_signal == "random":
++                # Unknown positions score log 1 = 0; known positions keep finfo.max.
++                selected_probs = torch.where(unknown_map, torch.ones_like(selected_probs), selected_probs)
+ 
+             masking = mask_by_random_topk(mask_len, selected_probs, self.temperatures[step_idx], generator)
+ 

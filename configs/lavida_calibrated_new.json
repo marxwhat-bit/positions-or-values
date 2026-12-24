@@ -1,0 +1,42 @@
+{
+ "model": "lavida_o",
+ "panel": "data/panels/lavida_calibrated_new_2300.json",
+ "images_per_row": 1,
+ "description": "LaViDa-O, w=4, 32 steps. Calibration-table row \"new prompts, finer grid\": ranking (s=1.6, a=3) against random positions at s=0.95 (and 0.8).",
+ "alignment": [
+  "clip_h14_hf"
+ ],
+ "cells": {
+  "C": {
+   "T": 32,
+   "arm": "C",
+   "w": 4,
+   "s": 1.6,
+   "a": 3.0
+  },
+  "U_s0p95": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 0.95,
+   "a": 5.0
+  },
+  "U_s0p8": {
+   "T": 32,
+   "arm": "U",
+   "w": 4,
+   "s": 0.8,
+   "a": 5.0
+  }
+ },
+ "contrasts": [
+  "C-U_s0p95",
+  "C-U_s0p8"
+ ],
+ "reference": "data/reference/coco30k_inception.npz",
+ "bootstrap": {
+  "nboot": 2000,
+  "seed": 2026101323,
+  "q_draws": 20000
+ }
+}
