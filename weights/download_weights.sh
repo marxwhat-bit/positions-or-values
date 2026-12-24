@@ -22,6 +22,20 @@ print("ok ", repo, "@", revision)
 PYEOF
 }
 
+pin_main () {  # repo revision: upstream code loads this repository without a revision, so name the pinned one "main"
+  "$PY" - "$@" <<'PYEOF'
+import sys
+from pathlib import Path
+from huggingface_hub import constants
+
+repo, revision = sys.argv[1:]
+ref = Path(constants.HF_HUB_CACHE) / ("models--" + repo.replace("/", "--")) / "refs" / "main"
+if not ref.exists():
+    ref.parent.mkdir(parents=True, exist_ok=True)
+    ref.write_text(revision)
+PYEOF
+}
+
 NAMES=${*:-maskgit amused meissonic mmada lavida_o score}
 for name in $NAMES; do
   PY=${PYTHON:-$ROOT/envs/$name/bin/python}
@@ -44,7 +58,9 @@ for name in $NAMES; do
     lavida_o)   # model snapshot in weights/lavida_o; vision-tower config and tokenizer in the default cache
       get jacklishufan/LaViDa-O-v1.0 8e80560856f2ad6ea6ee711e885cdd0249290977 "local_dir=$ROOT/weights/lavida_o"
       get google/siglip-so400m-patch14-384 9fdffc58afc957d1a03a25b10dba0329ab15c2a3
-      get GSAI-ML/LLaDA-8B-Instruct 08b83a6feb34df1a6011b80c3c00c7563e963b07 "*.json" "*.txt" "*.model" "*.py" ;;
+      pin_main google/siglip-so400m-patch14-384 9fdffc58afc957d1a03a25b10dba0329ab15c2a3
+      get GSAI-ML/LLaDA-8B-Instruct 08b83a6feb34df1a6011b80c3c00c7563e963b07 "*.json" "*.txt" "*.model" "*.py"
+      pin_main GSAI-ML/LLaDA-8B-Instruct 08b83a6feb34df1a6011b80c3c00c7563e963b07 ;;
     score)
       get openai/clip-vit-base-patch32 3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268
       get openai/clip-vit-large-patch14 32bd64288804d66eefd0ccbe215aa642df71cc41

@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from maskcommit.eval.inception import InceptionFeat  # noqa: E402
 
 REPO = "sayakpaul/coco-30-val-2014"
+REVISION = "abdde3200f533ddae5bed2438057f1f7ea2d5131"  # as in weights/download_weights.sh
 
 
 def parquet_files(revision=None):
@@ -56,7 +57,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="data/reference/coco30k_inception.npz")
     ap.add_argument("--n-ref", type=int, default=30000)
-    ap.add_argument("--revision", default=None, help="dataset revision (default: latest)")
+    ap.add_argument("--revision", default=REVISION, help="dataset revision")
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--batch", type=int, default=100)
     a = ap.parse_args()

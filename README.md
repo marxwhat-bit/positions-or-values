@@ -112,8 +112,8 @@ calibration row uses a Student-t interval over eight independent evaluation bloc
 - **Seeds.** Every image's seed is the integer of the paper's run, stored in the panel files
   (`data/panels`). All cells of an experiment share these seeds, so their images are paired.
 - **Hardware.** Images are bit-identical to the paper's only on the same GPU family with the pinned
-  libraries. Elsewhere they differ image by image but follow the same distribution, and the FID
-  contrasts agree within the reported intervals.
+  libraries. On another GPU family the same seed can give an entirely different image from the same
+  distribution (we see this for aMUSEd and MaskGIT), so compare FID contrasts there, not images.
 
   | Model | Paper's GPUs | Precision |
   |---|---|---|
