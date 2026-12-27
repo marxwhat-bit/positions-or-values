@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the ICLR 2027 paper below."
+title: "Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation"
+type: software
+authors:
+  - family-names: "He"
+    given-names: "Xiaosheng"
+  - family-names: "Liu"
+    given-names: "Feng-Lin"
+  - family-names: "Gao"
+    given-names: "Lin"
+  - family-names: "Lai"
+    given-names: "Yu-Kun"
+  - family-names: "Zhan"
+    given-names: "Huangying"
+  - family-names: "Chng"
+    given-names: "Shin-Fang"
+  - family-names: "Xu"
+    given-names: "Yi"
+  - family-names: "Lin"
+    given-names: "Guosheng"
+repository-code: "https://github.com/marxwhat-bit/positions-or-values"
+preferred-citation:
+  type: conference-paper
+  title: "Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation"
+  authors:
+    - family-names: "He"
+      given-names: "Xiaosheng"
+    - family-names: "Liu"
+      given-names: "Feng-Lin"
+    - family-names: "Gao"
+      given-names: "Lin"
+    - family-names: "Lai"
+      given-names: "Yu-Kun"
+    - family-names: "Zhan"
+      given-names: "Huangying"
+    - family-names: "Chng"
+      given-names: "Shin-Fang"
+    - family-names: "Xu"
+      given-names: "Yi"
+    - family-names: "Lin"
+      given-names: "Guosheng"
+  conference:
+    name: "International Conference on Learning Representations"
+  collection-title: "International Conference on Learning Representations"
+  year: 2027
+  url: "https://openreview.net/forum?id=7sGDiOzoVT"

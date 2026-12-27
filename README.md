@@ -1,145 +1,217 @@
 # Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation
 
-Code for the ICLR 2027 paper. It contains the samplers, prompt panels, evaluation and statistics
-needed to regenerate the images behind the main-text tables and recompute their numbers.
+**ICLR 2027** · [Paper on OpenReview](https://openreview.net/forum?id=7sGDiOzoVT) · [Run the LaViDa-O comparison](#run-the-lavida-o-comparison) · [Experiments by table](#experiments-by-table) · [Citation](#citation)
 
-## What the code does
+Xiaosheng He, Feng-Lin Liu, Lin Gao, Yu-Kun Lai, Huangying Zhan, Shin-Fang Chng, Yi Xu, Guosheng Lin
 
-Masked generators commit a few token positions per step. The released samplers draw a candidate
-value at every masked position, rank positions by the candidate's log-probability plus scaled Gumbel
-noise, and commit the top `k`. Ranking changes two things at once: which positions are committed and
-which values are committed. The paper separates them with four arms per model:
+Does confidence ranking help by choosing better positions or by changing which token values survive?
+On LaViDa-O, changing the values at random positions recovers **99%** of the FID gain at a shared
+temperature. Yet ranking positions and drawing fresh values still improves FID by **14.55** over
+random positions on the same prompts. The fraction recovered cannot tell us how much the choice
+of positions contributes.
 
-| Arm | Positions | Committed values |
+This repository contains the samplers, evaluation panels, seeds and analysis scripts for the five
+main tables. We use the numbering in the authors' manuscript. Tables 3, 4 and 5 here correspond
+to Tables 2b, 3 and 4 in the November OpenReview revision.
+
+The [20 configurations](configs/) cover
+five models and about 1.55 million images in total. You can run one comparison at a time.
+The release evaluates fixed settings. It omits the original model-selection runs, generated images,
+the GenEval detector and most appendix experiments.
+
+## Four samplers at a shared temperature
+
+Each step starts with a distribution over token values at each masked position, called the proposal.
+Confidence ranking uses the sampled values to choose which positions to fill. Table 3 compares
+four ways to make these two choices.
+
+| Arm | How positions are selected | Which values are committed |
 |---|---|---|
-| `C` | confidence ranking (released rule; value temperature `s`, ranking-noise multiplier `r`) | the ranked candidates |
-| `U` | uniformly random | drawn from the proposal at temperature `s` |
-| `V` | uniformly random | drawn from the finite-gate law: the law of a committed value given that its position is committed under the ranking, with one threshold per state chosen so that the expected commit count is `k` |
-| `P` | selected exactly as in `C` | the candidates are discarded and fresh values are drawn from the proposal at `value_s` |
+| `U` | Uniformly at random | Samples from the proposal |
+| `C` | Rank positions by the confidence scores of their sampled candidates | The winning candidates |
+| `V` | Uniformly at random | Samples from the finite-gate approximation to the distribution of a token given that its position was selected |
+| `P` | Apply the ranking rule from `C` | Discard the candidates and draw fresh values from the proposal at the selected positions |
 
-Model-specific options (conditional-probability scoring, guidance and temperature schedules, exact
-commit counts) are described in the docstring of each model module.
+Compare `V` with `U` to test what changing values can recover. Compare `P` with `U` to test
+whether the selected positions help when both samplers draw values from the proposal.
+For a practical comparison between samplers, tune each one on the target metric (Table 2).
 
-## Layout
+## Run the LaViDa-O comparison
 
-```
-maskcommit/models/   one module per generator: maskgit, amused, meissonic, mmada, lavida_o
-maskcommit/eval/     Inception features, FID (full, Gram and weighted forms), CLIP scores
-maskcommit/stats/    paired bootstrap contrasts, Student-t interval over evaluation blocks, TOST
-configs/             one JSON file per experiment: model, panel, cells, contrasts, bootstrap settings
-data/panels/         prompt panels with the per-row seed fields of the paper's runs (see MANIFEST.json)
-scripts/             generate.py, score.py, collect_maskgit.py, analyze.py, FID reference builders
-env/                 pinned requirements per environment, environment and third-party setup scripts
-weights/             weight download script with pinned revisions
-patches/             the lines the paper changed in upstream sampler files
-tests/               CPU tests
-```
+The [LaViDa-O row of Table 3](configs/lavida_factorial.json) uses 700 prompts, 32 steps and
+temperature 1.6. It generates 2,800 images across four cells. Each cell is one sampler setting.
+Run the commands from the repository root with Bash, Git, Conda and a CUDA-capable NVIDIA GPU.
+LaViDa-O also needs a CUDA toolkit compatible with its PyTorch build for FlashAttention.
 
-## Experiments
-
-Tables are named by their captions in the paper: the temperature table ("Temperature-dependent ranking
-gains across four models"), the calibration table ("Confidence ranking after separate temperature
-calibration"), the factorial table ("Value and position interventions at a shared temperature"), the
-ranking-strength table ("Ranking-strength recommendations on MMaDA-8B") and the guidance table
-("Separating temperature and guidance effects on aMUSEd-256").
-
-| Config | Paper |
-|---|---|
-| `amused_temperature`, `amused_never_remask` | Temperature table, aMUSEd-256 |
-| `meissonic_temperature_factorial` | Temperature table and factorial table, Meissonic; released sampler against random positions at g = 9 (main text) |
-| `mmada_temperature` | Temperature table, MMaDA-8B; released sampler against random positions (main text) |
-| `lavida_temperature` | Temperature table, LaViDa-O (CLIP-H) |
-| `amused_calibrated_factorial` | Calibration table, aMUSEd row (eight seed blocks); factorial table, aMUSEd |
-| `meissonic_calibrated_g3`, `meissonic_calibrated_g6` | Calibration table, the two Meissonic rows |
-| `mmada_calibrated`, `mmada_calibrated_new` | Calibration table, the three MMaDA rows (the expanded-menu row is read with `--units 200:1400`) |
-| `lavida_calibrated`, `lavida_calibrated_new` | Calibration table, the three LaViDa-O rows; calibrated factorial, LaViDa-O |
-| `maskgit_T4`, `maskgit_T8`, `maskgit_T16`, `maskgit_T32` | Calibration table, MaskGIT rows; factorial table, MaskGIT |
-| `mmada_factorial`, `lavida_factorial` | Factorial table, MMaDA and LaViDa-O |
-| `mmada_strength` | Ranking-strength table |
-| `amused_guidance` | Guidance table |
-
-All 20 experiments together generate about 1.55 million images, 1.2 million of them for MaskGIT.
-Each cell can be run on its own.
-
-## Setup
-
-The generators pin different library versions, so each has its own environment (conda required).
+### Set up the generator and scorer
 
 ```bash
-bash env/third_party.sh                  # upstream code at the pinned commits, with the patches applied
-bash env/setup_env.sh <name>             # names: maskgit amused meissonic mmada lavida_o score
-bash weights/download_weights.sh <name>  # weights at the pinned revisions
-```
-
-FID references:
-
-```bash
-# text-to-image: COCO-30k Inception features
+bash env/third_party.sh lavida_o
+bash env/setup_env.sh lavida_o
+bash env/setup_env.sh score
+bash weights/download_weights.sh lavida_o score
 envs/score/bin/python scripts/build_coco_reference.py --out data/reference/coco30k_inception.npz
-# MaskGIT: ImageNet-256 training statistics released with Halton-MaskGIT
-envs/score/bin/python scripts/convert_imagenet_stats.py data/reference/ImageNet_256_train_stats.pt \
-    data/reference/imagenet256_train.npz
 ```
 
-## Running an experiment
-
-For every cell of a config:
-
-```bash
-envs/<name>/bin/python scripts/generate.py --experiment configs/<experiment>.json --cell <cell>
-envs/score/bin/python scripts/score.py --experiment configs/<experiment>.json --cell <cell>            # text-to-image
-envs/score/bin/python scripts/collect_maskgit.py --experiment configs/<experiment>.json --cell <cell>  # MaskGIT
-```
-
-`generate.py --rows START:STOP` splits a text-to-image cell across GPUs. Keep the boundaries on batch
-boundaries for aMUSEd (multiples of 20 rows). Interrupted runs resume where they stopped.
-
-Contrasts and intervals:
-
-```bash
-envs/score/bin/python scripts/analyze.py --experiment configs/<experiment>.json \
-    --features outputs/<experiment>/features --out results/<experiment>.json [--level 0.90] [--units A:B]
-```
-
-Gains are FID of the second arm minus FID of the first, so positive values favour the first arm. FID
-intervals are basic bootstrap intervals over prompts (text-to-image) or over class-replicate pairs
-within classes (MaskGIT). CLIP intervals are percentile intervals of the mean per-prompt difference.
-A one-sided 95% upper limit is the upper end of the 90% interval (`--level 0.90`). The aMUSEd
-calibration row uses a Student-t interval over eight independent evaluation blocks.
-
-## Reproducibility
-
-- **Seeds.** Every image's seed is the integer of the paper's run, stored in the panel files
-  (`data/panels`). All cells of an experiment share these seeds, so their images are paired.
-- **Hardware.** Images are bit-identical to the paper's only on the same GPU family with the pinned
-  libraries. On another GPU family the same seed can give an entirely different image from the same
-  distribution (we see this for aMUSEd and MaskGIT), so compare FID contrasts there, not images.
-
-  | Model | Paper's GPUs | Precision |
-  |---|---|---|
-  | MaskGIT | NVIDIA RTX 6000 Ada | FP16 transformer, FP32 decoder, TF32 off |
-  | aMUSEd-256 | RTX 6000 Ada (the random-position temperature sweep of `amused_temperature`: RTX PRO 6000 Blackwell with torch 2.8, so its images are not bit-identical in the pinned environment) | FP16 |
-  | Meissonic-1024 | RTX PRO 6000 Blackwell | FP32, deterministic algorithms |
-  | MMaDA-8B | RTX 6000 Ada and RTX PRO 6000 Blackwell (the factorial on Ada) | BF16 |
-  | LaViDa-O | RTX 6000 Ada (torch 2.6.0, CUDA 12.4) | BF16 |
-
-- **Batches.** aMUSEd and MaskGIT draw batch-wide random numbers, so an image's slot in its batch
-  decides which numbers it uses. The panels and configs fix the batch layout.
-- **FID.** Generated images are resized directly to 299 px for Inception. The COCO reference images
-  are first resized and centre-cropped to 256 px, as in the reference builder. aMUSEd and MaskGIT
-  features are computed from the decoded float images, the other models' from the saved PNGs.
-- **Statistics.** The bootstrap seeds of the factorial table are those of the paper. Some other rows
-  were computed with other resampling seeds, so their interval ends can differ in the last digit.
-
-## Tests
+The generator and scorer use separate environments. The setup scripts pin upstream commits
+and download model weights at the revisions in [the download script](weights/download_weights.sh).
+You can run the CPU tests after creating the `score` environment, without downloading weights.
 
 ```bash
 envs/score/bin/python -m pytest -q tests
 ```
 
+### Generate, score and compare
+
+To inspect a single output, run the `--rows 0:1` command first. The full run reuses completed PNGs.
+Scoring requires all rows of a cell.
+
+```bash
+cfg=configs/lavida_factorial.json
+envs/lavida_o/bin/python scripts/generate.py --experiment "$cfg" --cell C --rows 0:1
+
+for cell in C U_hot V P_hot; do
+    envs/lavida_o/bin/python scripts/generate.py --experiment "$cfg" --cell "$cell"
+    envs/score/bin/python scripts/score.py --experiment "$cfg" --cell "$cell"
+done
+
+envs/score/bin/python scripts/analyze.py --experiment "$cfg" \
+    --features outputs/lavida_factorial/features --out results/lavida_factorial.json
+```
+
+In `results/lavida_factorial.json`, read `tables.same_temperature.fid`. A positive FID gain
+for `A-B` means that A has lower FID, computed as `FID(B) - FID(A)`.
+
+| Table 3 quantity | Field under `tables.same_temperature.fid` | LaViDa-O in the paper |
+|---|---|---:|
+| Ranking gain, C over U | `total.point` | 102.23 FID |
+| Fraction recovered, V over U relative to C over U | `shares.value_first.point` × 100 | 99% |
+| Gain after redrawing, P over U | `pos_at_prop.point` | 14.55 FID |
+| Residual, C over V | `pos_at_law.point` | 1.25 FID |
+
+The last two rows answer different questions. The residual also reflects approximation error
+and dependencies between jointly selected tokens. It cannot be attributed solely to positions.
+
+## Experiments by table
+
+The table lists filenames under [configs/](configs/) without the `.json` extension.
+Each file specifies the model, [evaluation panel](data/panels/), cells and comparisons.
+The [model modules](maskcommit/models/) describe each sampler's options.
+
+| Paper | Configurations |
+|---|---|
+| **1. Temperature-dependent gains** | `amused_temperature`, `meissonic_temperature_factorial`, `mmada_temperature`, `lavida_temperature` |
+| **2. Separate temperature calibration** | `amused_calibrated_factorial`, `meissonic_calibrated_g3`, `meissonic_calibrated_g6`, `mmada_calibrated`, `mmada_calibrated_new`, `lavida_calibrated`, `lavida_calibrated_new`, `maskgit_T8`, `maskgit_T16`, `maskgit_T32` |
+| **3. Value and position interventions at a shared temperature** | `amused_calibrated_factorial`, `meissonic_temperature_factorial`, `mmada_factorial`, `lavida_factorial`, `maskgit_T8`, `maskgit_T16`, `maskgit_T32` |
+| **4. Ranking-strength recommendations** | `mmada_strength` |
+| **5. Temperature and guidance** | `amused_guidance` |
+| **Additional controls** | `amused_never_remask` and `maskgit_T4` |
+
+<details>
+<summary>Other generators and the MaskGIT reference</summary>
+
+
+Replace `lavida_o` in the setup with `amused`, `meissonic`, `mmada` or `maskgit`.
+Reuse the `score` environment and the COCO reference across text-to-image models.
+For each configuration, use its filename stem as the experiment name in `outputs/`.
+The generator takes `--rows START:STOP` for text-to-image jobs. Use nonoverlapping ranges
+and keep aMUSEd batch boundaries at multiples of 20 rows.
+
+MaskGIT uses ImageNet statistics. After downloading the MaskGIT weights, convert its
+reference once. Use `collect_maskgit.py` in place of `score.py` for each cell.
+The following commands generate and collect one cell of the eight-step experiment.
+
+```bash
+envs/score/bin/python scripts/convert_imagenet_stats.py \
+    data/reference/ImageNet_256_train_stats.pt data/reference/imagenet256_train.npz
+envs/maskgit/bin/python scripts/generate.py --experiment configs/maskgit_T8.json --cell C
+envs/score/bin/python scripts/collect_maskgit.py --experiment configs/maskgit_T8.json --cell C
+```
+
+Each MaskGIT cell contains 50,000 images. During the FID cross-check, one dense
+50,000 × 50,000 float64 matrix alone occupies about 20 GB of host memory.
+
+</details>
+
+### Analysis conventions
+
+`scripts/analyze.py` reads features for the cells named in `tables`, `contrasts` and
+`block_contrasts`. To score additional pairs from a temperature sweep, add the desired
+`A-B` entries to `contrasts` in a copy of the configuration and pass that copy to the
+analyzer with the original `--features` directory.
+
+FID intervals use the basic paired bootstrap by default. The resampling unit is a prompt
+for text-to-image models and a replicate within each class for MaskGIT. CLIP differences
+and recovery ratios use percentile intervals. The default confidence level is 95%.
+For the one-sided 95% upper limits in Table 2, take the upper endpoint at `--level 0.90`
+with the interval convention for that row.
+
+- **Table 2.** For aMUSEd use `block_contrasts`, which reports a Student's t interval over
+  eight seed blocks on the same prompts. For LaViDa-O, compare `C` with `U_s0p8` and
+  `U_s0p95` on the original panel and with `U_s0p95` on the second panel.
+- **MMaDA in Table 2.** For the original row, use `C_s1p4_r16-U_s1` on all 1,400 prompts
+  in `mmada_calibrated` with `--level 0.975`. For the expanded search, use
+  `C_s1p2_r16-U_s0p9` with `--units 200:1400` to exclude the 200 tuning prompts.
+  This row uses a percentile interval. Convert the analyzer's basic FID interval
+  `[lo, hi]` with point estimate `d` to `[2*d - hi, 2*d - lo]` before rounding, including
+  for the 90% interval. The second panel uses `mmada_calibrated_new`.
+- **Table 4.** The release evaluates five fixed noise multipliers on 700 prompts.
+  Section 4.5 explains how the two recommendations were obtained. The example below uses
+  features from `C_s1p7_r4`, `C_s1p7_r16` and `C_s1p7_r256`.
+- **Table 5.** Use `--level 0.975` for FID except at `g=4`, where the level is 0.95.
+  In panel (b), `g10_UTG-g10_UT` compares guidance at matched temperatures.
+  The constant-temperature baseline is `g10_U_s0p9`.
+
+<details>
+<summary>Table 4 commands for the three reported FID contrasts</summary>
+
+```bash
+mkdir -p results
+envs/score/bin/python - <<'PY'
+import json
+from pathlib import Path
+
+config = json.loads(Path("configs/mmada_strength.json").read_text())
+config["contrasts"] = [
+    "C_s1p7_r4-C_s1p7_r16",
+    "C_s1p7_r256-C_s1p7_r16",
+    "C_s1p7_r4-C_s1p7_r256",
+]
+Path("results/table4_config.json").write_text(json.dumps(config))
+PY
+envs/score/bin/python scripts/analyze.py --experiment results/table4_config.json \
+    --features outputs/mmada_strength/features --out results/table4.json --level 0.975
+```
+
+</details>
+
+## Reproducibility
+
+- **Seeds.** The panels record seeds or seed streams for each run. Some samplers draw
+  random numbers for a whole batch. For aMUSEd and MaskGIT, keep each image in its original
+  batch and slot. Pair comparisons by evaluation unit.
+- **Hardware.** GPU architecture, precision and library versions can change individual
+  images even with fixed seeds. Use the following settings to match the paper as closely
+  as possible. The aMUSEd random-position temperature sweep ran on Blackwell with PyTorch
+  2.8, which differs from the pinned environment.
+
+  | Model | Paper's GPUs | Precision |
+  |---|---|---|
+  | MaskGIT | RTX 6000 Ada | FP16 transformer, FP32 decoder, TF32 off |
+  | aMUSEd-256 | RTX 6000 Ada and RTX PRO 6000 Blackwell | FP16 transformer, FP32 decoder |
+  | Meissonic-1024 | RTX PRO 6000 Blackwell | FP32, deterministic algorithms |
+  | MMaDA-8B | RTX 6000 Ada and RTX PRO 6000 Blackwell, Table 3 on Ada | BF16 transformer, FP32 decoder |
+  | LaViDa-O | RTX 6000 Ada, PyTorch 2.6.0 and CUDA 12.4 | BF16 |
+
+- **FID.** Generated images are resized directly to 299 px. The COCO reference is resized
+  and center-cropped to 256 px first. Inception features use floating-point decoder outputs
+  for aMUSEd and MaskGIT and saved PNGs for the other three models.
+- **Intervals.** Table 3 uses the paper's bootstrap seeds. For some other rows the
+  resampling seeds differ, so the last digits of the endpoints can vary.
+
 ## Licences
 
-Upstream repositories are not included: `env/third_party.sh` clones them at the pinned commits, and
+`env/third_party.sh` clones upstream repositories at the pinned commits, and
 `patches/` holds the lines the paper changed. Short passages adapted from upstream code are marked in the
 source and listed in `THIRD_PARTY_NOTICES.md`, with the licence texts in `LICENSES/`. Model weights keep
 their own licences (aMUSEd, Meissonic, MMaDA, LaViDa-O, MaskGIT). LaViDa-O code and weights, and the patch
@@ -148,11 +220,14 @@ contain COCO captions (CC BY 4.0) and GenEval prompts (MIT).
 
 ## Citation
 
+If you use this code, please cite the paper.
+
 ```bibtex
 @inproceedings{bpdv2027,
-  title     = {Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation},
-  author    = {},
+  title     = {{Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation}},
+  author    = {Xiaosheng He and Feng-Lin Liu and Lin Gao and Yu-Kun Lai and Huangying Zhan and Shin-Fang Chng and Yi Xu and Guosheng Lin},
   booktitle = {International Conference on Learning Representations},
-  year      = {2027}
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=7sGDiOzoVT}
 }
 ```
