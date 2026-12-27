@@ -2,7 +2,7 @@
  "model": "mmada",
  "panel": "data/panels/mmada_strength_700.json",
  "images_per_row": 1,
- "description": "MMaDA-8B, w=3.5, 15 steps. Ranking-strength table: ranking at s=1.7 with r in {4, 16, 64, 256, 1024} and random positions at s=1.7 and 1.0. The recommended strengths (finite gate: r=4; power form: r=256) are compared through these cells.",
+ "description": "MMaDA-8B, w=3.5, 15 steps. Ranking-strength recommendations: ranking at s=1.7 with r in {4, 16, 64, 256, 1024} and random positions at s=1.7 and 1.0. The recommended strengths (finite gate: r=4; power form: r=256) are compared through these cells.",
  "alignment": [
   "clip_l14",
   "clip_b32"
@@ -58,12 +58,35 @@
   "C_s1p7_r256-U_s1p7",
   "C_s1p7_r1024-U_s1p7",
   "C_s1p7_r4-C_s1p7_r256",
-  "C_s1p7_r16-C_s1p7_r4"
+  "C_s1p7_r4-C_s1p7_r16",
+  "C_s1p7_r256-C_s1p7_r16",
+  "C_s1p7_r16-U_s1"
  ],
  "reference": "data/reference/coco30k_inception.npz",
  "bootstrap": {
-  "nboot": 2000,
-  "seed": 2026101323,
-  "q_draws": 20000
- }
+  "stream": "sequential",
+  "nboot": 1000,
+  "seed": 20260920,
+  "level": 0.975
+ },
+ "select_fid": {
+  "best_ranking": [
+   "C_s1p7_r4",
+   "C_s1p7_r16",
+   "C_s1p7_r64",
+   "C_s1p7_r256",
+   "C_s1p7_r1024"
+  ]
+ },
+ "score_batch": 1,
+ "profiles": {
+  "table4": {
+   "contrasts": [
+    "C_s1p7_r4-C_s1p7_r16",
+    "C_s1p7_r256-C_s1p7_r16",
+    "C_s1p7_r4-C_s1p7_r256"
+   ]
+  }
+ },
+ "point_cells": []
 }

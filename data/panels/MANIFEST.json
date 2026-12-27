@@ -1,7 +1,7 @@
 {
  "description": "Evaluation panels of the main-text experiments: the prompt rows in the order the paper reads them, with the integer seeds of the paper's runs.",
  "sources": {
-  "COCO captions": "MS-COCO 2014 captions (Karpathy-split release, or the Hugging Face dataset sayakpaul/coco-30-val-2014); images are not included",
+  "COCO captions": "COCO Consortium. Selected MS COCO 2014 captions from the Karpathy splits or sayakpaul/coco-30-val-2014, reordered with source IDs and seeds. Images excluded. https://cocodataset.org/dataset/termsofuse.htm",
   "GenEval prompts": "official evaluation_metadata.jsonl of djghosh13/geneval",
   "ImageNet": "class indices only"
  },
@@ -192,7 +192,11 @@
     "maskgit_T32",
     "maskgit_T4",
     "maskgit_T8"
-   ]
+   ],
+   "n_images": 50000,
+   "n_batches": 3125,
+   "batch_size": 16,
+   "layout_note": "There are no text rows. Each of 1,000 classes has 50 images. A batch seed covers 16 consecutive image indices."
   },
   {
    "name": "meissonic_calibrated_5000x2",
@@ -295,7 +299,15 @@
    },
    "used_by": [
     "mmada_calibrated_new"
-   ]
+   ],
+   "provenance": {
+    "role": "Second MMaDA evaluation panel (Appendix E.1). Source images are disjoint from the 700 prompts used to tune these settings and the first 1,400 evaluation prompts. The panel was not unused across the entire project.",
+    "source_images_in_other_mmada_studies": 73,
+    "of_these_with_identical_captions": 15,
+    "of_these_in_separate_tuning_with_different_captions": 4,
+    "source_images_in_checked_runs_of_other_models": 815,
+    "note": "The two sets of 73 and 815 overlap."
+   }
   },
   {
    "name": "mmada_factorial_700",
@@ -359,5 +371,6 @@
     "mmada_temperature"
    ]
   }
- ]
+ ],
+ "attribution": "See THIRD_PARTY_NOTICES.md for sources, modifications and license texts."
 }

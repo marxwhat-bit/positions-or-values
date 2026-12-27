@@ -13,14 +13,16 @@ numpy==1.26.2
 scipy==1.15.3
 tokenizers==0.21.1
 triton==3.2.0
-einops
-protobuf
-pytz
-av
-# build tools for flash_attn
-setuptools==80.9.0
-wheel
-ninja
-packaging
-psutil
 # flash_attn==2.7.4.post1 is installed separately (it needs the matching torch at build time).
+# Installing the upstream package in editable mode does not install its optional extras.
+einops==0.6.1
+einops-exts==0.0.4
+huggingface_hub==0.36.2
+sentencepiece==0.1.99
+pytz==2026.3.post1
+protobuf==7.35.1
+av==17.1.0
+psutil==7.2.2
+ninja==1.13.0
+pillow==12.3.0
+safetensors==0.8.0

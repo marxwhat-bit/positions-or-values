@@ -2,7 +2,7 @@
  "model": "amused",
  "panel": "data/panels/amused_sweep_1000x2.json",
  "images_per_row": 2,
- "description": "aMUSEd-256, g=4, 12 steps. Temperature-table row: random positions over five temperatures (best s*=0.8) and the ranking-noise menu r in {2,...,16} at s=1 and s=1.25 against random positions at the same s. Two seed streams, as in the paper.",
+ "description": "aMUSEd-256, g=4, 12 steps. Temperature-dependent gains: random positions over five temperatures (best s*=0.8) and the ranking-noise menu r in {2,...,16} at s=1 and s=1.25 against random positions at the same s. Two seed streams, as in the paper.",
  "alignment": [
   "clip_l14",
   "clip_b32"
@@ -282,5 +282,6 @@
   "nboot": 2000,
   "seed": 2026101323,
   "q_draws": 20000
- }
+ },
+ "score_batch": 20
 }

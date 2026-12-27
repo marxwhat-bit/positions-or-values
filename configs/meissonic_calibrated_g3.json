@@ -2,7 +2,7 @@
  "model": "meissonic",
  "panel": "data/panels/meissonic_calibrated_heldout_700.json",
  "images_per_row": 1,
- "description": "Meissonic-1024, g=3, 64 steps. Calibration-table row: ranking (s=1.4, r=3) against random positions (s=1) on 700 held-out prompts.",
+ "description": "Meissonic-1024, g=3, 64 steps. Separate calibration row: ranking (s=1.4, r=3) against random positions (s=1) on 700 held-out prompts.",
  "alignment": [
   "clip_l14",
   "clip_b32"
@@ -28,8 +28,10 @@
  ],
  "reference": "data/reference/coco30k_inception.npz",
  "bootstrap": {
+  "stream": "sequential",
   "nboot": 2000,
-  "seed": 2026101323,
-  "q_draws": 20000
- }
+  "seed": 20260923,
+  "level": 0.95
+ },
+ "score_batch": 1
 }

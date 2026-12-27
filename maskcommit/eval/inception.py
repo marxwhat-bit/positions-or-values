@@ -31,10 +31,16 @@ class InceptionFeat:
         self._resizer = clean_resize.make_resizer("PIL", False, "bicubic", (299, 299))
         self._pool = ThreadPoolExecutor(max_workers=workers)
 
-    def _to_uint8(self, arrays: list[np.ndarray]) -> torch.Tensor:
+    def _to_uint8(self, arrays: list[np.ndarray], convention="png") -> torch.Tensor:
         out = list(self._pool.map(self._resizer, arrays))
         arr = np.stack(out).transpose(0, 3, 1, 2)
-        return torch.from_numpy(np.ascontiguousarray(arr)).to(torch.uint8).to(self.device)
+        # The original tensor readers kept the transposed strides. The PNG
+        # reader made a contiguous array before passing it to Inception.
+        if convention == "maskgit":
+            return torch.from_numpy(arr).to(self.device, dtype=torch.uint8)
+        if convention == "png":
+            arr = np.ascontiguousarray(arr)
+        return torch.from_numpy(arr).to(torch.uint8).to(self.device)
 
     @torch.no_grad()
     def from_tensor(self, img_batch: torch.Tensor, convention: str = "reference") -> np.ndarray:
@@ -52,7 +58,7 @@ class InceptionFeat:
         else:
             raise ValueError(convention)
         x = x.cpu().numpy().transpose(0, 2, 3, 1)
-        feats, _ = self.net(self._to_uint8([x[i] for i in range(len(x))]))
+        feats, _ = self.net(self._to_uint8([x[i] for i in range(len(x))], convention))
         return feats.float().cpu().numpy()
 
     @torch.no_grad()

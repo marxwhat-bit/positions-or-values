@@ -9,8 +9,8 @@ Arms (``cell['arm']``):
      temperature ``s``, positions ranked by the candidate's log-probability plus Gumbel
      noise ``alpha * (1 - t / (T - 1))``; the candidates are committed.
   U  uniformly random positions; values drawn from the proposal at temperature ``s``.
-  V  uniformly random positions; values drawn from the finite-gate law of the ranking at
-     ``(s, alpha)``: the law of a committed value given that its position is committed,
+  V  uniformly random positions; values drawn from the finite-gate approximation at
+     ``(s, alpha)`` to the law of a value given that its position is committed,
      with one threshold per state fitted so that the expected commit count is ``k``.
   P  positions selected exactly as in C (auxiliary candidates, same scores and noise),
      then the auxiliary candidates are discarded and fresh values are drawn at the
@@ -23,6 +23,7 @@ in FP32, and TF32 is disabled.
 """
 from __future__ import annotations
 
+import hashlib
 import math
 import random
 import sys
@@ -60,6 +61,29 @@ def schedule(T: int) -> list[int]:
     return k.tolist()
 
 
+# Verify the pinned bytes on the same stream used by the restricted loader.
+_CHECKPOINTS = {
+    "MaskGIT/MaskGIT_ImageNet_256.pth": "74b38fa16c92da3db79f9aac3c9d0d2ef5cb6ea283c48908213f10d786304462",
+    "VQGAN/last.ckpt": "e38a3aed8c86e8d47436f611325b3a23888cab70a0cc56c13cd84e8d4aab6e71",
+    "VQGAN/model.yaml": "cbd6fa371d07bf5bb960e32186e6e81356accbefdcc722bf94583b6a98bda00c",
+}
+
+
+def _load_asset(weights, name, loader):
+    with (weights / name).open("rb") as stream:
+        checksum = hashlib.sha256()
+        for block in iter(lambda: stream.read(8 << 20), b""):
+            checksum.update(block)
+        if checksum.hexdigest() != _CHECKPOINTS[name]:
+            raise ValueError(f"unexpected SHA256 for {name}, check the pinned MaskGIT download")
+        stream.seek(0)
+        return loader(stream)
+
+
+def _checkpoint(stream):
+    return torch.load(stream, map_location="cpu", weights_only=True)
+
+
 def load(device: str = "cuda", weights: str | Path = ROOT / "weights" / "maskgit" / "pretrained_maskgit",
          decode: bool = True):
     if str(UPSTREAM) not in sys.path:
@@ -72,14 +96,14 @@ def load(device: str = "cuda", weights: str | Path = ROOT / "weights" / "maskgit
     m = SimpleNamespace(patch_size=16, codebook_size=1024, args=SimpleNamespace(device=device, mask_value=1024))
     m.vit = MaskTransformer(img_size=256, hidden_dim=768, codebook_size=1024, depth=24, heads=16,
                             mlp_dim=3072, dropout=0.1)
-    ck = torch.load(weights / "MaskGIT" / "MaskGIT_ImageNet_256.pth", map_location="cpu", weights_only=False)
+    ck = _load_asset(weights, "MaskGIT/MaskGIT_ImageNet_256.pth", _checkpoint)
     m.vit.load_state_dict(ck["model_state_dict"], strict=True)
     del ck
     m.vit = m.vit.to(device).eval()
     if decode:
-        cfg = OmegaConf.load(weights / "VQGAN" / "model.yaml")
+        cfg = _load_asset(weights, "VQGAN/model.yaml", OmegaConf.load)
         m.ae = VQModel(**cfg.model.params)
-        ck = torch.load(weights / "VQGAN" / "last.ckpt", map_location="cpu", weights_only=False)["state_dict"]
+        ck = _load_asset(weights, "VQGAN/last.ckpt", _checkpoint)["state_dict"]
         out = m.ae.load_state_dict(ck, strict=False)
         assert not out.missing_keys, out
         assert all(x.startswith("loss.") for x in out.unexpected_keys), out

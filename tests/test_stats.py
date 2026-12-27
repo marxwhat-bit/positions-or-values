@@ -1,4 +1,4 @@
-"""CPU checks of the FID forms and the paired bootstrap analysis."""
+"""CPU checks of the FID forms and the paired bootstrap reader."""
 import sys
 from pathlib import Path
 

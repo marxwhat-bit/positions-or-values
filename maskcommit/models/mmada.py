@@ -26,7 +26,7 @@ Arms (``cell['arm']``):
      temperature s; appendix arm COND) or 'cold' (the guided proposal at temperature 1; appendix few-step arm).
   U  random positions: every masked position scores log 1 = 0, so the noise alone ranks them; values are drawn
      from the proposal at temperature s. The paper's U cells use r = 1.
-  V  random positions as in U, at the noise of ``r``; values are drawn from the finite-gate law
+  V  random positions as in U, at the noise of ``r``; values are drawn from the finite-gate approximation
      ``b ~ q * G((log q - theta) / tau)`` with ``G(a) = 1 - exp(-exp(a))``, ``tau`` the ranking noise of the step
      and one threshold ``theta`` per step, solved in FP64 so that the expected number of committed positions
      equals the step's commit count. The final step draws from the proposal.

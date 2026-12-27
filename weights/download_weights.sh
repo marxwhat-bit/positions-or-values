@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Download the model weights and evaluation assets at the revisions the paper used.
 #   bash weights/download_weights.sh [name ...]     (default: all)
-# names: maskgit amused meissonic mmada lavida_o score
+# names: maskgit amused amused_sweep meissonic mmada lavida_o score
 # Run after env/setup_env.sh: each name uses the Python of envs/<name>. Set PYTHON to use another
 # interpreter that has huggingface_hub installed.
-# Text-to-image weights go to the Hugging Face cache (HF_HOME) and are loaded by repository id and
-# revision; MaskGIT weights and the ImageNet statistics go under weights/ and data/reference/.
+# Only revision-qualified lookups use the shared Hub cache. LaViDa-O has a private
+# cache for implicit "main" lookups. Its decoder reuses the main download.
 set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 
@@ -22,18 +22,16 @@ print("ok ", repo, "@", revision)
 PYEOF
 }
 
-pin_main () {  # repo revision: upstream code loads this repository without a revision, so name the pinned one "main"
-  "$PY" - "$@" <<'PYEOF'
-import sys
-from pathlib import Path
-from huggingface_hub import constants
-
-repo, revision = sys.argv[1:]
-ref = Path(constants.HF_HUB_CACHE) / ("models--" + repo.replace("/", "--")) / "refs" / "main"
-if not ref.exists():
-    ref.parent.mkdir(parents=True, exist_ok=True)
-    ref.write_text(revision)
-PYEOF
+# Only write refs inside this package. Do not modify the shared Hugging Face cache.
+pin_aux () {
+  local repo=$1 revision=$2 required=$3
+  local local_repo="$aux/models--${repo//\//--}"
+  if [[ ! -s "$local_repo/snapshots/$revision/$required" ]]; then
+    echo "Missing $required in $repo at $revision" >&2
+    exit 1
+  fi
+  mkdir -p "$local_repo/refs"
+  printf %s "$revision" > "$local_repo/refs/main"
 }
 
 NAMES=${*:-maskgit amused meissonic mmada lavida_o score}
@@ -47,7 +45,7 @@ for name in $NAMES; do
       # FID reference: ImageNet-256 training statistics released with Halton-MaskGIT.
       get llvictorll/Halton-MaskGIT b4f213da55030c94ef8bb96a32df549a2ddfaab5 "local_dir=$ROOT/data/reference" \
           "ImageNet_256_train_stats.pt" ;;
-    amused)
+    amused|amused_sweep)
       get amused/amused-256 09b6259bf96dbe6d70a852b70812420fe02df55e ;;
     meissonic)
       get MeissonFlow/Meissonic 7ee5068bcebaaf6165e5d77c2969aa3b38e17b38
@@ -55,12 +53,30 @@ for name in $NAMES; do
     mmada)   # read from the cache directory weights/mmada by maskcommit/models/mmada.py
       get Gen-Verse/MMaDA-8B-MixCoT 3ee0085f0c42541f1134aae30482954451952406 "cache_dir=$ROOT/weights/mmada"
       get showlab/magvitv2 5c3fa78f8b3523347c5cd1a4c97f3c4e96f33d5d "cache_dir=$ROOT/weights/mmada" ;;
-    lavida_o)   # model snapshot in weights/lavida_o; vision-tower config and tokenizer in the default cache
-      get jacklishufan/LaViDa-O-v1.0 8e80560856f2ad6ea6ee711e885cdd0249290977 "local_dir=$ROOT/weights/lavida_o"
-      get google/siglip-so400m-patch14-384 9fdffc58afc957d1a03a25b10dba0329ab15c2a3
-      pin_main google/siglip-so400m-patch14-384 9fdffc58afc957d1a03a25b10dba0329ab15c2a3
-      get GSAI-ML/LLaDA-8B-Instruct 08b83a6feb34df1a6011b80c3c00c7563e963b07 "*.json" "*.txt" "*.model" "*.py"
-      pin_main GSAI-ML/LLaDA-8B-Instruct 08b83a6feb34df1a6011b80c3c00c7563e963b07 ;;
+    lavida_o)
+      model=jacklishufan/LaViDa-O-v1.0
+      rev=8e80560856f2ad6ea6ee711e885cdd0249290977
+      aux="$ROOT/weights/lavida_aux"
+      get "$model" "$rev" "local_dir=$ROOT/weights/lavida_o"
+      # The upstream decoder loads the model by repository ID even with local weights.
+      snapshots="$aux/models--${model//\//--}/snapshots"
+      mkdir -p "$snapshots"
+      if [[ ! -e "$snapshots/$rev" && ! -L "$snapshots/$rev" ]]; then
+        ln -s ../../../lavida_o "$snapshots/$rev"
+      fi
+      if [[ ! "$snapshots/$rev" -ef "$ROOT/weights/lavida_o" ]]; then
+        echo "Unexpected LaViDa-O decoder snapshot: $snapshots/$rev" >&2
+        exit 1
+      fi
+      pin_aux "$model" "$rev" vqvae/config.json
+      siglip=google/siglip-so400m-patch14-384
+      rev=9fdffc58afc957d1a03a25b10dba0329ab15c2a3
+      get "$siglip" "$rev" "cache_dir=$aux"
+      pin_aux "$siglip" "$rev" config.json
+      llada=GSAI-ML/LLaDA-8B-Instruct
+      rev=08b83a6feb34df1a6011b80c3c00c7563e963b07
+      get "$llada" "$rev" "cache_dir=$aux" "*.json" "*.txt" "*.model" "*.py"
+      pin_aux "$llada" "$rev" tokenizer_config.json ;;
     score)
       get openai/clip-vit-base-patch32 3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268
       get openai/clip-vit-large-patch14 32bd64288804d66eefd0ccbe215aa642df71cc41

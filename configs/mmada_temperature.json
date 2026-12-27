@@ -2,7 +2,7 @@
  "model": "mmada",
  "panel": "data/panels/mmada_temperature_700.json",
  "images_per_row": 1,
- "description": "MMaDA-8B, w=3.5, 15 steps, released strict cutoff. Temperature-table row and the released-sampler comparison of the main text (C_s1_r1 is the released sampler): random positions over seven temperatures, ranking with r in {1, 16, 256, 4096} at s=1 and 1.4.",
+ "description": "MMaDA-8B, w=3.5, 15 steps, released strict cutoff. Temperature-dependent gains and the released-sampler comparison of Section 4 (C_s1_r1 is the released sampler): random positions over seven temperatures, ranking with r in {1, 16, 256, 4096} at s=1 and 1.4.",
  "alignment": [
   "clip_l14",
   "clip_b32"
@@ -111,8 +111,10 @@
  ],
  "reference": "data/reference/coco30k_inception.npz",
  "bootstrap": {
-  "nboot": 2000,
-  "seed": 2026101323,
-  "q_draws": 20000
- }
+  "stream": "sequential",
+  "nboot": 1000,
+  "seed": 20260917,
+  "level": 0.9875
+ },
+ "score_batch": 1
 }

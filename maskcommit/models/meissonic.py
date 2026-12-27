@@ -1,3 +1,6 @@
+# Portions adapted from the Meissonic scheduler for position and value interventions.
+# Copyright 2024 The HuggingFace Team and The MeissonFlow Team. All rights reserved.
+# Licensed under the Apache License, Version 2.0. See LICENSES/Apache-2.0.txt.
 """Meissonic-1024 text-to-image sampling with the commit-step arms of the paper.
 
 Upstream code: Meissonic (github.com/viiika/Meissonic, commit a9de06ca8c02c467aec3da275605fc59380299e2,
@@ -28,7 +31,7 @@ Arms (``cell['arm']``):
         Committed positions score log(float32 max) + tau_t * Gumbel, so very strong noise can re-mask them,
         exactly as in the release.
   U     uniformly random positions: unknown positions score the Gumbel term alone; values from q_s.
-  V     uniformly random positions; values drawn from the finite-gate law of the ranking at (s, tau_t):
+  V     uniformly random positions; values drawn from the finite-gate approximation for ranking at (s, tau_t):
         b(x) prop. to q_s(x) (1 - exp(-(q_s(x) / theta)^(1 / tau_t))), with one theta per step chosen so that
         the expected number of commits equals k_t. The last step commits every remaining position from q_s.
   P     positions selected exactly as in C (auxiliary candidates from q_s, the same scores, noise and
@@ -54,7 +57,7 @@ Precision: every weight and activation in float32, TF32 off, deterministic algor
 setting ":4096:8", and the math-only scaled-dot-product attention backend. The paper's images were generated on
 NVIDIA RTX PRO 6000 Blackwell GPUs (compute capability 12.0) with torch 2.7.0+cu128, diffusers 0.33.1 and
 transformers 4.51.3, where these settings gave bit-identical images across cards and processes. Other GPU
-architectures or library versions give different images from the same distribution.
+architectures or library versions can change the generated images.
 
 Output: one uint8 array of shape (1024, 1024, 3) per image, the pipeline's own 8-bit conversion
 (round(255 * clip(x, 0, 1))); these are the pixels of the PNG files and the input of every image metric.

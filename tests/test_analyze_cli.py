@@ -37,4 +37,13 @@ def test_analyze_cli(tmp_path):
     assert t["total"]["point"] > 0
     assert abs(res["contrasts"]["C-U"]["fid"]["point"] - t["total"]["point"]) < 1e-12
     b = res["block_contrasts"]["C-U"]
+    # The same unit restriction must be used for seed blocks and paired contrasts.
+    np.testing.assert_allclose(b['fid_by_block'][0][0], res['fid']['C'])
     assert len(b["per_block"]) == 3 and b["df"] == 2 and b["point"] > 0
+    assert b["upper95"] == b["interval90"][1]
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "analyze.py"), "--experiment", str(tmp_path / "exp.json"),
+                    "--features", str(feats), "--out", str(out), "--workers", "1", "--units", "0:40",
+                    "--contrast", "C-U", "--level", "0.90"], check=True, capture_output=True)
+    only = json.loads(out.read_text())
+    assert set(only["fid"]) == {"C", "U"} and only["tables"] == only["block_contrasts"] == {}
+    assert only["contrasts"]["C-U"]["fid"]["hi"] == res["contrasts"]["C-U"]["fid"]["upper95"]

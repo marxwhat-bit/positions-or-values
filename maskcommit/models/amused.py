@@ -1,3 +1,7 @@
+# Portions adapted from the Diffusers AmusedPipeline, AmusedScheduler and VQ decoder.
+# Copyright 2025 The HuggingFace Team. All rights reserved.
+# Licensed under the Apache License, Version 2.0. See LICENSES/Apache-2.0.txt.
+# Modified to compare position selection and token sampling under matched seeds.
 """Text-to-image aMUSEd-256 with the commit-step arms of the paper.
 
 Model and environment
@@ -27,7 +31,7 @@ Arms (``cell['arm']``)
     ANTI  (appendix) lambda = +1: score 2 log q_c(X) - log q(X).
     U     uniformly random positions: score 0, so the noise alone orders the positions; values from q.
     V     the positions of U (same random stream, same positions at every step). At each non-final step the
-          values at masked positions are drawn from the finite-gate law of confidence ranking with noise
+          values at masked positions are drawn from the finite-gate approximation for ranking with noise
           multiplier ``r``: b(x) ~ q(x) * (1 - exp(-(q(x) / theta)^(1 / tau))), tau = r * alpha_t, with one
           theta per image so that the expected number of committed positions equals the step's commit count.
           The final step draws from q. ``position_r`` (default 1) is the noise multiplier of the random arm
@@ -68,8 +72,8 @@ Numerical precision
 Seeding
     One ``torch.Generator`` on the device per (future, batch), seeded with the batch's integer seed from the
     panel (``batch_seeds``; ``scripts/generate.py`` copies the seeds of the cell's ``seed_stream`` and
-    ``seed_block`` onto the rows). All arms of an experiment share the seed of a (future, batch), which pairs
-    them. Arm P seeds its separate value generator with the batch's ``value_seed``. The paper drew one image
+    ``seed_block`` onto the rows). Arms in the same stream and block share a seed for each
+    (future, batch). Arm P seeds its separate value generator with the batch's ``value_seed``. The paper drew one image
     per future, futures 0 and 1. Candidates and ranking noise come from single batch-wide calls on one
     generator, so an image's slot in its batch decides which random numbers it consumes: batch composition
     is part of the configuration (20 prompts per batch).

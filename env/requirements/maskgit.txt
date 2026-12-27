@@ -2,15 +2,15 @@
 torch==2.7.0
 torchvision==0.22.0
 numpy==1.26.4
-scipy
-pillow
-omegaconf
-einops
-tqdm
-huggingface_hub
+scipy==1.17.1
+pillow==12.3.0
+omegaconf==2.3.1
+einops==0.8.2
+tqdm==4.70.1
+huggingface_hub==0.36.2
 torch-fidelity==0.3.0
 clean-fid==0.1.35
 torchmetrics==0.11.4
 pytorch-lightning==1.9.5
-setuptools==80.9.0  # pytorch-lightning 1.9.5 imports pkg_resources, which later releases removed
 lightning-utilities==0.15.2
+setuptools==80.9.0  # pytorch-lightning 1.9.5 imports pkg_resources

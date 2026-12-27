@@ -8,6 +8,7 @@ transformers==4.51.3
 torch-fidelity==0.4.0
 clean-fid==0.1.35
 open_clip_torch==3.3.0
-pyarrow
-huggingface_hub
-pytest
+# Utility pins for reference construction and testing.
+pyarrow==25.0.1
+huggingface_hub==0.36.2
+pytest==9.2.0

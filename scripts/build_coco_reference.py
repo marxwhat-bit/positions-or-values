@@ -8,14 +8,14 @@ centre-cropped to 256 x 256, mapped to [-1, 1], and passed through the Inception
 
     python scripts/build_coco_reference.py --out data/reference/coco30k_inception.npz
 
-Check: the paper's reference file has sha256 47d4921c9e5db1faa81e53b966df43e8f7c0a61760ebe795049f133b479537fa.
-Bit-identical features require the same GPU family and library versions; small float differences
-change FID values by far less than the reported intervals.
+Check the float16 feature bytes rather than the archive, whose metadata may differ.
+Bit-identical features can depend on the GPU family and library versions.
 """
 from __future__ import annotations
 
 import argparse
 import io
+import hashlib
 import os
 import sys
 import time
@@ -28,7 +28,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from maskcommit.eval.inception import InceptionFeat  # noqa: E402
 
 REPO = "sayakpaul/coco-30-val-2014"
-REVISION = "abdde3200f533ddae5bed2438057f1f7ea2d5131"  # as in weights/download_weights.sh
+REVISION = "abdde3200f533ddae5bed2438057f1f7ea2d5131"
+FEATURE_SHA256 = "871e760c0d7512fba3d8e0c66fcf5539417ca9cba9e6b0875556a5fc10a9a614"
 
 
 def parquet_files(revision=None):
@@ -57,7 +58,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="data/reference/coco30k_inception.npz")
     ap.add_argument("--n-ref", type=int, default=30000)
-    ap.add_argument("--revision", default=REVISION, help="dataset revision")
+    ap.add_argument("--revision", default=REVISION, help="dataset revision (default: paper)")
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--batch", type=int, default=100)
     a = ap.parse_args()
@@ -88,7 +89,15 @@ def main():
         if n >= a.n_ref:
             break
     flush()
+    if n != a.n_ref or n < 2:
+        raise ValueError(f"expected {a.n_ref} reference images, found {n}")
     F = np.concatenate(feats)
+    if F.shape != (n, 2048) or not np.isfinite(F).all():
+        raise ValueError("invalid reference features")
+    digest = hashlib.sha256(F.tobytes()).hexdigest()
+    print("feature bytes sha256", digest)
+    if n == 30000 and digest != FEATURE_SHA256:
+        print("WARNING: these features differ from the paper's COCO reference", file=sys.stderr)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     np.savez_compressed(a.out, feats=F, n=np.array([len(F)]))
     print(f"{F.shape[0]} reference features -> {a.out} ({time.time() - t0:.0f}s)")

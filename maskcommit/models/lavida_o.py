@@ -2,7 +2,7 @@
 
 Upstream code: LaViDa-O (https://github.com/adobe-research/LaVida-O, commit
 e3a80df47a4c2b433a4d26ac4918b95ab083f392), cloned to ``third_party/LaViDa`` by ``env/third_party.sh``.
-The upstream code is under Adobe's license and is not redistributed here. ``patches/lavida_o_sampler.patch``
+The upstream checkout is subject to the Adobe Research License in LICENSES/. ``patches/lavida_o_sampler.patch``
 changes one upstream file, ``llava/eval/predict_t2i_edit.py`` (sha256 5b023492... before, 6245bd10... after):
 it adds the sampler policies ``value_only`` and ``position_only``, and at zero ranking noise it drops the
 Gumbel term of the released score (0 * inf gives NaN scores; the noise is still drawn). Apply it inside the
@@ -10,8 +10,9 @@ clone with ``patch -p1`` or ``git apply --unidiff-zero``. This module only impor
 
 Weights: ``weights/lavida_o`` is the Hugging Face snapshot ``jacklishufan/LaViDa-O-v1.0`` at revision
 8e80560856f2ad6ea6ee711e885cdd0249290977 (model license: see its model card), loaded in bfloat16 by the
-upstream ``build_model``. Loading also needs the vision-tower config ``google/siglip-so400m-patch14-384`` in
-the Hugging Face cache; text-to-image generation never runs the vision tower.
+upstream ``build_model``. The upstream loader requests the SigLIP tower, LLaDA tokenizer and
+LaViDa-O decoder by repository name. The download script pins those offline lookups in
+``weights/lavida_aux``, linking the decoder to the main checkpoint.
 
 Arms (``cell['arm']``). All arms use guidance ``w`` (logits ``(1 + w) * cond - w * uncond``), ``T`` steps
 with the released shift-5 commit schedule, and proposal temperature ``s``.
@@ -21,9 +22,9 @@ with the released shift-5 commit schedule, and proposal temperature ``s``.
      ``a = 0`` ranks greedily.
   U  uniformly random positions (the released 'stratified' branch with a uniformly random order); values
      from the proposal at temperature ``s``.
-  V  the same random positions and random numbers as U; values from the finite-gate law of the ranking at
-     ``(s, a)``: the law of a committed value given that its position is committed, with one threshold per
-     step fitted so that the expected commit count equals the schedule's k. The final step commits the proposal.
+  V  the same random positions and random numbers as U. At ``(s, a)`` the finite gate approximates the
+     distribution of a token value given that its position is selected. At each step a shared threshold
+     sets the expected commit count to the schedule's k. The final step commits the proposal.
   P  positions selected exactly as in C (auxiliary candidates at ``s``, the same scores, noise and random
      numbers); the auxiliary candidates are discarded and fresh values from the proposal at ``value_s`` are
      committed at the selected positions. ``cell['value_stream']`` picks the paper's two value streams:
@@ -45,8 +46,7 @@ stream) or ``value_step_seeds`` (one int per step, "canvas" stream). A prompt wi
 
 Numerics. bfloat16 model, batch size 1, deterministic cuDNN, the environment variables in ``ENVIRONMENT``.
 The paper's images were made with torch 2.6.0+cu124 on RTX 6000 Ada GPUs, where they are bit-identical across
-cards; another GPU architecture or library version can change them. ``generate`` returns uint8 HxWx3 arrays equal
-to the pixels of the PNG files the paper saved.
+cards. Another GPU architecture or library version can change them. ``generate`` returns uint8 HxWx3 arrays.
 """
 from __future__ import annotations
 
@@ -67,6 +67,11 @@ UPSTREAM_SAMPLER_SHA256 = "5b02349248fe00f076ebf4e095f0fe5fb7b36f9106a04a6628f2d
 PATCHED_SAMPLER_SHA256 = "6245bd103ab3940db874b502448077c75e9ba52ce1c8065d5a53d004d9c033f4"    # after the patch
 HF_REPO = "jacklishufan/LaViDa-O-v1.0"
 HF_REVISION = "8e80560856f2ad6ea6ee711e885cdd0249290977"
+AUX_SNAPSHOTS = {
+    "google/siglip-so400m-patch14-384": ("9fdffc58afc957d1a03a25b10dba0329ab15c2a3", "config.json"),
+    "GSAI-ML/LLaDA-8B-Instruct": ("08b83a6feb34df1a6011b80c3c00c7563e963b07", "tokenizer_config.json"),
+    HF_REPO: (HF_REVISION, "vqvae/config.json"),
+}
 N_TOKENS = 4096
 MICRO_COND = "ORIGINAL WIDTH : 1024; ORIGINAL HEIGHT : 1024; TOP : 0; LEFT : 0; SCORE : 7.110;"
 TEMPLATE = "Generate an image with the caption:\n <prompt>"
@@ -140,9 +145,6 @@ def _default_rng_state(device):
     return torch.cuda.get_rng_state(device) if device.type == "cuda" else torch.get_rng_state()
 
 
-_CANVAS = {"seeds": None}   # per-step value seeds of the image being generated (set by ``generate``)
-
-
 def _canvas_values(logits, step_seed, value_s):
     """Fresh values for every position from the proposal at ``value_s``, on a private generator for this step."""
     assert logits.ndim == 3 and logits.shape[0] == 1
@@ -154,14 +156,14 @@ def _canvas_values(logits, step_seed, value_s):
     return torch.multinomial(law.probs, 1, True, generator=generator)[:, 0]
 
 
-def canvas_value_step(value_s: float):
+def canvas_value_step(value_s: float, step_seeds: tuple[int, ...]):
     """Replacement of the patched sampler's ``_decomp_position_only`` for the "canvas" P stream."""
     value_s = float(value_s)
 
     def value_step(logits, x0, selected, s, generator, step, tau, alpha, m):
         assert selected.ndim == 1 and selected.unique().numel() == selected.numel()
         before = _default_rng_state(logits.device)
-        values = _canvas_values(logits, _CANVAS["seeds"][step], value_s)
+        values = _canvas_values(logits, step_seeds[step], value_s)
         out = x0.clone()
         out[0, selected] = values[selected]
         assert torch.equal(before, _default_rng_state(logits.device)), "the value step changed the default stream"
@@ -169,18 +171,44 @@ def canvas_value_step(value_s: float):
     return value_step
 
 
-def _p_value_step(cell: dict):
-    """None for the sampler's own "selected" stream, else the "canvas" replacement."""
+def _p_value_stream(cell: dict, row: dict):
+    """Return the initial generator seed and an optional row-specific value sampler."""
     s = float(cell["s"])
     value_s = s if cell.get("value_s") is None else float(cell["value_s"])
     stream = cell.get("value_stream") or ("selected" if value_s == s else "canvas")
     if stream == "selected":
         if value_s != s:
             raise ValueError("the 'selected' value stream draws at the selection temperature: value_s must equal s")
-        return None
+        return int(row["value_seed"]), None
     if stream == "canvas":
-        return canvas_value_step(value_s)
+        seeds = tuple(int(seed) for seed in row["value_step_seeds"])
+        if not seeds or len(seeds) != int(cell["T"]):
+            raise ValueError("canvas requires one value seed per step")
+        # The patched sampler initializes a generator before dispatching either P stream.
+        # Canvas ignores this generator and draws only from its private step generators.
+        return seeds[0], canvas_value_step(value_s, seeds)
     raise ValueError(f"unknown value_stream {stream!r}")
+
+
+def _use_aux_cache(cache: Path) -> None:
+    """Check all three repositories that upstream opens without a revision."""
+    for repo, (rev, filename) in AUX_SNAPSHOTS.items():
+        folder = cache / ("models--" + repo.replace("/", "--"))
+        ref = folder / "refs" / "main"
+        config = folder / "snapshots" / rev / filename
+        if not ref.is_file() or ref.read_text() != rev or not config.is_file() or not config.stat().st_size:
+            raise RuntimeError(
+                f"Missing or incorrect snapshot of {repo} at {rev}. Run bash weights/download_weights.sh lavida_o"
+            )
+
+    # Hub and Transformers read their cache locations and offline flags at import time.
+    hub = sys.modules.get("huggingface_hub.constants")
+    hf = sys.modules.get("transformers.utils.hub")
+    if ((hub and (Path(hub.HF_HUB_CACHE) != cache or not hub.HF_HUB_OFFLINE)) or
+            (hf and (Path(hf.TRANSFORMERS_CACHE) != cache or not hf.is_offline_mode()))):
+        raise RuntimeError("Load LaViDa-O in a fresh process before importing Transformers or huggingface_hub")
+    os.environ.update(HF_HUB_CACHE=str(cache), TRANSFORMERS_CACHE=str(cache),
+                      HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1")
 
 
 def load(device: str = "cuda", weights: str | Path = ROOT / "weights" / "lavida_o"):
@@ -196,9 +224,11 @@ def load(device: str = "cuda", weights: str | Path = ROOT / "weights" / "lavida_
         raise RuntimeError(f"{SAMPLER_FILE} is not the paper's sampler (sha256 {digest})")
     if str(UPSTREAM) not in sys.path:
         sys.path.insert(0, str(UPSTREAM))
+    _use_aux_cache(ROOT / "weights" / "lavida_aux")
     import llava.eval.predict_t2i_edit as sampler
 
-    if tuple(getattr(sampler, "DECOMP_POLICIES", ())) != ("value_only", "position_only"):
+    if (Path(sampler.__file__).resolve() != SAMPLER_FILE.resolve() or
+            tuple(getattr(sampler, "DECOMP_POLICIES", ())) != ("value_only", "position_only")):
         raise RuntimeError("the imported sampler is not the patched file")
     tokenizer, net, image_processor = sampler.build_model(pretrained=str(weights), device=device)
     del image_processor
@@ -210,23 +240,21 @@ def load(device: str = "cuda", weights: str | Path = ROOT / "weights" / "lavida_
 def generate(model, cell: dict, rows: list[dict], device: str = "cuda") -> list[np.ndarray]:
     """One image per row, in row order, as uint8 HxWx3 arrays. ``device`` is fixed by ``load``."""
     sampler = model.sampler
-    value_step = _p_value_step(cell) if cell["arm"] == "P" else None
     images = []
     for row in rows:
         seed = int(row["seed"])
         kw = generation_kwargs(cell, seed)
-        if cell["arm"] == "P":
-            if value_step is None:
-                sampler.DECOMP_VALUE_SEED = int(row["value_seed"])
-            else:
-                _CANVAS["seeds"] = [int(x) for x in row["value_step_seeds"]]
         seed_everything(seed)
         native = sampler._decomp_position_only
-        if value_step is not None:
-            sampler._decomp_position_only = value_step
+        previous_seed = sampler.DECOMP_VALUE_SEED
         try:
+            if cell["arm"] == "P":
+                sampler.DECOMP_VALUE_SEED, value_step = _p_value_stream(cell, row)
+                if value_step is not None:
+                    sampler._decomp_position_only = value_step
             image = sampler.text_to_image(model.net, row["prompt"], tokenizer=model.tokenizer, **kw)
         finally:
             sampler._decomp_position_only = native
+            sampler.DECOMP_VALUE_SEED = previous_seed
         images.append(np.array(image.convert("RGB"), dtype=np.uint8))
     return images

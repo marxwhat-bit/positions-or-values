@@ -1,0 +1,14 @@
+# aMUSEd-256 random-position temperature sweep only. Python 3.10. Torch from the cu128 index.
+torch==2.8.0
+torchvision==0.23.0
+numpy==2.2.6
+pillow==11.3.0
+diffusers==0.37.1
+transformers==5.6.2
+accelerate==1.13.0
+safetensors==0.7.0
+tokenizers==0.22.2
+huggingface_hub==1.5.0
+# generate.py scores decoded float images within this environment.
+torch-fidelity==0.4.0
+clean-fid==0.1.35

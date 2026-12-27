@@ -3,7 +3,7 @@
  "panel": "data/panels/lavida_temperature_geneval_241x2.json",
  "images_per_row": 1,
  "rows_per_unit": 2,
- "description": "LaViDa-O, 32 steps, 241 GenEval prompts x 2 replicates (Temperature-table row, metric CLIP-H): random positions over temperature at w=4 and w=1, the guidance ladder at s=0.8, and five ranking strengths at s=1.6. Random-position cells carry a=5 (unused by the random arm), as in the paper.",
+ "description": "LaViDa-O, 32 steps, 241 GenEval prompts x 2 replicates (Temperature-dependent gains, metric CLIP-H): random positions over temperature at w=4 and w=1, the guidance ladder at s=0.8, and five ranking strengths at s=1.6. Random-position cells carry a=5 (unused by the random arm), as in the paper.",
  "alignment": [
   "clip_h14"
  ],
@@ -296,37 +296,59 @@
    "a": 15
   }
  },
- "contrasts": [
-  "w1_C_s0p8_a0-w1_U_s0p8",
-  "w1_C_s0p8_a0p5-w1_U_s0p8",
-  "w1_C_s0p8_a1p5-w1_U_s0p8",
-  "w1_C_s0p8_a5-w1_U_s0p8",
-  "w1_C_s0p8_a15-w1_U_s0p8",
-  "w2_C_s0p8_a0-w2_U_s0p8",
-  "w2_C_s0p8_a0p5-w2_U_s0p8",
-  "w2_C_s0p8_a1p5-w2_U_s0p8",
-  "w2_C_s0p8_a5-w2_U_s0p8",
-  "w2_C_s0p8_a15-w2_U_s0p8",
-  "w4_C_s0p8_a0-w4_U_s0p8",
-  "w4_C_s0p8_a0p5-w4_U_s0p8",
-  "w4_C_s0p8_a1p5-w4_U_s0p8",
-  "w4_C_s0p8_a5-w4_U_s0p8",
-  "w4_C_s0p8_a15-w4_U_s0p8",
-  "w8_C_s0p8_a0-w8_U_s0p8",
-  "w8_C_s0p8_a0p5-w8_U_s0p8",
-  "w8_C_s0p8_a1p5-w8_U_s0p8",
-  "w8_C_s0p8_a5-w8_U_s0p8",
-  "w8_C_s0p8_a15-w8_U_s0p8",
-  "w4_C_s1p6_a0p5-w4_U_s1p6",
-  "w4_C_s1p6_a1p5-w4_U_s1p6",
-  "w4_C_s1p6_a3-w4_U_s1p6",
-  "w4_C_s1p6_a5-w4_U_s1p6",
-  "w4_C_s1p6_a15-w4_U_s1p6"
- ],
  "reference": "data/reference/coco30k_inception.npz",
  "bootstrap": {
   "nboot": 2000,
   "seed": 2026101323,
   "q_draws": 20000
- }
+ },
+ "groups": [
+  {
+   "contrasts": [
+    "w1_C_s0p8_a0-w1_U_s0p8",
+    "w1_C_s0p8_a0p5-w1_U_s0p8",
+    "w1_C_s0p8_a1p5-w1_U_s0p8",
+    "w1_C_s0p8_a5-w1_U_s0p8",
+    "w1_C_s0p8_a15-w1_U_s0p8",
+    "w2_C_s0p8_a0-w2_U_s0p8",
+    "w2_C_s0p8_a0p5-w2_U_s0p8",
+    "w2_C_s0p8_a1p5-w2_U_s0p8",
+    "w2_C_s0p8_a5-w2_U_s0p8",
+    "w2_C_s0p8_a15-w2_U_s0p8",
+    "w4_C_s0p8_a0-w4_U_s0p8",
+    "w4_C_s0p8_a0p5-w4_U_s0p8",
+    "w4_C_s0p8_a1p5-w4_U_s0p8",
+    "w4_C_s0p8_a5-w4_U_s0p8",
+    "w4_C_s0p8_a15-w4_U_s0p8",
+    "w8_C_s0p8_a0-w8_U_s0p8",
+    "w8_C_s0p8_a0p5-w8_U_s0p8",
+    "w8_C_s0p8_a1p5-w8_U_s0p8",
+    "w8_C_s0p8_a5-w8_U_s0p8",
+    "w8_C_s0p8_a15-w8_U_s0p8"
+   ],
+   "bootstrap": {
+    "stream": "sequential",
+    "nboot": 1000,
+    "seed": 2026091571,
+    "level": 0.99,
+    "q_seed": 2026091571
+   }
+  },
+  {
+   "contrasts": [
+    "w4_C_s1p6_a0p5-w4_U_s1p6",
+    "w4_C_s1p6_a1p5-w4_U_s1p6",
+    "w4_C_s1p6_a3-w4_U_s1p6",
+    "w4_C_s1p6_a5-w4_U_s1p6",
+    "w4_C_s1p6_a15-w4_U_s1p6"
+   ],
+   "bootstrap": {
+    "stream": "sequential",
+    "nboot": 1000,
+    "seed": 2026091672,
+    "level": 0.99,
+    "q_seed": 2026091672
+   }
+  }
+ ]
 }

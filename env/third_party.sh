@@ -45,10 +45,10 @@ for model in $MODELS; do
     maskgit)   fetch Maskgit-pytorch https://github.com/valeoai/Maskgit-pytorch.git b0b2b3cc11cffd0b159f22dc1c6e73a7e8b53db3 ;;
     mmada)     fetch MMaDA https://github.com/Gen-Verse/MMaDA.git 3cdb8709635beb29f66e4e23cd66060872ac3996 ;;
     meissonic) fetch Meissonic https://github.com/viiika/Meissonic.git a9de06ca8c02c467aec3da275605fc59380299e2
-               [ -f "$ROOT/patches/meissonic_scheduler.patch" ] && patch_once Meissonic "$ROOT/patches/meissonic_scheduler.patch" ;;
+               patch_once Meissonic "$ROOT/patches/meissonic_scheduler.patch" ;;
     lavida_o)  fetch LaViDa https://github.com/adobe-research/LaVida-O.git e3a80df47a4c2b433a4d26ac4918b95ab083f392
                patch_lavida ;;
-    amused|score) : ;;   # diffusers / transformers only
+    amused|amused_sweep|score) : ;;   # diffusers / transformers only
     *) echo "unknown model: $model"; exit 1 ;;
   esac
 done
